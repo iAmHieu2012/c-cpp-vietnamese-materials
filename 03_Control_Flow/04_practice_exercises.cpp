@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 1.3: Menu bài tập thực hành giải phương trình bậc 2, tìm UCLN/BCNN Euclid, dãy Fibonacci, phân tích thừa số nguyên tố và máy tính bỏ túi.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <cmath>   // Dùng cho std::sqrt, std::abs
 #include <iomanip> // Dùng cho std::fixed, std::setprecision

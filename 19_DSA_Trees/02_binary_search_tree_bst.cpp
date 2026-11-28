@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 02_binary_search_tree_bst.cpp
-// Bài 4.4: Cây Nhị Phân Tìm Kiếm (BST: Insert, Search, Delete 3 TH, Validate, LCA)
-// ============================================================================
+/**
+ * @file 02_binary_search_tree_bst.cpp
+ * @brief Bài 4.4: Cài đặt cây nhị phân tìm kiếm (BST) với thêm, tìm kiếm, xóa 3 trường hợp, kiểm tra hợp lệ và tìm LCA.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_binary_search_tree_bst.cpp -o 02_binary_search_tree_bst
+ */
 
 #include <climits>
 #include <iostream>

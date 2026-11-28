@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 2.7: Bài tập thực hành File I/O C++ gồm thống kê văn bản kiểu wc, sao chép file nhị phân theo khối 4KB, thống kê dãy số, cập nhật trực tiếp file .bin với seekp và ghi log kèm timestamp.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <fstream>
 #include <sstream>

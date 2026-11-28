@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 02_unique_ptr_exclusive_ownership.cpp
-// Bài 6.3: std::unique_ptr (Quyền sở hữu độc quyền, Move-only, Custom Deleter)
-// ============================================================================
+/**
+ * @file 02_unique_ptr_exclusive_ownership.cpp
+ * @brief Bài 6.3: std::unique_ptr (quyền sở hữu độc quyền, chuyển giao qua std::move, mảng động và Custom Deleter).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_unique_ptr_exclusive_ownership.cpp -o 02_unique_ptr_exclusive_ownership
+ */
 
 #include <cstdio>
 #include <iostream>

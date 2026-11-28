@@ -1,3 +1,11 @@
+/**
+ * @file 01_adapter.cpp
+ * @brief Bài 7.3: Adapter Pattern — Chuyển đổi LegacyXmlLogger sang IModernJsonLogger bằng Object Adapter và Class Adapter.
+ * @see https://refactoring.guru/design-patterns/adapter
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_adapter.cpp -o 01_adapter
+ */
+
 #include <iostream>
 #include <string>
 

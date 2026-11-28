@@ -1,3 +1,10 @@
+/**
+ * @file 03_shared_ptr_reference_counting.cpp
+ * @brief Bài 6.3: Quyền sở hữu dùng chung với std::shared_ptr, std::make_shared và theo dõi bộ đếm tham chiếu use_count().
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_shared_ptr_reference_counting.cpp -o 03_shared_ptr_reference_counting
+ */
+
 #include <iostream>
 #include <memory> // std::shared_ptr, std::make_shared
 #include <string>

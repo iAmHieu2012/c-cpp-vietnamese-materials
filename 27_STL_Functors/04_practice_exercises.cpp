@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 5.5: Bài tập thực hành STL Functors & Comparators (Stateful Functor, Xếp hạng ứng viên, Cấp cứu, Order Book, Custom Hash/Equal).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

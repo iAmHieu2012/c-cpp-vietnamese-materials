@@ -1,3 +1,10 @@
+/**
+ * @file 02_io_comparison.c
+ * @brief Bài 1.2: Minh họa nhập xuất chuẩn trong C với scanf/printf, các đặc tả định dạng (format specifiers) và căn chỉnh đầu ra.
+ *
+ * Biên dịch: gcc -Wall -Wextra -std=c11 02_io_comparison.c -o 02_io_comparison
+ */
+
 #include <stdio.h>
 #include <wchar.h>
 #include <locale.h>

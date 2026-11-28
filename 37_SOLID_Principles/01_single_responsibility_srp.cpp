@@ -1,8 +1,9 @@
-// ============================================================================
-// File: 01_single_responsibility_srp.cpp
-// Bài 7.5: SOLID Principles - [S] Single Responsibility Principle (Đơn trách nhiệm)
-// "A class should have one, and only one, reason to change."
-// ============================================================================
+/**
+ * @file 01_single_responsibility_srp.cpp
+ * @brief Bài 7.5: Nguyên lý Đơn trách nhiệm (SRP) — Tách GodInvoice thành Invoice, InvoiceFormatter và InvoiceRepository.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_single_responsibility_srp.cpp -o 01_single_responsibility_srp
+ */
 
 #include <iomanip>
 #include <iostream>

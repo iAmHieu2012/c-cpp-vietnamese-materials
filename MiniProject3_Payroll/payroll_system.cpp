@@ -1,3 +1,10 @@
+/**
+ * @file payroll_system.cpp
+ * @brief Mini-Project 3: Hệ thống quản lý quỹ lương OOP (Abstract Employee, đa hình OfficeStaff/Engineer/Manager, PayrollSystem theo Rule of Five và Virtual clone()).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 payroll_system.cpp -o payroll_system
+ */
+
 #include <iostream>
 #include <string>
 #include <iomanip>

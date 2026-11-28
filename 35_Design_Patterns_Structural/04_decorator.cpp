@@ -1,3 +1,11 @@
+/**
+ * @file 04_decorator.cpp
+ * @brief Bài 7.3: Decorator Pattern — Bọc động tính năng nén (GZIP) và mã hóa (AES256) cho luồng ghi tệp FileDataStream.
+ * @see https://refactoring.guru/design-patterns/decorator
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_decorator.cpp -o 04_decorator
+ */
+
 #include <iostream>
 #include <string>
 #include <memory>

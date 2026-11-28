@@ -1,3 +1,10 @@
+/**
+ * @file 02_cpp_std_string_methods.cpp
+ * @brief Bài 2.4: Minh họa các phép toán và phương thức cốt lõi của std::string (find, insert, substr, replace) cùng chuyển đổi chuỗi-số (stoi, stod, to_string).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_cpp_std_string_methods.cpp -o 02_cpp_std_string_methods
+ */
+
 #include <iostream>
 #include <string>
 

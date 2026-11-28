@@ -1,9 +1,9 @@
-// ============================================================================
-// File: 05_dependency_inversion_dip.cpp
-// Bài 7.5: SOLID Principles - [D] Dependency Inversion Principle (Đảo ngược Phụ thuộc)
-// 1. High-level modules should not depend on low-level modules. Both should depend on abstractions.
-// 2. Abstractions should not depend on details. Details should depend on abstractions.
-// ============================================================================
+/**
+ * @file 05_dependency_inversion_dip.cpp
+ * @brief Bài 7.5: Nguyên lý Đảo ngược Phụ thuộc (DIP) — Tiêm phụ thuộc qua IOrderRepository và INotificationSender cho Production và Unit Test.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_dependency_inversion_dip.cpp -o 05_dependency_inversion_dip
+ */
 
 #include <iostream>
 #include <memory>

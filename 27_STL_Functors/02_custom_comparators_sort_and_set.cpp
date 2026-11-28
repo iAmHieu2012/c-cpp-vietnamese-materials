@@ -1,3 +1,10 @@
+/**
+ * @file 02_custom_comparators_sort_and_set.cpp
+ * @brief Bài 5.5: Custom Comparator Functor đa tiêu chí cho std::sort (truyền instance) và std::set, std::map (truyền kiểu template).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_custom_comparators_sort_and_set.cpp -o 02_custom_comparators_sort_and_set
+ */
+
 #include <iostream>
 #include <vector>
 #include <set>

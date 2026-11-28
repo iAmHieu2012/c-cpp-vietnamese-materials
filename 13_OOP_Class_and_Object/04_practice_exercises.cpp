@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 3.1: 5 bài tập thực hành Class & Object (Rectangle, Student static, Vector2D friend, IntArray RAII/Deep Copy, BankVault & Auditor).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <string>
 #include <cmath>

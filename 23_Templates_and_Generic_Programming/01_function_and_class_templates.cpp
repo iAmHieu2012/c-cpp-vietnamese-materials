@@ -1,3 +1,10 @@
+/**
+ * @file 01_function_and_class_templates.cpp
+ * @brief Bài 5.1: Khuôn mẫu hàm (Function Templates) và khuôn mẫu lớp với tham số phi kiểu (Class Template StaticArray<T, N>).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_function_and_class_templates.cpp -o 01_function_and_class_templates
+ */
+
 #include <iostream>
 #include <string>
 #include <stdexcept>

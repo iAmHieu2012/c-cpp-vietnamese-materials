@@ -1,3 +1,10 @@
+/**
+ * @file 03_variadic_templates_fold.cpp
+ * @brief Bài 5.1: Variadic Templates, C++17 Fold Expressions và rẽ nhánh lúc biên dịch với if constexpr và <type_traits>.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_variadic_templates_fold.cpp -o 03_variadic_templates_fold
+ */
+
 #include <iostream>
 #include <string>
 #include <type_traits>

@@ -1,3 +1,10 @@
+/**
+ * @file 02_loops_and_digits.cpp
+ * @brief Bài 1.3: Minh họa vòng lặp do-while kiểm tra đầu vào, for với break/continue, và while tách chữ số, đảo ngược số, kiểm tra số thuận nghịch.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_loops_and_digits.cpp -o 02_loops_and_digits
+ */
+
 #include <iostream>
 
 int main()

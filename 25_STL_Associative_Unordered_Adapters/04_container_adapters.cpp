@@ -1,3 +1,10 @@
+/**
+ * @file 04_container_adapters.cpp
+ * @brief Bài 5.3: Container Adapters gồm std::stack (LIFO), std::queue (FIFO) và std::priority_queue (Max-Heap, Min-Heap, custom struct).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_container_adapters.cpp -o 04_container_adapters
+ */
+
 #include <iostream>
 #include <stack>
 #include <queue>

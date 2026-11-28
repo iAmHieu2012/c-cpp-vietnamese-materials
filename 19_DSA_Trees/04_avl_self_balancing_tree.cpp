@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 04_avl_self_balancing_tree.cpp
-// Bài 4.4: Cây Nhị Phân Tự Cân Bằng AVL Tree (4 Phép Xoay LL, RR, LR, RL: Insert & Delete)
-// ============================================================================
+/**
+ * @file 04_avl_self_balancing_tree.cpp
+ * @brief Bài 4.4: Cài đặt cây nhị phân tự cân bằng AVL với 4 phép xoay (LL, RR, LR, RL) cho thao tác chèn và xóa O(log N).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_avl_self_balancing_tree.cpp -o 04_avl_self_balancing_tree
+ */
 
 #include <algorithm>
 #include <iostream>

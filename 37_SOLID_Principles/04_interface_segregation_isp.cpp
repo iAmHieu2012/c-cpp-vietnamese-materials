@@ -1,8 +1,9 @@
-// ============================================================================
-// File: 04_interface_segregation_isp.cpp
-// Bài 7.5: SOLID Principles - [I] Interface Segregation Principle (Phân tách Interface)
-// "Clients should not be forced to depend upon interfaces that they do not use."
-// ============================================================================
+/**
+ * @file 04_interface_segregation_isp.cpp
+ * @brief Bài 7.5: Nguyên lý Phân tách Interface (ISP) — Chia nhỏ Fat Interface thiết bị đa năng thành IPrinter, IScanner và IFaxMachine.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_interface_segregation_isp.cpp -o 04_interface_segregation_isp
+ */
 
 #include <iostream>
 #include <stdexcept>

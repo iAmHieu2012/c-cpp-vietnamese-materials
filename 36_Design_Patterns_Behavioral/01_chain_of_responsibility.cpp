@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 01_chain_of_responsibility.cpp
-// Bài 7.4: Behavioral Design Patterns - Chain of Responsibility (Chuỗi trách nhiệm)
-// Tham khảo: https://refactoring.guru/design-patterns/chain-of-responsibility
-// ============================================================================
+/**
+ * @file 01_chain_of_responsibility.cpp
+ * @brief Bài 7.4: Chain of Responsibility Pattern — Xây dựng chuỗi Middleware xử lý HTTP Request (RateLimit, Auth, RoleAuth, PayloadCheck).
+ * @see https://refactoring.guru/design-patterns/chain-of-responsibility
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_chain_of_responsibility.cpp -o 01_chain_of_responsibility
+ */
 
 #include <iostream>
 #include <memory>

@@ -1,3 +1,10 @@
+/**
+ * @file 03_perfect_forwarding.cpp
+ * @brief Bài 6.4: Kỹ thuật Perfect Forwarding với Universal Reference (T&&) và std::forward<T> bảo toàn Lvalue/Rvalue.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_perfect_forwarding.cpp -o 03_perfect_forwarding
+ */
+
 #include <iostream>
 #include <string>
 #include <utility> // std::move, std::forward

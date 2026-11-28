@@ -1,3 +1,10 @@
+/**
+ * @file 01_pointer_basics_and_const.cpp
+ * @brief Bài 2.2: Minh họa bản chất con trỏ (& và *), kích thước con trỏ, các dạng const pointer và khởi tạo an toàn với nullptr.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_pointer_basics_and_const.cpp -o 01_pointer_basics_and_const
+ */
+
 #include <iostream>
 
 int main() {

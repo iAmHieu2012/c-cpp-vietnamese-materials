@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 03_polymorphism_and_vtable.cpp
-// Bài 3.2: Đa hình Runtime (virtual, override, final, vtable/vptr, Slicing)
-// ============================================================================
+/**
+ * @file 03_polymorphism_and_vtable.cpp
+ * @brief Bài 3.2: Đa hình Runtime (virtual, override, final, Virtual Destructor, vtable/vptr, dynamic_cast) và cạm bẫy Object Slicing.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_polymorphism_and_vtable.cpp -o 03_polymorphism_and_vtable
+ */
 
 #include <cmath>
 #include <iomanip>

@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 2.3: Bài tập thực hành cấp phát động Heap gồm lọc số dương, trộn hai mảng tăng dần, mảng tự co giãn, chuyển vị ma trận 2D và mảng răng cưa Tam giác Pascal.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <iomanip>
 

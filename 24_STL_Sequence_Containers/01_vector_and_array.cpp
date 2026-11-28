@@ -1,3 +1,10 @@
+/**
+ * @file 01_vector_and_array.cpp
+ * @brief Bài 5.2: Sử dụng std::array cố định trên Stack và tối ưu std::vector với reserve(), push_back() so với emplace_back().
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_vector_and_array.cpp -o 01_vector_and_array
+ */
+
 #include <iostream>
 #include <array>
 #include <vector>

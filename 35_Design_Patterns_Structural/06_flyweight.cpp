@@ -1,3 +1,11 @@
+/**
+ * @file 06_flyweight.cpp
+ * @brief Bài 7.3: Flyweight Pattern — Chia sẻ dữ liệu Texture nặng giữa 1.000 thực thể cây trên bản đồ để tiết kiệm bộ nhớ RAM.
+ * @see https://refactoring.guru/design-patterns/flyweight
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 06_flyweight.cpp -o 06_flyweight
+ */
+
 #include <iostream>
 #include <string>
 #include <unordered_map>

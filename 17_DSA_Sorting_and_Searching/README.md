@@ -66,7 +66,7 @@ Khi mảng có nhiều phần tử trùng nhau (ví dụ `a = [10, 20, 20, 20, 3
 
 ---
 
-## 3. Nhóm Sắp Xếp Nâng Cao (`03_advanced_sorts.cpp`)
+## 3. Nhóm Sắp Xếp Nâng Cao (`03_merge_sort.cpp`, `04_quick_sort.cpp`, `05_heap_sort.cpp`, `06_counting_and_radix_sort.cpp`)
 
 ### 3.1. Merge Sort (Sắp xếp trộn) — $O(N \log N)$ | $O(N)$ Space | Stable
 
@@ -131,8 +131,9 @@ Khi mảng có nhiều phần tử trùng nhau (ví dụ `a = [10, 20, 20, 20, 3
 * `02_basic_sorts.cpp`: Selection Sort, Insertion Sort, Bubble Sort (có cờ dừng sớm).
 * `03_merge_sort.cpp`: **Merge Sort** (Top-Down đệ quy, Bottom-Up khử đệ quy, tính ổn định Stable & đếm cặp nghịch thế Inversion Count).
 * `04_quick_sort.cpp`: **Quick Sort** (Phân hoạch Lomuto vs Hoare, chọn chốt Median-of-Three chống $O(N^2)$ và 3-Way Dutch National Flag Partition).
-* `05_heap_sort_and_counting_sort.cpp`: **Heap Sort** (In-place $O(1)$ Space), **Counting Sort** và **Radix Sort (LSD)**.
-* `06_practice_exercises.cpp`: 5 bài tập thực chiến (First/Last Position, Search in Rotated Sorted Array, Inversion Count bằng Merge Sort, Quickselect tìm phần tử lớn thứ $K$ trong $O(N)$, Ship Packages Within $D$ Days).
+* `05_heap_sort.cpp`: **Heap Sort** — Thuật toán sắp xếp dựa trên so sánh $O(N \log N)$, Sift-Down khử đệ quy tại chỗ $O(1)$ RAM.
+* `06_counting_and_radix_sort.cpp`: **Counting Sort & Radix Sort (LSD)** — Nhóm sắp xếp tuyến tính không dựa trên so sánh ($O(N + K)$ hỗ trợ số âm và $O(d(N + 10))$ ổn định).
+* `07_practice_exercises.cpp`: 5 bài tập thực chiến (First/Last Position, Search in Rotated Sorted Array, Inversion Count bằng Merge Sort, Quickselect tìm phần tử lớn thứ $K$ trong $O(N)$, Ship Packages Within $D$ Days).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
@@ -149,9 +150,12 @@ g++ -Wall -Wextra -std=c++17 03_merge_sort.cpp -o 03_merge_sort
 g++ -Wall -Wextra -std=c++17 04_quick_sort.cpp -o 04_quick_sort
 ./04_quick_sort
 
-g++ -Wall -Wextra -std=c++17 05_heap_sort_and_counting_sort.cpp -o 05_heap_sort_and_counting_sort
-./05_heap_sort_and_counting_sort
+g++ -Wall -Wextra -std=c++17 05_heap_sort.cpp -o 05_heap_sort
+./05_heap_sort
 
-g++ -Wall -Wextra -std=c++17 06_practice_exercises.cpp -o 06_practice_exercises
-./06_practice_exercises
+g++ -Wall -Wextra -std=c++17 06_counting_and_radix_sort.cpp -o 06_counting_and_radix_sort
+./06_counting_and_radix_sort
+
+g++ -Wall -Wextra -std=c++17 07_practice_exercises.cpp -o 07_practice_exercises
+./07_practice_exercises
 ```

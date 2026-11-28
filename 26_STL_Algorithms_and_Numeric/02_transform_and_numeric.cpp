@@ -1,3 +1,10 @@
+/**
+ * @file 02_transform_and_numeric.cpp
+ * @brief Bài 5.4: Thuật toán biến đổi và số học STL (iota, accumulate, gcd/lcm, partial_sum, inner_product, transform, clamp và predicates).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_transform_and_numeric.cpp -o 02_transform_and_numeric
+ */
+
 #include <iostream>
 #include <vector>
 #include <numeric>

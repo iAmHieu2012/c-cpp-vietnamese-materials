@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 08_strategy.cpp
-// Bài 7.4: Behavioral Design Patterns - Strategy Pattern (Chiến lược hoán đổi được)
-// Tham khảo: https://refactoring.guru/design-patterns/strategy
-// ============================================================================
+/**
+ * @file 08_strategy.cpp
+ * @brief Bài 7.4: Strategy Pattern — Hoán đổi linh hoạt thuật toán định tuyến bản đồ (Cao tốc, Tránh trạm thu phí, Công cộng) lúc chạy.
+ * @see https://refactoring.guru/design-patterns/strategy
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 08_strategy.cpp -o 08_strategy
+ */
 
 #include <iomanip>
 #include <iostream>

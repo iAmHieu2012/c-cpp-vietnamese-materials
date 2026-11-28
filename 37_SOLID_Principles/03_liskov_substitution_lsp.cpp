@@ -1,8 +1,9 @@
-// ============================================================================
-// File: 03_liskov_substitution_lsp.cpp
-// Bài 7.5: SOLID Principles - [L] Liskov Substitution Principle (Thay thế Liskov)
-// "Subtypes must be substitutable for their base types without altering correctness."
-// ============================================================================
+/**
+ * @file 03_liskov_substitution_lsp.cpp
+ * @brief Bài 7.5: Nguyên lý Thay thế Liskov (LSP) — Phân tích lỗi kế thừa Square từ Rectangle và tái cấu trúc cùng thực thi IShape.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_liskov_substitution_lsp.cpp -o 03_liskov_substitution_lsp
+ */
 
 #include <iostream>
 #include <memory>

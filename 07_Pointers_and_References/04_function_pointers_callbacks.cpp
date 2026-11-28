@@ -1,3 +1,10 @@
+/**
+ * @file 04_function_pointers_callbacks.cpp
+ * @brief Bài 2.2: Minh họa cú pháp con trỏ hàm cơ bản và ứng dụng truyền hàm Callback tiêu chí so sánh vào thuật toán sắp xếp.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_function_pointers_callbacks.cpp -o 04_function_pointers_callbacks
+ */
+
 #include <iostream>
 
 // Hai hàm tính toán có cùng nguyên mẫu: nhận (int, int) và trả về int

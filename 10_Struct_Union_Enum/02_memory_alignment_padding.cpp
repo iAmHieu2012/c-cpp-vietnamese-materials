@@ -1,3 +1,10 @@
+/**
+ * @file 02_memory_alignment_padding.cpp
+ * @brief Bài 2.5: Minh họa cơ chế căn chỉnh bộ nhớ (Memory Alignment & Struct Padding), tối ưu thứ tự trường dữ liệu, #pragma pack(1) và macro offsetof.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_memory_alignment_padding.cpp -o 02_memory_alignment_padding
+ */
+
 #include <iostream>
 #include <cstddef> // Dùng cho macro offsetof(type, member)
 

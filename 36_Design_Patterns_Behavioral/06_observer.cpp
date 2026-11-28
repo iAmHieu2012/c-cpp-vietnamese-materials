@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 06_observer.cpp
-// Bài 7.4: Behavioral Design Patterns - Observer Pattern (Pub-Sub / Người quan sát)
-// Tham khảo: https://refactoring.guru/design-patterns/observer
-// ============================================================================
+/**
+ * @file 06_observer.cpp
+ * @brief Bài 7.4: Observer Pattern — Cơ chế Pub-Sub theo dõi giá cổ phiếu sử dụng std::weak_ptr tự dọn subscriber đã hủy.
+ * @see https://refactoring.guru/design-patterns/observer
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 06_observer.cpp -o 06_observer
+ */
 
 #include <algorithm>
 #include <iomanip>

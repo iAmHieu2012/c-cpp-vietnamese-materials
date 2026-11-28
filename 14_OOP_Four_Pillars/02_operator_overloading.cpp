@@ -1,3 +1,10 @@
+/**
+ * @file 02_operator_overloading.cpp
+ * @brief Bài 3.2: Nạp chồng toán tử (+, -, ==, [], <<, >>) trên lớp số phức Complex.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_operator_overloading.cpp -o 02_operator_overloading
+ */
+
 #include <iostream>
 #include <cmath>
 

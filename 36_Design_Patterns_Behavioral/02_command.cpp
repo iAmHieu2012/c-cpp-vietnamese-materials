@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 02_command.cpp
-// Bài 7.4: Behavioral Design Patterns - Command Pattern (Mệnh lệnh & Undo/Redo)
-// Tham khảo: https://refactoring.guru/design-patterns/command
-// ============================================================================
+/**
+ * @file 02_command.cpp
+ * @brief Bài 7.4: Command Pattern — Đóng gói thao tác soạn thảo văn bản (Insert, Delete) hỗ trợ lịch sử Undo và Redo.
+ * @see https://refactoring.guru/design-patterns/command
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_command.cpp -o 02_command
+ */
 
 #include <iostream>
 #include <memory>

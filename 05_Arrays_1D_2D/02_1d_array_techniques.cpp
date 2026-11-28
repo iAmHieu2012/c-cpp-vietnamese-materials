@@ -1,3 +1,10 @@
+/**
+ * @file 02_1d_array_techniques.cpp
+ * @brief Bài 1.5: Minh họa các kỹ thuật xử lý mảng 1 chiều gồm đảo ngược mảng 2 con trỏ, chèn/xóa phần tử và mảng đếm tần suất O(N).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_1d_array_techniques.cpp -o 02_1d_array_techniques
+ */
+
 #include <iostream>
 
 const int MAXN = 100;

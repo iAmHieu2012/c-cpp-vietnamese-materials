@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 1.5: Menu bài tập mảng 1D/2D gồm tìm số lớn thứ hai O(N), mảng cộng dồn Prefix Sum, xoay mảng K bước, tìm điểm yên ngựa và sinh ma trận xoắn ốc.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <iomanip>
 #include <climits> // Dùng cho INT_MIN, INT_MAX

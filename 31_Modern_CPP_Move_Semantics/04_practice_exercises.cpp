@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 6.4: Bài tập thực hành Move Semantics & Perfect Forwarding (fast_swap, benchmark, my_make_unique, wrapper, Move-Only queue).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

@@ -1,3 +1,10 @@
+/**
+ * @file 02_generic_and_higher_order_lambdas.cpp
+ * @brief Bài 6.2: Generic Lambda (tham số auto), Closure Factory (hàm trả về Lambda) và lưu trữ với std::function.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_generic_and_higher_order_lambdas.cpp -o 02_generic_and_higher_order_lambdas
+ */
+
 #include <iostream>
 #include <string>
 #include <vector>

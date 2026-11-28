@@ -1,3 +1,10 @@
+/**
+ * @file 02_constructors_destructors.cpp
+ * @brief Bài 3.1: Constructor (explicit, delegating, copy), Destructor (RAII), vòng đời đối tượng (LIFO/Heap) và sizeof(Object) qua lớp DynamicBuffer.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_constructors_destructors.cpp -o 02_constructors_destructors
+ */
+
 #include <iostream>
 #include <string>
 

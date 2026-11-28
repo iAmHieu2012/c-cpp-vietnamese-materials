@@ -1,3 +1,10 @@
+/**
+ * @file 01_branching_pitfalls.cpp
+ * @brief Bài 1.3: Minh họa cấu trúc rẽ nhánh if-else, switch-case, cạm bẫy nhầm '=' với '==' và cơ chế fall-through tính số ngày trong tháng.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_branching_pitfalls.cpp -o 01_branching_pitfalls
+ */
+
 #include <iostream>
 
 int main()

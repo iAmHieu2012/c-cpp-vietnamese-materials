@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 01_auto_decltype_and_range_for.cpp
-// Bài 6.1: Từ khóa auto, decltype & Vòng lặp Range-based for (const auto& x : c)
-// ============================================================================
+/**
+ * @file 01_auto_decltype_and_range_for.cpp
+ * @brief Bài 6.1: Suy luận kiểu với auto, decltype và vòng lặp range-based for (auto&, const auto&).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_auto_decltype_and_range_for.cpp -o 01_auto_decltype_and_range_for
+ */
 
 #include <iostream>
 #include <string>

@@ -1,3 +1,10 @@
+/**
+ * @file 02_rule_of_three.cpp
+ * @brief Bài 3.3: Minh họa Rule of Three (Destructor, Copy Constructor, Copy Assignment có kiểm tra self-assignment) qua lớp DynamicArray.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_rule_of_three.cpp -o 02_rule_of_three
+ */
+
 #include <iostream>
 
 class DynamicArray {

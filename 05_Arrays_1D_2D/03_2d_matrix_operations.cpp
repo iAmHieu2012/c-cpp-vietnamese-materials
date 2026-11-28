@@ -1,3 +1,10 @@
+/**
+ * @file 03_2d_matrix_operations.cpp
+ * @brief Bài 1.5: Minh họa thao tác mảng 2 chiều gồm in ma trận, tính tổng đường chéo chính/phụ và nhân hai ma trận.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_2d_matrix_operations.cpp -o 03_2d_matrix_operations
+ */
+
 #include <iostream>
 #include <iomanip>
 

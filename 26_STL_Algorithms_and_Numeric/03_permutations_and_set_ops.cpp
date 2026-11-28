@@ -1,3 +1,10 @@
+/**
+ * @file 03_permutations_and_set_ops.cpp
+ * @brief Bài 5.4: Sinh hoán vị với std::next_permutation, xoay mảng với std::rotate và các phép toán tập hợp trên dãy đã sắp xếp.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_permutations_and_set_ops.cpp -o 03_permutations_and_set_ops
+ */
+
 #include <iostream>
 #include <vector>
 #include <algorithm>

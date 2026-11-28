@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 01_set_and_multiset.cpp
-// Bài 5.3: std::set & std::multiset (Red-Black Tree, Range Query, Xóa 1 bản sao)
-// ============================================================================
+/**
+ * @file 01_set_and_multiset.cpp
+ * @brief Bài 5.3: Sử dụng std::set (truy vấn đoạn lower_bound/upper_bound, custom comparator) và std::multiset (xóa một bản sao bằng iterator).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_set_and_multiset.cpp -o 01_set_and_multiset
+ */
 
 #include <iostream>
 #include <set>

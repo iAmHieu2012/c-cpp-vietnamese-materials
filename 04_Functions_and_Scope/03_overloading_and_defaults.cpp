@@ -1,3 +1,10 @@
+/**
+ * @file 03_overloading_and_defaults.cpp
+ * @brief Bài 1.4: Minh họa nguyên mẫu hàm (prototype), đối số mặc định (default arguments), nạp chồng hàm (overloading) và hàm inline.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_overloading_and_defaults.cpp -o 03_overloading_and_defaults
+ */
+
 #include <iostream>
 #include <string>
 

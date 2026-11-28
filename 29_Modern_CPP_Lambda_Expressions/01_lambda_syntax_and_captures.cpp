@@ -1,3 +1,10 @@
+/**
+ * @file 01_lambda_syntax_and_captures.cpp
+ * @brief Bài 6.2: Cú pháp Lambda, danh sách capture ([x], [&x]), từ khóa mutable và init-capture với std::move.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_lambda_syntax_and_captures.cpp -o 01_lambda_syntax_and_captures
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

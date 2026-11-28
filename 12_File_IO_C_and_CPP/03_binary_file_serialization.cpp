@@ -1,3 +1,10 @@
+/**
+ * @file 03_binary_file_serialization.cpp
+ * @brief Bài 2.7: Minh họa ghi mảng struct POD xuống file nhị phân (.bin) và truy cập ngẫu nhiên bản ghi trong O(1) bằng seekg/tellg.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_binary_file_serialization.cpp -o 03_binary_file_serialization
+ */
+
 #include <iostream>
 #include <fstream>
 #include <cstring>

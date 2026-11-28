@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 06_practice_exercises.cpp
-// Bài 7.5: Bài tập thực hành tổng hợp - 5 Nguyên lý SOLID
-// ============================================================================
+/**
+ * @file 06_practice_exercises.cpp
+ * @brief Bài 7.5: Bài tập thực hành tổng hợp 5 nguyên lý SOLID (SRP, OCP, LSP, ISP, DIP).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 06_practice_exercises.cpp -o 06_practice_exercises
+ */
 
 #include <iostream>
 #include <memory>

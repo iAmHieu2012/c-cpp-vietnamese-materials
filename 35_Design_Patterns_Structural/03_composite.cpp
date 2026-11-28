@@ -1,3 +1,11 @@
+/**
+ * @file 03_composite.cpp
+ * @brief Bài 7.3: Composite Pattern — Mô hình hóa cây thư mục FileItem và FolderItem với phép tính dung lượng đệ quy.
+ * @see https://refactoring.guru/design-patterns/composite
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_composite.cpp -o 03_composite
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

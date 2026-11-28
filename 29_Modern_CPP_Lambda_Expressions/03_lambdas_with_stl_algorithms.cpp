@@ -1,3 +1,10 @@
+/**
+ * @file 03_lambdas_with_stl_algorithms.cpp
+ * @brief Bài 6.2: Kết hợp Lambda với thuật toán STL (std::sort, std::priority_queue và erase-remove với std::remove_if).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_lambdas_with_stl_algorithms.cpp -o 03_lambdas_with_stl_algorithms
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

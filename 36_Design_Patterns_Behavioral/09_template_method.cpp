@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 09_template_method.cpp
-// Bài 7.4: Behavioral Design Patterns - Template Method (Phương thức mẫu)
-// Tham khảo: https://refactoring.guru/design-patterns/template-method
-// ============================================================================
+/**
+ * @file 09_template_method.cpp
+ * @brief Bài 7.4: Template Method Pattern — Bộ khung khai phá tài liệu DocumentDataMiner với hook tùy chọn cho CSV và PDF.
+ * @see https://refactoring.guru/design-patterns/template-method
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 09_template_method.cpp -o 09_template_method
+ */
 
 #include <iostream>
 #include <string>

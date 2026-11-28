@@ -1,3 +1,10 @@
+/**
+ * @file 02_cpp_text_file_fstream.cpp
+ * @brief Bài 2.7: Minh họa ghi mới, ghi nối đuôi (std::ios::app) và đọc phân tích file CSV trong C++ bằng std::ofstream, std::ifstream và std::getline.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_cpp_text_file_fstream.cpp -o 02_cpp_text_file_fstream
+ */
+
 #include <iostream>
 #include <fstream>  // Thư viện đọc/ghi file C++
 #include <sstream>  // Tách cột CSV

@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 03_iterator.cpp
-// Bài 7.4: Behavioral Design Patterns - Iterator Pattern (Bộ lặp)
-// Tham khảo: https://refactoring.guru/design-patterns/iterator
-// ============================================================================
+/**
+ * @file 03_iterator.cpp
+ * @brief Bài 7.4: Iterator Pattern — Duyệt cây sơ đồ tổ chức doanh nghiệp theo chiều rộng (BFS) và chiều sâu (DFS) qua giao diện IOrgIterator.
+ * @see https://refactoring.guru/design-patterns/iterator
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_iterator.cpp -o 03_iterator
+ */
 
 #include <iostream>
 #include <memory>

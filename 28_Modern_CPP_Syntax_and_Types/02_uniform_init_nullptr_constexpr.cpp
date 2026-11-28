@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 02_uniform_init_nullptr_constexpr.cpp
-// Bài 6.1: Uniform Initialization {}, nullptr & constexpr (Tính lúc biên dịch)
-// ============================================================================
+/**
+ * @file 02_uniform_init_nullptr_constexpr.cpp
+ * @brief Bài 6.1: Khởi tạo đồng nhất {}, con trỏ nullptr, hàm constexpr và kiểm tra static_assert lúc biên dịch.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_uniform_init_nullptr_constexpr.cpp -o 02_uniform_init_nullptr_constexpr
+ */
 
 #include <iostream>
 #include <type_traits>

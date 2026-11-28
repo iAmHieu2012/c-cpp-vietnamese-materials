@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 04_quick_sort.cpp
-// Bài 4.2: Quick Sort (Lomuto vs Hoare Partition, Median-of-Three & 3-Way Partition)
-// ============================================================================
+/**
+ * @file 04_quick_sort.cpp
+ * @brief Bài 4.2: Thuật toán Quick Sort với phân hoạch Lomuto, Hoare, chọn chốt Median-of-Three và 3-Way Partition.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_quick_sort.cpp -o 04_quick_sort
+ */
 
 #include <iostream>
 #include <string>

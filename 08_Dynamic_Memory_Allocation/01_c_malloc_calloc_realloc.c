@@ -1,3 +1,10 @@
+/**
+ * @file 01_c_malloc_calloc_realloc.c
+ * @brief Bài 2.3: Minh họa cấp phát, mở rộng và giải phóng bộ nhớ động trong C với malloc, calloc, realloc (dùng con trỏ tạm an toàn) và free.
+ *
+ * Biên dịch: gcc -Wall -Wextra -std=c11 01_c_malloc_calloc_realloc.c -o 01_c_malloc_calloc_realloc
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 

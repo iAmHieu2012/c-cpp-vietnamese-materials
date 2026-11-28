@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 5.1: Bài tập thực hành Templates & Generic Programming (GenericVector, KeyValuePair, Variadic Fold, Generic Filter, JSON if constexpr).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

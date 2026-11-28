@@ -1,3 +1,10 @@
+/**
+ * @file 01_lvalue_vs_rvalue_references.cpp
+ * @brief Bài 6.4: Phân biệt Lvalue, Const Lvalue, Rvalue Reference qua nạp chồng hàm và bản chất của std::move.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_lvalue_vs_rvalue_references.cpp -o 01_lvalue_vs_rvalue_references
+ */
+
 #include <iostream>
 #include <string>
 #include <utility> // std::move

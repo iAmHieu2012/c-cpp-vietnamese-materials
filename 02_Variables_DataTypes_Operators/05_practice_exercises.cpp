@@ -1,3 +1,10 @@
+/**
+ * @file 05_practice_exercises.cpp
+ * @brief Bài 1.2: Bài tập thực hành tổng hợp về đổi giây hh:mm:ss, hoán đổi XOR, tìm max 3 số, bật/tắt/đảo bit và đổi hoa/thường bằng bitwise.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
+ */
+
 #include <stdio.h>
 #include <iostream>
 #include <iomanip>

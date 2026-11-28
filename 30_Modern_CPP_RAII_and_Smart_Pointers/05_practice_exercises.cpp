@@ -1,3 +1,10 @@
+/**
+ * @file 05_practice_exercises.cpp
+ * @brief Bài 6.3: Bài tập thực hành RAII & Smart Pointers (đa hình unique_ptr, BST Rule of Zero, weak_ptr cache, Exception Safety).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
+ */
+
 #include <iostream>
 #include <memory>
 #include <vector>

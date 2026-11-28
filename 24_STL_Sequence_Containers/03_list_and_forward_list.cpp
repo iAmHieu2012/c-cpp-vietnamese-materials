@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 03_list_and_forward_list.cpp
-// Bài 5.2: std::list (Doubly Linked List + splice O(1)) & std::forward_list
-// ============================================================================
+/**
+ * @file 03_list_and_forward_list.cpp
+ * @brief Bài 5.2: Danh sách liên kết đôi std::list (splice O(1), sort, remove_if) và danh sách liên kết đơn std::forward_list.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_list_and_forward_list.cpp -o 03_list_and_forward_list
+ */
 
 #include <forward_list>
 #include <iostream>

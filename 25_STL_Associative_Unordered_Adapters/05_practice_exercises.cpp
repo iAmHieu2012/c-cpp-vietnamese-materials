@@ -1,3 +1,10 @@
+/**
+ * @file 05_practice_exercises.cpp
+ * @brief Bài 5.3: Bài tập thực hành Associative, Unordered Containers & Adapters (Group Anagrams, Top K Frequent, LRU Cache, MedianFinder, std::set).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

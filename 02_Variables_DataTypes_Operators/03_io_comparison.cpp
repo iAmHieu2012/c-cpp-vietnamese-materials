@@ -1,3 +1,10 @@
+/**
+ * @file 03_io_comparison.cpp
+ * @brief Bài 1.2: Minh họa nhập xuất chuẩn trong C++ với std::cin/std::getline, xử lý trôi lệnh và định dạng bằng thư viện iomanip.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_io_comparison.cpp -o 03_io_comparison
+ */
+
 #include <iostream>
 #include <iomanip> // Thư viện bắt buộc để định dạng nâng cao (setw, setprecision, setfill...)
 #include <string>  // Thư viện xử lý chuỗi chuẩn của C++

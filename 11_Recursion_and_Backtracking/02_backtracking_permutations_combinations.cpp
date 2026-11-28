@@ -1,3 +1,10 @@
+/**
+ * @file 02_backtracking_permutations_combinations.cpp
+ * @brief Bài 2.6: Minh họa thuật toán quay lui (Backtracking) sinh toàn bộ hoán vị của N phần tử và tổ hợp chập K của N phần tử.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_backtracking_permutations_combinations.cpp -o 02_backtracking_permutations_combinations
+ */
+
 #include <iostream>
 
 const int MAXN = 20;

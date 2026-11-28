@@ -1,8 +1,9 @@
-// ============================================================================
-// File: 02_open_closed_ocp.cpp
-// Bài 7.5: SOLID Principles - [O] Open/Closed Principle (Nguyên lý Đóng/Mở)
-// "Software entities should be open for extension, but closed for modification."
-// ============================================================================
+/**
+ * @file 02_open_closed_ocp.cpp
+ * @brief Bài 7.5: Nguyên lý Đóng/Mở (OCP) — Đối chiếu bộ lọc sản phẩm cứng nhắc với Specification Pattern mở rộng linh hoạt.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_open_closed_ocp.cpp -o 02_open_closed_ocp
+ */
 
 #include <iostream>
 #include <string>

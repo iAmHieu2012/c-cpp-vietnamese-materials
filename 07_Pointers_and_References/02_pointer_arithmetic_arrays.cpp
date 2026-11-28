@@ -1,3 +1,10 @@
+/**
+ * @file 02_pointer_arithmetic_arrays.cpp
+ * @brief Bài 2.2: Minh họa số học con trỏ, duyệt mảng bằng con trỏ chạy không dùng chỉ số và phép trừ hai con trỏ cùng mảng.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_pointer_arithmetic_arrays.cpp -o 02_pointer_arithmetic_arrays
+ */
+
 #include <iostream>
 
 int main() {

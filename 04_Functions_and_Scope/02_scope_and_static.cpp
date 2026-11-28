@@ -1,3 +1,10 @@
+/**
+ * @file 02_scope_and_static.cpp
+ * @brief Bài 1.4: Minh họa phạm vi biến (global, local, block), hiện tượng che khuất tên (shadowing), toán tử phạm vi :: và biến static cục bộ.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_scope_and_static.cpp -o 02_scope_and_static
+ */
+
 #include <iostream>
 
 // Biến toàn cục (Global variable) - Nằm ở Data Segment, tồn tại suốt chương trình

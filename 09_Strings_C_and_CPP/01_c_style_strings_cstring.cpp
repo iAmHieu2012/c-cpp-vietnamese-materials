@@ -1,3 +1,10 @@
+/**
+ * @file 01_c_style_strings_cstring.cpp
+ * @brief Bài 2.4: Minh họa chuỗi kiểu C với ký tự kết thúc '\0' và các hàm thư viện <cstring> (strlen, strcpy, strcat, strcmp, strtok).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_c_style_strings_cstring.cpp -o 01_c_style_strings_cstring
+ */
+
 #include <iostream>
 #include <cstring> // Thư viện chứa strlen, strcpy, strncpy, strcat, strcmp, strtok
 

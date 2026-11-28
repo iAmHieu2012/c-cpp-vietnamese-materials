@@ -1,3 +1,10 @@
+/**
+ * @file student_grade_manager.cpp
+ * @brief Mini-Project 1: Hệ thống quản lý điểm sinh viên trên console dùng mảng song song (CRUD, tìm kiếm, thống kê lớp và sắp xếp điểm giảm dần).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 student_grade_manager.cpp -o student_grade_manager
+ */
+
 #include <iostream>
 #include <iomanip>
 #include <cmath>

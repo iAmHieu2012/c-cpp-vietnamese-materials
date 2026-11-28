@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 01_binary_tree_traversals.cpp
-// Bài 4.4: Cây Nhị Phân (Binary Tree Traversals: Đệ quy, Khử đệ quy Stack, BFS)
-// ============================================================================
+/**
+ * @file 01_binary_tree_traversals.cpp
+ * @brief Bài 4.4: Duyệt cây nhị phân (DFS đệ quy, In-order khử đệ quy bằng Stack, BFS theo tầng) và tính chiều cao, đường kính cây.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_binary_tree_traversals.cpp -o 01_binary_tree_traversals
+ */
 
 #include <algorithm>
 #include <iostream>

@@ -1,3 +1,10 @@
+/**
+ * @file 03_practice_exercises.cpp
+ * @brief Bài 4.1: 5 bài tập thực hành tối ưu độ phức tạp (số nguyên tố, XOR, Two Sum, Kadane, Fibonacci).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_practice_exercises.cpp -o 03_practice_exercises
+ */
+
 #include <iostream>
 #include <algorithm>
 

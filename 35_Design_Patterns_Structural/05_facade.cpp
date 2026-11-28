@@ -1,3 +1,11 @@
+/**
+ * @file 05_facade.cpp
+ * @brief Bài 7.3: Facade Pattern — Đơn giản hóa quy trình chuyển đổi video phức tạp qua giao diện VideoConverterFacade.
+ * @see https://refactoring.guru/design-patterns/facade
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_facade.cpp -o 05_facade
+ */
+
 #include <iostream>
 #include <string>
 

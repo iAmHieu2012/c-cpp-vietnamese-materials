@@ -1,3 +1,10 @@
+/**
+ * @file 02_cpp_new_delete_and_resize.cpp
+ * @brief Bài 2.3: Minh họa cấp phát động với new/delete trong C++ và cơ chế tự nhân đôi sức chứa mảng động mô phỏng std::vector.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_cpp_new_delete_and_resize.cpp -o 02_cpp_new_delete_and_resize
+ */
+
 #include <iostream>
 
 // Hàm mô phỏng cách std::vector tự động nhân đôi sức chứa (Capacity) khi mảng đầy:

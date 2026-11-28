@@ -1,3 +1,11 @@
+/**
+ * @file 04_prototype.cpp
+ * @brief Bài 7.2: Prototype Pattern — Nhân bản đối tượng đa hình qua phương thức ảo clone() và Prototype Registry.
+ * @see https://refactoring.guru/design-patterns/prototype
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_prototype.cpp -o 04_prototype
+ */
+
 #include <iostream>
 #include <memory>
 #include <string>

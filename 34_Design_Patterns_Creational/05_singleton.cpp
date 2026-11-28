@@ -1,3 +1,11 @@
+/**
+ * @file 05_singleton.cpp
+ * @brief Bài 7.2: Singleton Pattern — Cài đặt Meyers' Thread-Safe Singleton cho DatabaseConfig và kiểm thử đa luồng.
+ * @see https://refactoring.guru/design-patterns/singleton
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 -pthread 05_singleton.cpp -o 05_singleton
+ */
+
 #include <iostream>
 #include <string>
 #include <thread>

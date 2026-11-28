@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 04_mediator.cpp
-// Bài 7.4: Behavioral Design Patterns - Mediator Pattern (Trung gian điều phối)
-// Tham khảo: https://refactoring.guru/design-patterns/mediator
-// ============================================================================
+/**
+ * @file 04_mediator.cpp
+ * @brief Bài 7.4: Mediator Pattern — Đài kiểm soát không lưu AirportControlTower điều phối liên lạc và hạ cánh giữa các máy bay.
+ * @see https://refactoring.guru/design-patterns/mediator
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_mediator.cpp -o 04_mediator
+ */
 
 #include <iostream>
 #include <string>

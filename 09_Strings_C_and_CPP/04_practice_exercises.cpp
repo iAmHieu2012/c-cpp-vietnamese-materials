@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 2.4: Bài tập thực hành xử lý chuỗi gồm kiểm tra Palindrome, kiểm tra Anagram, nén RLE, tạo email tự động từ họ tên và tính tổng số nguyên ẩn trong chuỗi.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <string>
 #include <sstream>

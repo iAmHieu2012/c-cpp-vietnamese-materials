@@ -1,3 +1,10 @@
+/**
+ * @file 03_rule_of_five_move_semantics.cpp
+ * @brief Bài 3.3: Minh họa Rule of Five và Move Semantics O(1) với std::move và noexcept qua lớp Buffer.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_rule_of_five_move_semantics.cpp -o 03_rule_of_five_move_semantics
+ */
+
 #include <iostream>
 #include <utility> // std::move
 

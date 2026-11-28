@@ -1,3 +1,10 @@
+/**
+ * @file 05_practice_exercises.cpp
+ * @brief Bài 5.2: Bài tập thực hành STL Sequence Containers (Sliding Window Max, Erase-Remove, TextEditor, BrowserHistory, list::merge).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
+ */
+
 #include <iostream>
 #include <vector>
 #include <deque>

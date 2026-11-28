@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 11_practice_exercises.cpp
-// Bài 7.4: Bài tập thực hành tổng hợp - Nhóm Mẫu Hành Vi (Behavioral Patterns)
-// ============================================================================
+/**
+ * @file 11_practice_exercises.cpp
+ * @brief Bài 7.4: Bài tập thực hành tổng hợp nhóm mẫu hành vi (Chain of Responsibility, Command, Strategy, State, Observer).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 11_practice_exercises.cpp -o 11_practice_exercises
+ */
 
 #include <functional>
 #include <iomanip>

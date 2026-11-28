@@ -61,7 +61,7 @@ Cả hai đều chia bài toán lớn thành các bài toán con nhỏ hơn, nh�
 
 ---
 
-## 4. Quay Lui (Backtracking) & Tham Lam (Greedy) (`01_backtracking.cpp`, `02_greedy_algorithms.cpp`)
+## 4. Quay Lui (Backtracking) & Tham Lam (Greedy) (`03_backtracking.cpp`, `04_greedy_algorithms.cpp`)
 
 ### 4.1. Quay lui (Backtracking: Choose $\rightarrow$ Explore $\rightarrow$ Unchoose)
 
@@ -75,7 +75,7 @@ Cả hai đều chia bài toán lớn thành các bài toán con nhỏ hơn, nh�
 
 ---
 
-## 5. Quy Hoạch Động (Dynamic Programming — DP) (`03_dynamic_programming.cpp`)
+## 5. Quy Hoạch Động (Dynamic Programming — DP) (`05_dp_1d_memo_vs_tabulation.cpp`, `06_dp_2d_knapsack_and_lcs.cpp`)
 
 ### 5.1. Quy trình 4 bước giải mọi bài toán Quy hoạch động
 
@@ -96,23 +96,35 @@ Cả hai đều chia bài toán lớn thành các bài toán con nhỏ hơn, nh�
 
 ## 6. Danh Sách File Thực Hành & Lệnh Biên Dịch
 
-* `01_backtracking.cpp`: Sinh toàn bộ tập con (Subsets) & bài toán N-Queens (tối ưu mảng đánh dấu $O(1)$).
-* `02_greedy_algorithms.cpp`: Activity Selection (chọn lịch họp) & Fractional Knapsack.
-* `03_dynamic_programming.cpp`: 0/1 Knapsack (so sánh Top-Down Memoization vs Bottom-Up 1D Space $O(W)$) & LIS tối ưu $O(N \log N)$.
-* `04_practice_exercises.cpp`: 5 bài tập kinh điển (Combination Sum có cắt tỉa nhánh, Jump Game Greedy $O(N)$, Coin Change DP, Longest Common Subsequence LCS, Edit Distance - Levenshtein).
+* `01_two_pointers_and_sliding_window.cpp`: **Two Pointers** (Container With Most Water) & **Sliding Window** (Đoạn con ngắn nhất tổng $\ge$ target, Chuỗi con dài nhất không lặp ký tự — $O(N)$).
+* `02_divide_and_conquer.cpp`: **Chia để trị (Divide & Conquer)** — Lũy thừa nhị phân $a^n \bmod m$ ($O(\log N)$), Maximum Subarray Sum ($O(N \log N)$), Majority Element.
+* `03_backtracking.cpp`: **Quay lui (Backtracking)** — Sinh toàn bộ tập con (Subsets) & bài toán N-Queens ($N = 8$) tối ưu mảng đánh dấu $O(1)$.
+* `04_greedy_algorithms.cpp`: **Tham lam (Greedy)** — Activity Selection, Fractional Knapsack & phản ví dụ khi Greedy thất bại trên Coin Change.
+* `05_dp_1d_memo_vs_tabulation.cpp`: **Quy hoạch động 1 chiều (1D DP)** — So sánh Top-Down Memoization vs Bottom-Up $O(1)$ Space (House Robber), Coin Change & LIS ($O(N^2)$ vs $O(N \log N)$).
+* `06_dp_2d_knapsack_and_lcs.cpp`: **Quy hoạch động 2 chiều (2D DP)** — 0/1 Knapsack kèm truy vết đồ vật đã chọn vs tối ưu 1D Space $O(W)$, và LCS truy vết chuỗi con chung dài nhất.
+* `07_practice_exercises.cpp`: 5 bài tập kinh điển (Combination Sum có cắt tỉa nhánh, Jump Game Greedy $O(N)$, Coin Change DP, Longest Common Subsequence LCS, Edit Distance - Levenshtein).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
 ```bash
-g++ -Wall -Wextra -std=c++17 01_backtracking.cpp -o dsa_backtrack
-./dsa_backtrack
+g++ -Wall -Wextra -std=c++17 01_two_pointers_and_sliding_window.cpp -o 01_two_pointers_and_sliding_window
+./01_two_pointers_and_sliding_window
 
-g++ -Wall -Wextra -std=c++17 02_greedy_algorithms.cpp -o dsa_greedy
-./dsa_greedy
+g++ -Wall -Wextra -std=c++17 02_divide_and_conquer.cpp -o 02_divide_and_conquer
+./02_divide_and_conquer
 
-g++ -Wall -Wextra -std=c++17 03_dynamic_programming.cpp -o dsa_dp
-./dsa_dp
+g++ -Wall -Wextra -std=c++17 03_backtracking.cpp -o 03_backtracking
+./03_backtracking
 
-g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o dsa_paradigms_ex
-./dsa_paradigms_ex
+g++ -Wall -Wextra -std=c++17 04_greedy_algorithms.cpp -o 04_greedy_algorithms
+./04_greedy_algorithms
+
+g++ -Wall -Wextra -std=c++17 05_dp_1d_memo_vs_tabulation.cpp -o 05_dp_1d_memo_vs_tabulation
+./05_dp_1d_memo_vs_tabulation
+
+g++ -Wall -Wextra -std=c++17 06_dp_2d_knapsack_and_lcs.cpp -o 06_dp_2d_knapsack_and_lcs
+./06_dp_2d_knapsack_and_lcs
+
+g++ -Wall -Wextra -std=c++17 07_practice_exercises.cpp -o 07_practice_exercises
+./07_practice_exercises
 ```

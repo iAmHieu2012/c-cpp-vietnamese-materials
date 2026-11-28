@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 10_visitor.cpp
-// Bài 7.4: Behavioral Design Patterns - Visitor Pattern (Double Dispatch)
-// Tham khảo: https://refactoring.guru/design-patterns/visitor
-// ============================================================================
+/**
+ * @file 10_visitor.cpp
+ * @brief Bài 7.4: Visitor Pattern — Kỹ thuật Double Dispatch áp dụng báo giá bảo hiểm và xuất XML trên danh sách công trình.
+ * @see https://refactoring.guru/design-patterns/visitor
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 10_visitor.cpp -o 10_visitor
+ */
 
 #include <iomanip>
 #include <iostream>

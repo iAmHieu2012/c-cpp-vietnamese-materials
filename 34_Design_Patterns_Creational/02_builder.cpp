@@ -1,3 +1,11 @@
+/**
+ * @file 02_builder.cpp
+ * @brief Bài 7.2: Builder Pattern — Lắp ráp cấu hình máy tính từng bước bằng Fluent Builder và ComputerDirector.
+ * @see https://refactoring.guru/design-patterns/builder
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_builder.cpp -o 02_builder
+ */
+
 #include <iostream>
 #include <string>
 

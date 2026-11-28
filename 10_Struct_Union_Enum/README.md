@@ -106,8 +106,9 @@ Kiểu liệt kê giúp thay thế các "con số ma thuật" (Magic Numbers nh�
 
 * `01_struct_basics_and_pointers.cpp`: Khai báo `struct` lồng nhau, phân biệt toán tử `.` và `->`, truyền `const &` và cấp phát động mảng `struct`.
 * `02_memory_alignment_padding.cpp`: Dùng `sizeof()` và `offsetof()` kiểm chứng Struct Padding trên `BadLayout`, `GoodLayout` và `#pragma pack(1)`.
-* `03_union_and_enum_class.cpp`: Kiểm chứng địa chỉ trùng khớp của `union` qua bài toán tách IPv4 32-bit và sử dụng `enum class`.
-* `04_practice_exercises.cpp`: Giải 5 bài tập tổng hợp (`struct Fraction`, Hình học 2D, Quản lý Sinh viên bằng `struct`, Khoảng cách thời gian `struct Time`, và `TaggedValue` kết hợp `union` + `enum class`).
+* `03_union_shared_memory.cpp`: Minh họa bản chất dùng chung vùng nhớ của `union` qua chuyển đổi IPv4 32-bit thành 4 octets, kiểm tra Little-Endian và Tagged Union cơ bản.
+* `04_enum_and_enum_class.cpp`: So sánh `enum` kiểu C (rò rỉ tên phạm vi, ép kiểu ngầm sang `int`) và `enum class` C++11 (an toàn kiểu, chỉ định kiểu nền `: uint8_t`, dùng với `switch-case`).
+* `05_practice_exercises.cpp`: Giải 5 bài tập tổng hợp (`struct Fraction`, Hình học 2D, Quản lý Sinh viên bằng `struct`, Khoảng cách thời gian `struct Time`, và `TaggedValue` kết hợp `union` + `enum class`).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
@@ -118,9 +119,12 @@ g++ -Wall -Wextra -std=c++17 01_struct_basics_and_pointers.cpp -o struct_basics
 g++ -Wall -Wextra -std=c++17 02_memory_alignment_padding.cpp -o struct_padding
 ./struct_padding
 
-g++ -Wall -Wextra -std=c++17 03_union_and_enum_class.cpp -o union_enum
-./union_enum
+g++ -Wall -Wextra -std=c++17 03_union_shared_memory.cpp -o union_memory
+./union_memory
 
-g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o struct_practice
+g++ -Wall -Wextra -std=c++17 04_enum_and_enum_class.cpp -o enum_class
+./enum_class
+
+g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o struct_practice
 ./struct_practice
 ```

@@ -1,3 +1,10 @@
+/**
+ * @file 01_time_complexity_benchmark.cpp
+ * @brief Bài 4.1: Đo đạc (benchmark) thời gian thực tế các bậc độ phức tạp Big-O từ O(1) đến O(2^N).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_time_complexity_benchmark.cpp -o 01_time_complexity_benchmark
+ */
+
 #include <iostream>
 #include <chrono>
 #include <iomanip>

@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 02_mutex_and_lock_guards.cpp
-// Bài 7.1: Tránh Race Condition với <mutex> (std::mutex, lock_guard, unique_lock)
-// ============================================================================
+/**
+ * @file 02_mutex_and_lock_guards.cpp
+ * @brief Bài 7.1: Chống Race Condition với std::mutex, std::lock_guard và mở khóa linh hoạt bằng std::unique_lock.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 -pthread 02_mutex_and_lock_guards.cpp -o 02_mutex_and_lock_guards
+ */
 
 #include <iostream>
 #include <mutex>

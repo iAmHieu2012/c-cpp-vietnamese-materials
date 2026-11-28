@@ -1,3 +1,10 @@
+/**
+ * @file 03_stringstream_word_processing.cpp
+ * @brief Bài 2.4: Minh họa xử lý chuỗi với std::stringstream để chuẩn hóa họ tên và tách dữ liệu định dạng CSV bằng std::getline.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_stringstream_word_processing.cpp -o 03_stringstream_word_processing
+ */
+
 #include <iostream>
 #include <string>
 #include <sstream> // Thư viện chứa std::stringstream

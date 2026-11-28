@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 02_deque_double_ended_queue.cpp
-// Bài 5.2: std::deque (Hàng đợi 2 đầu: Map of Chunks, O(1) 2 đầu + Random Access)
-// ============================================================================
+/**
+ * @file 02_deque_double_ended_queue.cpp
+ * @brief Bài 5.2: Hàng đợi hai đầu std::deque (thêm/xóa O(1) ở hai đầu, truy cập ngẫu nhiên) và ứng dụng bộ đệm log có giới hạn.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_deque_double_ended_queue.cpp -o 02_deque_double_ended_queue
+ */
 
 #include <deque>
 #include <iostream>

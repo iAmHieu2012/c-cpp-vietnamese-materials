@@ -1,3 +1,10 @@
+/**
+ * @file 01_memory_segments_address.cpp
+ * @brief Bài 2.1: Minh họa địa chỉ thực tế trên RAM của 5 phân vùng bộ nhớ (Text, Data/.rodata, BSS, Heap và Stack).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_memory_segments_address.cpp -o 01_memory_segments_address
+ */
+
 #include <iostream>
 #include <cstdlib> // Dùng cho malloc/free
 

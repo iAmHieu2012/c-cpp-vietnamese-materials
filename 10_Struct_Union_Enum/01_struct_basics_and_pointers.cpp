@@ -1,3 +1,10 @@
+/**
+ * @file 01_struct_basics_and_pointers.cpp
+ * @brief Bài 2.5: Minh họa struct lồng nhau, khởi tạo thành viên mặc định, truyền tham chiếu hằng, con trỏ struct (->) và mảng struct cấp phát động trên Heap.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_struct_basics_and_pointers.cpp -o 01_struct_basics_and_pointers
+ */
+
 #include <iostream>
 #include <string>
 #include <iomanip>

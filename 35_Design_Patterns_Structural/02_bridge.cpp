@@ -1,3 +1,11 @@
+/**
+ * @file 02_bridge.cpp
+ * @brief Bài 7.3: Bridge Pattern — Tách rời hệ phân cấp hình học Shape khỏi API kết xuất đồ họa (OpenGL, Vulkan).
+ * @see https://refactoring.guru/design-patterns/bridge
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_bridge.cpp -o 02_bridge
+ */
+
 #include <iostream>
 #include <string>
 

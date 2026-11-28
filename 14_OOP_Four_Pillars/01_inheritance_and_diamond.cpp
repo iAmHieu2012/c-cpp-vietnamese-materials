@@ -1,3 +1,10 @@
+/**
+ * @file 01_inheritance_and_diamond.cpp
+ * @brief Bài 3.2: Đa kế thừa và giải quyết Diamond Problem bằng Virtual Inheritance (Device -> Printer, Scanner -> AllInOne).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_inheritance_and_diamond.cpp -o 01_inheritance_and_diamond
+ */
+
 #include <iostream>
 #include <string>
 

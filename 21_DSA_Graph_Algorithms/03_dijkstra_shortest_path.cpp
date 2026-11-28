@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 03_dijkstra_shortest_path.cpp
-// Bài 4.6: Thuật toán Dijkstra (Đường đi ngắn nhất từ 1 nguồn với cạnh không âm)
-// ============================================================================
+/**
+ * @file 03_dijkstra_shortest_path.cpp
+ * @brief Bài 4.6: Thuật toán Dijkstra tìm đường đi ngắn nhất từ một nguồn với cạnh không âm bằng Min-Heap và truy vết lộ trình.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_dijkstra_shortest_path.cpp -o 03_dijkstra_shortest_path
+ */
 
 #include <algorithm>
 #include <iostream>

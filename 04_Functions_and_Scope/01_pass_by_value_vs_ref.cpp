@@ -1,3 +1,10 @@
+/**
+ * @file 01_pass_by_value_vs_ref.cpp
+ * @brief Bài 1.4: So sánh 4 cách truyền tham số vào hàm gồm tham trị, con trỏ, tham chiếu (&) và tham chiếu hằng (const &).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_pass_by_value_vs_ref.cpp -o 01_pass_by_value_vs_ref
+ */
+
 #include <iostream>
 
 // 1. TRUYỀN THAM TRỊ (Pass by Value - Dùng cho cả C và C++)

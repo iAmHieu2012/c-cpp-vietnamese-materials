@@ -1,3 +1,10 @@
+/**
+ * @file 01_functor_basics_and_stateful.cpp
+ * @brief Bài 5.5: Functor cơ bản, Stateful Functor (RangeFilter, StatsCollector) và các functor dựng sẵn trong <functional>.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_functor_basics_and_stateful.cpp -o 01_functor_basics_and_stateful
+ */
+
 #include <iostream>
 #include <vector>
 #include <algorithm>

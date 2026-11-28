@@ -1,3 +1,10 @@
+/**
+ * @file 04_weak_ptr_circular_reference.cpp
+ * @brief Bài 6.3: Phá vỡ vòng lặp tham chiếu (Circular Reference) của std::shared_ptr bằng std::weak_ptr và .lock().
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_weak_ptr_circular_reference.cpp -o 04_weak_ptr_circular_reference
+ */
+
 #include <iostream>
 #include <memory> // std::shared_ptr, std::weak_ptr
 #include <string>

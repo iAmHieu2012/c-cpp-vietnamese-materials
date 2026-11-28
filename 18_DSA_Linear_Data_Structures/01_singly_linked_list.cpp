@@ -1,3 +1,10 @@
+/**
+ * @file 01_singly_linked_list.cpp
+ * @brief Bài 4.3: Cài đặt danh sách liên kết đơn (Singly Linked List) với thêm, xóa, và đảo ngược tại chỗ O(1) bộ nhớ.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_singly_linked_list.cpp -o 01_singly_linked_list
+ */
+
 #include <iostream>
 
 class SinglyLinkedList {

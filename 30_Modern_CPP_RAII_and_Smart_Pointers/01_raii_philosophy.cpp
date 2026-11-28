@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 01_raii_philosophy.cpp
-// Bài 6.3: Triết lý RAII (Resource Acquisition Is Initialization & Exception Safety)
-// ============================================================================
+/**
+ * @file 01_raii_philosophy.cpp
+ * @brief Bài 6.3: Triết lý RAII gắn vòng đời tài nguyên (FILE*, bộ nhớ Heap) với Stack và an toàn ngoại lệ.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_raii_philosophy.cpp -o 01_raii_philosophy
+ */
 
 #include <cstdio>
 #include <iostream>

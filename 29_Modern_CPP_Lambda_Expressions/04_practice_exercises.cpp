@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 6.2: Bài tập thực hành Lambda Expressions (callbacks, bộ sinh Fibonacci, pipeline STL, đệ quy và validator).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

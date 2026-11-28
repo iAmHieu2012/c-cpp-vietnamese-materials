@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 02_dfs_cycle_and_topological_sort.cpp
-// Bài 4.6: Duyệt chiều sâu DFS, Phát hiện Chu trình 3 màu & Sắp xếp Tô-pô (Topological Sort)
-// ============================================================================
+/**
+ * @file 02_dfs_cycle_and_topological_sort.cpp
+ * @brief Bài 4.6: Duyệt chiều sâu DFS, đếm thành phần liên thông, phát hiện chu trình đồ thị có hướng (3 màu) và sắp xếp Tô-pô (Kahn).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_dfs_cycle_and_topological_sort.cpp -o 02_dfs_cycle_and_topological_sort
+ */
 
 #include <iostream>
 #include <queue>

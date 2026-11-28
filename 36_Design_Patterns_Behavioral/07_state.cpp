@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 07_state.cpp
-// Bài 7.4: Behavioral Design Patterns - State Pattern (Máy trạng thái)
-// Tham khảo: https://refactoring.guru/design-patterns/state
-// ============================================================================
+/**
+ * @file 07_state.cpp
+ * @brief Bài 7.4: State Pattern — Máy trạng thái quản lý vòng đời đơn hàng thương mại điện tử (Pending, Paid, Shipped, Delivered, Cancelled).
+ * @see https://refactoring.guru/design-patterns/state
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 07_state.cpp -o 07_state
+ */
 
 #include <iostream>
 #include <memory>

@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 03_merge_sort.cpp
-// Bài 4.2: Merge Sort (Top-Down, Bottom-Up, Tính ổn định Stable & Inversion Count)
-// ============================================================================
+/**
+ * @file 03_merge_sort.cpp
+ * @brief Bài 4.2: Thuật toán Merge Sort (Top-Down, Bottom-Up), tính ổn định (Stable) và đếm cặp nghịch thế.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_merge_sort.cpp -o 03_merge_sort
+ */
 
 #include <algorithm>
 #include <iostream>

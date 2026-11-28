@@ -1,3 +1,11 @@
+/**
+ * @file 07_proxy.cpp
+ * @brief Bài 7.3: Proxy Pattern — Cài đặt Virtual Proxy (LazyImageProxy) trì hoãn tải ảnh độ phân giải cao cho tới khi cần hiển thị.
+ * @see https://refactoring.guru/design-patterns/proxy
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 07_proxy.cpp -o 07_proxy
+ */
+
 #include <iostream>
 #include <string>
 #include <memory>

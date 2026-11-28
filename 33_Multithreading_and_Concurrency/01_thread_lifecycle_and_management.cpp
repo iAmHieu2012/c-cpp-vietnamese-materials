@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 01_thread_lifecycle_and_management.cpp
-// Bài 7.1: Thư viện <thread> (Tạo luồng, join, detach, std::ref & RAII ScopedThread)
-// ============================================================================
+/**
+ * @file 01_thread_lifecycle_and_management.cpp
+ * @brief Bài 7.1: Quản lý vòng đời luồng với std::thread, truyền tham chiếu std::ref, join và lớp bọc RAII ScopedThread.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 -pthread 01_thread_lifecycle_and_management.cpp -o 01_thread_lifecycle_and_management
+ */
 
 #include <functional>
 #include <iostream>

@@ -1,3 +1,10 @@
+/**
+ * @file 06_practice_exercises.cpp
+ * @brief Bài 7.2: Bài tập thực hành tổng hợp 5 mẫu thiết kế khởi tạo (Abstract Factory, Builder, Factory Method, Prototype, Singleton).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 06_practice_exercises.cpp -o 06_practice_exercises
+ */
+
 #include <iostream>
 #include <memory>
 #include <string>

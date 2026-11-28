@@ -88,8 +88,9 @@ Thay vì duyệt lại toàn bộ bàn cờ $N \times N$ mỗi khi đặt quân 
 
 * `01_call_stack_and_types.cpp`: In truy vết Push/Pop Call Stack của Giai thừa, so sánh Đệ quy tuyến tính, Đệ quy đuôi và Đệ quy nhị phân.
 * `02_backtracking_permutations_combinations.cpp`: Áp dụng khuôn mẫu Quay lui sinh Hoán vị $N!$ và Tổ hợp $C(N, K)$.
-* `03_n_queens_and_sudoku.cpp`: Giải bài toán 8-Queens (kiểm tra $O(1)$) và giải bàn cờ Sudoku $9 \times 9$.
-* `04_practice_exercises.cpp`: Giải 5 bài tập thực chiến (Lũy thừa nhị phân $O(\log N)$, Tháp Hà Nội, Chuỗi nhị phân không có hai số `1` kề nhau, Subset Sum, Chuột thoát Mê cung).
+* `03_n_queens.cpp`: Giải bài toán N-Queens tối ưu kiểm tra cột và đường chéo trong $O(1)$, in bàn cờ nghiệm mẫu và tổng số nghiệm cho $N = 4$ và $N = 8$.
+* `04_sudoku_solver.cpp`: Bộ giải Sudoku $9 \times 9$ bằng Quay lui (Backtracking) kết hợp cắt tỉa ràng buộc hợp lệ, in bàn cờ dạng lưới $3 \times 3$ trước và sau khi giải.
+* `05_practice_exercises.cpp`: Giải 5 bài tập thực chiến (Lũy thừa nhị phân $O(\log N)$, Tháp Hà Nội, Chuỗi nhị phân không có hai số `1` kề nhau, Subset Sum, Chuột thoát Mê cung).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
@@ -100,9 +101,12 @@ g++ -Wall -Wextra -std=c++17 01_call_stack_and_types.cpp -o rec_types
 g++ -Wall -Wextra -std=c++17 02_backtracking_permutations_combinations.cpp -o backtrack_basic
 ./backtrack_basic
 
-g++ -Wall -Wextra -std=c++17 03_n_queens_and_sudoku.cpp -o nqueens_sudoku
-./nqueens_sudoku
+g++ -Wall -Wextra -std=c++17 03_n_queens.cpp -o n_queens
+./n_queens
 
-g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o rec_practice
+g++ -Wall -Wextra -std=c++17 04_sudoku_solver.cpp -o sudoku_solver
+./sudoku_solver
+
+g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o rec_practice
 ./rec_practice
 ```

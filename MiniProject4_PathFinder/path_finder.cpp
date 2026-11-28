@@ -1,3 +1,10 @@
+/**
+ * @file path_finder.cpp
+ * @brief Mini-Project 4: Hệ thống tìm đường và quy hoạch mạng lưới giao thông (Dijkstra, BFS, Kruskal MST với DSU, DFS liên thông).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 path_finder.cpp -o path_finder
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

@@ -1,3 +1,10 @@
+/**
+ * @file 06_practice_exercises.cpp
+ * @brief Bài 4.4: 5 bài tập thực hành về cây, Heap và Trie (chiều cao/đảo cây, Validate BST, LCA, Kth Largest, Autocomplete).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 06_practice_exercises.cpp -o 06_practice_exercises
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

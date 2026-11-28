@@ -49,7 +49,7 @@ Khi hai khóa khác nhau ($K_1 \ne K_2$) có cùng chỉ số `hash(K1) % M == h
                                          (Gốc: step = 0) (Trượt: step=1) (Trượt: step=2)
 ```
 
-| Tiêu chí đối chiếu | 1. Separate Chaining *(Dây chuyền — `01_...cpp`)* | 2. Open Addressing *(Thăm dò mở — `02_...cpp`)* |
+| Tiêu chí đối chiếu | 1. Separate Chaining *(Dây chuyền — `02_separate_chaining_hash_table.cpp`)* | 2. Open Addressing *(Thăm dò mở — `03_open_addressing_probing.cpp`)* |
 | :--- | :--- | :--- |
 | **Cấu trúc bộ nhớ** | Mảng con trỏ `Node**` trên Heap + các Node cấp phát rời rạc. | **Một mảng phẳng liên tiếp duy nhất** (`std::vector<Slot>`), không dùng con trỏ Node. |
 | **Hệ số tải ($\alpha = N / M$)** | Cho phép $\alpha \ge 1.0$ (thường Rehash khi **$\alpha > 0.75$**). | Bắt buộc **$\alpha < 1.0$** (thường Rehash ngay khi **$\alpha > 0.5 - 0.7$**). |
@@ -93,23 +93,27 @@ Khi ô gốc `h = hash(key) % M` đã bị chiếm, Open Addressing dò tìm ô 
 
 ## 5. Danh Sách File Thực Hành & Lệnh Biên Dịch
 
-* `01_hash_functions_and_chaining.cpp`: So sánh hàm băm `djb2` & `FNV-1a`, cài đặt `ChainingHashTable` kèm Dynamic Rehashing.
-* `02_open_addressing_probing.cpp`: Cài đặt `LinearProbingHashTable` và `QuadraticProbingHashTable` kèm cơ chế xóa Tombstone (`DELETED`) và Rehashing.
-* `03_hash_table_applications.cpp`: 3 ứng dụng thực chiến (Đếm tần suất từ, Phát hiện phần tử trùng trong cửa sổ $K$, và Memoization Cache).
-* `04_practice_exercises.cpp`: Giải 5 bài tập phỏng vấn kinh điển về Hash Table (Two Sum $O(N)$, First Unique Character, Subarray Sum Equals K, Longest Consecutive Sequence $O(N)$, Isomorphic Strings).
+* `01_hash_functions.cpp`: So sánh 4 hàm băm (**Simple Sum**, **`djb2`**, **`FNV-1a` 64-bit**, **Polynomial Rolling Hash**) và thực nghiệm đo tỷ lệ đụng độ (Collision Benchmark) + hiệu ứng tuyết lở.
+* `02_separate_chaining_hash_table.cpp`: Cài đặt thủ công `ChainingHashTable` theo phương pháp Dây chuyền (Separate Chaining) kèm **Dynamic Rehashing** khi Load Factor $\alpha > 0.75$.
+* `03_open_addressing_probing.cpp`: Cài đặt `OpenAddressingHashTable` hỗ trợ **Linear Probing** vs **Quadratic Probing** kèm cơ chế xóa **Tombstone (`DELETED`)**.
+* `04_hash_table_applications.cpp`: 3 ứng dụng thực chiến (Đếm tần suất từ, Phát hiện trùng lặp trong cửa sổ trượt $K$, và Memoization Cache tăng tốc đệ quy).
+* `05_practice_exercises.cpp`: Giải 5 bài tập phỏng vấn kinh điển về Hash Table (Two Sum $O(N)$, First Unique Character, Subarray Sum Equals K, Longest Consecutive Sequence $O(N)$, Isomorphic Strings).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
 ```bash
-g++ -Wall -Wextra -std=c++17 01_hash_functions_and_chaining.cpp -o hash_chaining
-./hash_chaining
+g++ -Wall -Wextra -std=c++17 01_hash_functions.cpp -o 01_hash_functions
+./01_hash_functions
 
-g++ -Wall -Wextra -std=c++17 02_open_addressing_probing.cpp -o hash_probing
-./hash_probing
+g++ -Wall -Wextra -std=c++17 02_separate_chaining_hash_table.cpp -o 02_separate_chaining_hash_table
+./02_separate_chaining_hash_table
 
-g++ -Wall -Wextra -std=c++17 03_hash_table_applications.cpp -o hash_apps
-./hash_apps
+g++ -Wall -Wextra -std=c++17 03_open_addressing_probing.cpp -o 03_open_addressing_probing
+./03_open_addressing_probing
 
-g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o hash_exercises
-./hash_exercises
+g++ -Wall -Wextra -std=c++17 04_hash_table_applications.cpp -o 04_hash_table_applications
+./04_hash_table_applications
+
+g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
+./05_practice_exercises
 ```

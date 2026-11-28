@@ -1,3 +1,11 @@
+/**
+ * @file 03_factory_method.cpp
+ * @brief Bài 7.2: Factory Method Pattern — Nhường quyền khởi tạo phương tiện vận tải (Truck, Ship, Airplane) cho các lớp Logistics con.
+ * @see https://refactoring.guru/design-patterns/factory-method
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_factory_method.cpp -o 03_factory_method
+ */
+
 #include <iostream>
 #include <memory>
 #include <string>

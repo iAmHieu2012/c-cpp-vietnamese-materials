@@ -1,3 +1,10 @@
+/**
+ * @file 03_double_and_void_pointers.cpp
+ * @brief Bài 2.2: Minh họa con trỏ cấp 2 (hoán đổi con trỏ chuỗi kiểu C) và con trỏ đa năng void* cùng ép kiểu an toàn.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_double_and_void_pointers.cpp -o 03_double_and_void_pointers
+ */
+
 #include <iostream>
 
 // Hàm đổi hướng trỏ của 2 con trỏ bằng Con trỏ cấp 2 (Chuẩn ngôn ngữ C)

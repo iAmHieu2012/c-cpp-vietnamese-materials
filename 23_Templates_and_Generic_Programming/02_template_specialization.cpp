@@ -1,3 +1,10 @@
+/**
+ * @file 02_template_specialization.cpp
+ * @brief Bài 5.1: Chuyên biệt hóa khuôn mẫu (Full Specialization cho hàm/lớp và Partial Specialization cho kiểu con trỏ T*).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_template_specialization.cpp -o 02_template_specialization
+ */
+
 #include <iostream>
 #include <cstring>
 #include <string>

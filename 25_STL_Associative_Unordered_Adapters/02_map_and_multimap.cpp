@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 02_map_and_multimap.cpp
-// Bài 5.3: std::map & std::multimap (operator[] vs find vs try_emplace, equal_range)
-// ============================================================================
+/**
+ * @file 02_map_and_multimap.cpp
+ * @brief Bài 5.3: Sử dụng std::map (try_emplace C++17, tra cứu an toàn bằng find) và std::multimap với truy vấn equal_range.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_map_and_multimap.cpp -o 02_map_and_multimap
+ */
 
 #include <iostream>
 #include <map>

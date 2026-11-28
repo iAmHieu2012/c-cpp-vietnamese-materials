@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 1.4: Menu bài tập thực hành về hàm gồm số nguyên tố thuận nghịch, phân tích số qua tham chiếu, tính tổ hợp C(n, k), sắp xếp 3 biến và nạp chồng hàm tính diện tích.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <cmath>   // Dùng cho std::sqrt, std::abs
 #include <iomanip> // Dùng cho std::fixed, std::setprecision

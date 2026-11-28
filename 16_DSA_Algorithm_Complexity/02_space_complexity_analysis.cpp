@@ -1,3 +1,10 @@
+/**
+ * @file 02_space_complexity_analysis.cpp
+ * @brief Bài 4.1: Phân tích và so sánh độ phức tạp không gian O(N) và O(1) (đảo mảng, đệ quy vs vòng lặp).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_space_complexity_analysis.cpp -o 02_space_complexity_analysis
+ */
+
 #include <iostream>
 
 // Cách 1: Đảo ngược mảng dùng mảng phụ -> Time: O(N), Space: O(N)

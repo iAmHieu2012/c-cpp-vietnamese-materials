@@ -1,3 +1,10 @@
+/**
+ * @file 01_shallow_vs_deep_copy.cpp
+ * @brief Bài 3.3: Minh họa Deep Copy Constructor cấp phát vùng nhớ Heap độc lập tránh lỗi Shallow Copy và Double Free qua lớp SafeString.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_shallow_vs_deep_copy.cpp -o 01_shallow_vs_deep_copy
+ */
+
 #include <iostream>
 #include <cstring>
 

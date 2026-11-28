@@ -1,3 +1,10 @@
+/**
+ * @file 01_sizeof_and_limits.cpp
+ * @brief Bài 1.2: Kiểm tra kích thước (sizeof) các kiểu dữ liệu cơ bản, tràn số nguyên (overflow/underflow) và sai số dấu phẩy động.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_sizeof_and_limits.cpp -o 01_sizeof_and_limits
+ */
+
 #include <climits>
 #include <iostream>
 

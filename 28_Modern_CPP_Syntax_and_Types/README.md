@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa các tiện ích cú pháp và kiểu dữ liệu 
 
 ---
 
-## 1. Suy Luận Kiểu (`auto`, `decltype`) & Vòng Lặp Range-Based `for` (`01_auto_decltype_constexpr.cpp`)
+## 1. Suy Luận Kiểu (`auto`, `decltype`) & Vòng Lặp Range-Based `for` (`01_auto_decltype_and_range_for.cpp`, `02_uniform_init_nullptr_constexpr.cpp`)
 
 ### 1.1. Quy tắc suy luận kiểu của `auto` (Compile-Time Type Deduction)
 
@@ -33,7 +33,7 @@ Tài liệu hệ thống hóa các tiện ích cú pháp và kiểu dữ liệu 
 
 ---
 
-## 2. Structured Bindings & `std::string_view` (C++17) (`02_structured_bindings_string_view.cpp`)
+## 2. Structured Bindings & `std::string_view` (C++17) (`03_structured_bindings.cpp`, `04_string_view.cpp`)
 
 ### 2.1. Structured Bindings (`auto [a, b, c] = ...`)
 
@@ -64,7 +64,7 @@ Khi truyền một chuỗi `"Hello World"` hoặc cắt chuỗi con `s.substr(po
 
 ---
 
-## 3. Bộ Ba Kiểu Dữ Liệu An Toàn C++17: `std::optional`, `std::variant` & `std::any` (`03_optional_variant_any.cpp`)
+## 3. Bộ Ba Kiểu Dữ Liệu An Toàn C++17: `std::optional`, `std::variant` & `std::any` (`05_optional_variant_any.cpp`)
 
 | Kiểu C++17 | Thư viện | Vấn đề cũ nó thay thế | Bản chất & Cách sử dụng chuẩn |
 | :--- | :---: | :--- | :--- |
@@ -78,9 +78,10 @@ Khi truyền một chuỗi `"Hello World"` hoặc cắt chuỗi con `s.substr(po
 
 * `01_auto_decltype_and_range_for.cpp`: Suy luận kiểu `auto`, `decltype` và vòng lặp Range-based `for (const auto& x : container)`.
 * `02_uniform_init_nullptr_constexpr.cpp`: Khởi tạo đồng nhất `Uniform Initialization {}`, từ khóa `nullptr` và hàm `constexpr` tính lúc biên dịch.
-* `03_structured_bindings_string_view.cpp`: Structured Bindings trên `pair`/`tuple`/`struct`/`map` và cắt chuỗi $O(1)$ Zero-Copy bằng `std::string_view`.
-* `04_optional_variant_any.cpp`: Thực hành `std::optional` (`nullopt`, `value_or`), `std::variant` (`std::visit`) và `std::any` (`std::any_cast`).
-* `05_practice_exercises.cpp`: Giải 5 bài tập thực chiến (Bảng tra cứu Lũy thừa/Giai thừa `constexpr`, Bộ tách URL/CSV Zero-Copy bằng `std::string_view`, Tìm kiếm cấu hình an toàn bằng `std::optional`, Máy trạng thái Kết quả API bằng `std::variant`, Giải phương trình trả về đa kết quả bằng Structured Bindings).
+* `03_structured_bindings.cpp`: Structured Bindings (C++17) giải nén `struct`, `std::tuple`, `std::pair`, mảng cố định và duyệt `std::map` bằng `const auto &[k, v]`.
+* `04_string_view.cpp`: Xử lý và cắt chuỗi $O(1)$ Zero-Copy bằng `std::string_view` (`substr`, `remove_prefix`, `remove_suffix`), kiểm chứng địa chỉ vùng nhớ gốc và lưu ý tránh Dangling View.
+* `05_optional_variant_any.cpp`: Thực hành `std::optional` (`nullopt`, `value_or`), `std::variant` (`std::visit`) và `std::any` (`std::any_cast`).
+* `06_practice_exercises.cpp`: Giải 5 bài tập thực chiến (Bảng tra cứu Lũy thừa/Giai thừa `constexpr`, Bộ tách URL/CSV Zero-Copy bằng `std::string_view`, Tìm kiếm cấu hình an toàn bằng `std::optional`, Máy trạng thái Kết quả API bằng `std::variant`, Giải phương trình trả về đa kết quả bằng Structured Bindings).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
@@ -91,12 +92,15 @@ g++ -Wall -Wextra -std=c++17 01_auto_decltype_and_range_for.cpp -o 01_auto_declt
 g++ -Wall -Wextra -std=c++17 02_uniform_init_nullptr_constexpr.cpp -o 02_uniform_init_nullptr_constexpr
 ./02_uniform_init_nullptr_constexpr
 
-g++ -Wall -Wextra -std=c++17 03_structured_bindings_string_view.cpp -o 03_structured_bindings_string_view
-./03_structured_bindings_string_view
+g++ -Wall -Wextra -std=c++17 03_structured_bindings.cpp -o 03_structured_bindings
+./03_structured_bindings
 
-g++ -Wall -Wextra -std=c++17 04_optional_variant_any.cpp -o 04_optional_variant_any
-./04_optional_variant_any
+g++ -Wall -Wextra -std=c++17 04_string_view.cpp -o 04_string_view
+./04_string_view
 
-g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
-./05_practice_exercises
+g++ -Wall -Wextra -std=c++17 05_optional_variant_any.cpp -o 05_optional_variant_any
+./05_optional_variant_any
+
+g++ -Wall -Wextra -std=c++17 06_practice_exercises.cpp -o 06_practice_exercises
+./06_practice_exercises
 ```

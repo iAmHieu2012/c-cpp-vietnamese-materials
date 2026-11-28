@@ -1,3 +1,10 @@
+/**
+ * @file 04_iterators_and_invalidation.cpp
+ * @brief Bài 5.2: Erase-Remove Idiom trên std::vector, xóa an toàn tránh Iterator Invalidation trên std::list và std::advance/std::distance.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_iterators_and_invalidation.cpp -o 04_iterators_and_invalidation
+ */
+
 #include <iostream>
 #include <vector>
 #include <list>

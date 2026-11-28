@@ -1,3 +1,10 @@
+/**
+ * @file 03_2d_dynamic_matrix.cpp
+ * @brief Bài 2.3: Minh họa hai cách cấp phát và giải phóng ma trận 2D động trên Heap bằng con trỏ cấp 2 (int**) và mảng 1D phẳng liên tiếp.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_2d_dynamic_matrix.cpp -o 03_2d_dynamic_matrix
+ */
+
 #include <iostream>
 #include <iomanip>
 

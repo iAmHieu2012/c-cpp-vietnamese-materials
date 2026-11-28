@@ -1,3 +1,10 @@
+/**
+ * @file 01_c_file_io_stdio.c
+ * @brief Bài 2.7: Minh họa ghi và đọc từng dòng file văn bản trong C bằng FILE*, fopen, fprintf, fgets và fclose.
+ *
+ * Biên dịch: gcc -Wall -Wextra -std=c11 01_c_file_io_stdio.c -o 01_c_file_io_stdio
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 

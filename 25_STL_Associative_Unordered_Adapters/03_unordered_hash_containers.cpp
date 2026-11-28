@@ -1,3 +1,10 @@
+/**
+ * @file 03_unordered_hash_containers.cpp
+ * @brief Bài 5.3: Bảng băm std::unordered_map (đếm tần suất, reserve, load factor) và std::unordered_set với custom struct và hàm băm tùy chỉnh.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_unordered_hash_containers.cpp -o 03_unordered_hash_containers
+ */
+
 #include <iostream>
 #include <unordered_map>
 #include <unordered_set>

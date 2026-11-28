@@ -1,3 +1,10 @@
+/**
+ * @file student_manager.cpp
+ * @brief Mini-Project 2: Ứng dụng quản lý sinh viên dùng struct POD, mảng động tự co giãn trên Heap, chuẩn hóa tên, sắp xếp bằng con trỏ hàm Callback và lưu trữ file nhị phân (.bin).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 student_manager.cpp -o student_manager
+ */
+
 #include <iostream>
 #include <fstream>
 #include <sstream>

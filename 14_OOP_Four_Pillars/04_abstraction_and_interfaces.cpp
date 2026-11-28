@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 04_abstraction_and_interfaces.cpp
-// Bài 3.2: Tính Trừu tượng (Abstract Base Class vs Pure Interface)
-// ============================================================================
+/**
+ * @file 04_abstraction_and_interfaces.cpp
+ * @brief Bài 3.2: Tính trừu tượng với Abstract Base Class (PaymentProcessor) và Pure Interface (ISerializable, IAuditable).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_abstraction_and_interfaces.cpp -o 04_abstraction_and_interfaces
+ */
 
 #include <iomanip>
 #include <iostream>

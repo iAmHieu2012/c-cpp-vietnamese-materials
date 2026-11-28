@@ -1,3 +1,10 @@
+/**
+ * @file 03_priority_queue_comparators.cpp
+ * @brief Bài 5.5: Custom Comparator cho std::priority_queue (đối chiếu std::less/std::greater và bộ lập lịch CPU theo độ ưu tiên).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_priority_queue_comparators.cpp -o 03_priority_queue_comparators
+ */
+
 #include <iostream>
 #include <queue>
 #include <vector>

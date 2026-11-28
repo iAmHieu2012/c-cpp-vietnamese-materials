@@ -1,3 +1,10 @@
+/**
+ * @file 03_practice_exercises.cpp
+ * @brief Bài 2.1: Bài tập thực hành về phân vùng bộ nhớ, chuỗi Stack/.rodata, sửa lỗi Dangling Pointer, Call Stack và phòng tránh Stack Overflow/Memory Leak.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_practice_exercises.cpp -o 03_practice_exercises
+ */
+
 #include <iostream>
 #include <cstring>
 

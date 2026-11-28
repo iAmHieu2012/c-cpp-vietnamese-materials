@@ -1,3 +1,10 @@
+/**
+ * @file 02_stack_vs_heap_behavior.cpp
+ * @brief Bài 2.1: Kiểm chứng chiều phát triển của Stack và Heap, cùng cách cấp phát mảng lớn trên Heap tránh Stack Overflow.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_stack_vs_heap_behavior.cpp -o 02_stack_vs_heap_behavior
+ */
+
 #include <iostream>
 
 // Hàm kiểm chứng Stack Frame phát triển từ địa chỉ CAO xuống địa chỉ THẤP

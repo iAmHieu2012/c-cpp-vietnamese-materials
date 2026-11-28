@@ -1,3 +1,10 @@
+/**
+ * @file 08_practice_exercises.cpp
+ * @brief Bài 7.3: Bài tập thực hành tổng hợp nhóm mẫu thiết kế cấu trúc (Adapter, Bridge, Composite, Decorator, Proxy).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 08_practice_exercises.cpp -o 08_practice_exercises
+ */
+
 #include <iostream>
 #include <memory>
 #include <string>

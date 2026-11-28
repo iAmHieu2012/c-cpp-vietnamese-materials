@@ -1,8 +1,10 @@
-// ============================================================================
-// File: 05_memento.cpp
-// Bài 7.4: Behavioral Design Patterns - Memento Pattern (Lưu & Khôi phục Snapshot)
-// Tham khảo: https://refactoring.guru/design-patterns/memento
-// ============================================================================
+/**
+ * @file 05_memento.cpp
+ * @brief Bài 7.4: Memento Pattern — Lưu và khôi phục Snapshot checkpoint nhân vật game (Originator, Memento, Caretaker).
+ * @see https://refactoring.guru/design-patterns/memento
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_memento.cpp -o 05_memento
+ */
 
 #include <iostream>
 #include <memory>

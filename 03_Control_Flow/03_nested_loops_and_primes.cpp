@@ -1,3 +1,10 @@
+/**
+ * @file 03_nested_loops_and_primes.cpp
+ * @brief Bài 1.3: Kiểm tra số nguyên tố tối ưu O(sqrt(N)) và dùng vòng lặp lồng nhau vẽ hình vuông rỗng, tam giác cân.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_nested_loops_and_primes.cpp -o 03_nested_loops_and_primes
+ */
+
 #include <iostream>
 
 int main()

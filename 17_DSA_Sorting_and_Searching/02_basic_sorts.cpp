@@ -1,3 +1,10 @@
+/**
+ * @file 02_basic_sorts.cpp
+ * @brief Bài 4.2: Ba thuật toán sắp xếp cơ bản O(N^2) gồm Selection Sort, Insertion Sort và Bubble Sort.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_basic_sorts.cpp -o 02_basic_sorts
+ */
+
 #include <iostream>
 #include <utility>
 

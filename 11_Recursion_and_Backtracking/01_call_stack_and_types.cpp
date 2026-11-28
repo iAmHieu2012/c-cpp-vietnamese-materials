@@ -1,3 +1,10 @@
+/**
+ * @file 01_call_stack_and_types.cpp
+ * @brief Bài 2.6: Minh họa cơ chế Call Stack của đệ quy tuyến tính (truy vết Push/Pop), đệ quy đuôi (Tail Recursion) và đệ quy nhị phân (Fibonacci).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_call_stack_and_types.cpp -o 01_call_stack_and_types
+ */
+
 #include <iostream>
 
 // 1. ĐỆ QUY TUYẾN TÍNH (Linear Recursion) - Có in truy vết quá trình Đẩy vào (Push) & Rút ra (Pop) Call Stack

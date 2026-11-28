@@ -1,3 +1,10 @@
+/**
+ * @file 01_sorting_and_searching_stl.cpp
+ * @brief Bài 5.4: Thuật toán sắp xếp và tìm kiếm STL (stable_sort, partial_sort, nth_element, minmax_element, equal_range).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_sorting_and_searching_stl.cpp -o 01_sorting_and_searching_stl
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 3.3: 5 bài tập thực hành quản lý tài nguyên OOP (MyString Rule of Three, Matrix2D Rule of Five, Copy-and-Swap, UniqueFile RAII, SimpleUniquePtr).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <cstring>
 #include <cstdio>

@@ -1,3 +1,11 @@
+/**
+ * @file 01_abstract_factory.cpp
+ * @brief Bài 7.2: Abstract Factory Pattern — Khởi tạo đồng bộ họ thành phần giao diện đa nền tảng (Windows và macOS).
+ * @see https://refactoring.guru/design-patterns/abstract-factory
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_abstract_factory.cpp -o 01_abstract_factory
+ */
+
 #include <iostream>
 #include <memory>
 #include <string>

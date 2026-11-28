@@ -1,3 +1,10 @@
+/**
+ * @file 02_move_constructor_and_assignment.cpp
+ * @brief Bài 6.4: Cài đặt Move Constructor và Move Assignment với noexcept giúp std::vector tối ưu khi reallocate.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 02_move_constructor_and_assignment.cpp -o 02_move_constructor_and_assignment
+ */
+
 #include <iostream>
 #include <vector>
 #include <utility>

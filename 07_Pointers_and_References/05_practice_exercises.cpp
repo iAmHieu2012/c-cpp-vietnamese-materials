@@ -1,3 +1,10 @@
+/**
+ * @file 05_practice_exercises.cpp
+ * @brief Bài 2.2: Bài tập thực hành thuần con trỏ gồm tìm Min/Max, đảo ngược mảng, tự cài đặt my_strlen/my_strcat, lọc phần tử tại chỗ và máy tính dùng bảng nhảy con trỏ hàm.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
+ */
+
 #include <iostream>
 #include <iomanip>
 

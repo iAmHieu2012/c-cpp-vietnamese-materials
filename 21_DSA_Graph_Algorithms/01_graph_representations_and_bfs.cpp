@@ -1,7 +1,9 @@
-// ============================================================================
-// File: 01_graph_representations_and_bfs.cpp
-// Bài 4.6: Biểu diễn Đồ thị (Adjacency Matrix vs List) & Duyệt chiều rộng BFS
-// ============================================================================
+/**
+ * @file 01_graph_representations_and_bfs.cpp
+ * @brief Bài 4.6: Biểu diễn đồ thị vô hướng (ma trận kề, danh sách kề) và duyệt chiều rộng BFS tìm đường đi ngắn nhất.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_graph_representations_and_bfs.cpp -o 01_graph_representations_and_bfs
+ */
 
 #include <algorithm>
 #include <iostream>

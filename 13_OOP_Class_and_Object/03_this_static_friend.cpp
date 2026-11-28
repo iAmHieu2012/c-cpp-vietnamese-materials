@@ -1,3 +1,10 @@
+/**
+ * @file 03_this_static_friend.cpp
+ * @brief Bài 3.1: Con trỏ this (Method Chaining), thành viên static, friend function và friend class qua lớp Box.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_this_static_friend.cpp -o 03_this_static_friend
+ */
+
 #include <iostream>
 #include <string>
 

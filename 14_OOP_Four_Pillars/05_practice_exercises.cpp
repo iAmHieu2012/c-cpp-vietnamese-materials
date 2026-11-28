@@ -1,3 +1,10 @@
+/**
+ * @file 05_practice_exercises.cpp
+ * @brief Bài 3.2: 5 bài tập thực hành 4 trụ cột OOP (Fraction, Animal đa hình, IPayment, Employee payroll, WorkingStudent Virtual Inheritance).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
+ */
+
 #include <iostream>
 #include <string>
 #include <cmath>

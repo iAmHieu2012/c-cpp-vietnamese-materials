@@ -1,3 +1,10 @@
+/**
+ * @file 01_1d_array_memory_and_decay.cpp
+ * @brief Bài 1.5: Kiểm chứng vùng nhớ liên tiếp của mảng 1 chiều trên RAM và hiện tượng Array Decay khi truyền mảng vào hàm.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_1d_array_memory_and_decay.cpp -o 01_1d_array_memory_and_decay
+ */
+
 #include <iostream>
 
 // KHI TRUYỀN MẢNG VÀO HÀM: 'int arr[]' thực chất bị biên dịch thành con trỏ 'int *arr'

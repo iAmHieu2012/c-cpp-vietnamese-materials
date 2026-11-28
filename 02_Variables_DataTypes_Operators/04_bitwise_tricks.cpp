@@ -1,3 +1,10 @@
+/**
+ * @file 04_bitwise_tricks.cpp
+ * @brief Bài 1.2: Minh họa các toán tử thao tác bit (&, |, ^, ~, <<, >>) với std::bitset và 4 kỹ thuật bitwise kinh điển.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_bitwise_tricks.cpp -o 04_bitwise_tricks
+ */
+
 #include <iostream>
 #include <bitset> // Thư viện giúp in số dưới dạng nhị phân trực quan
 

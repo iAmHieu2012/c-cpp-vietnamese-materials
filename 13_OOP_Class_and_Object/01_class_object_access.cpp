@@ -1,3 +1,10 @@
+/**
+ * @file 01_class_object_access.cpp
+ * @brief Bài 3.1: Khai báo Class, Object, tính đóng gói (private/public) và phương thức const qua lớp BankAccount.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_class_object_access.cpp -o 01_class_object_access
+ */
+
 #include <iostream>
 #include <string>
 #include <iomanip>

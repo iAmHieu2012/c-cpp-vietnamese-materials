@@ -43,7 +43,7 @@ Tài liệu hệ thống hóa kiến trúc bộ nhớ và cơ chế cài đặt 
 * **Tại sao xóa cuối (`pop_back`) trong Singly List vẫn tốn $O(N)$ dù đã có con trỏ `tail`?**
   Vì để xóa `tail`, ta phải cập nhật con trỏ `next` của **Node đứng ngay trước `tail`** thành `nullptr`. Nhưng liên kết chỉ đi 1 chiều từ trái sang phải, không có con trỏ lùi, nên bắt buộc phải duyệt từ `head` để tìm Node áp chót!
 
-### 2.2. Doubly Linked List & Circular Linked List (`02_doubly_and_circular_list.cpp`)
+### 2.2. Doubly Linked List (`02_doubly_linked_list.cpp`) & Circular Linked List (`03_circular_linked_list.cpp`)
 
 ```text
   1. Doubly Linked List (Liên kết 2 chiều `prev` và `next` — Xóa đầu, cuối, giữa đều O(1)):
@@ -65,7 +65,7 @@ Tài liệu hệ thống hóa kiến trúc bộ nhớ và cơ chế cài đặt 
 
 ---
 
-## 3. Stack (LIFO), Circular Queue (FIFO) & Deque (`03_stack_and_queue.cpp`)
+## 3. Stack (LIFO), Circular Queue (FIFO) & Deque (`04_stack_and_applications.cpp`, `05_queue_and_circular_queue.cpp`)
 
 ### 3.1. Stack (Ngăn xếp — Last In, First Out)
 
@@ -115,10 +115,11 @@ Nếu cài đặt Queue trên mảng 1D bằng cách chỉ tăng `front_idx++` k
 ## 5. Danh Sách File Thực Hành & Lệnh Biên Dịch
 
 * `01_singly_linked_list.cpp`: Singly Linked List (`push_front`, `push_back`, `pop_front`, `remove_value`, `reverse` tại chỗ $O(1)$ Space).
-* `02_doubly_and_circular_list.cpp`: Doubly Linked List ($O(1)$ 2 đầu) & Circular Linked List (cắt vòng trong Destructor chống lặp vô tận).
-* `03_stack_and_applications.cpp`: **Stack (LIFO)** (`LinkedStack`, `MinStack` truy vấn Min trong $O(1)$, và **Monotonic Stack** giải bài toán Next Greater Element $O(N)$).
-* `04_queue_and_circular_queue.cpp`: **Queue (FIFO)** (`CircularQueue` / Ring Buffer mảng vòng $O(1)$ và **Monotonic Deque** giải bài toán Sliding Window Maximum $O(N)$).
-* `05_practice_exercises.cpp`: 5 bài tập kinh điển (Valid Parentheses, Postfix RPN Evaluator, Floyd's Cycle & Middle Node, Merge Sorted Lists với Dummy Node, Cài đặt Queue bằng 2 Stack Amortized $O(1)$).
+* `02_doubly_linked_list.cpp`: **Doubly Linked List** (`prev`/`next`, thêm/xóa đầu cuối $O(1)$, xóa node giữa $O(1)$, duyệt xuôi và duyệt ngược).
+* `03_circular_linked_list.cpp`: **Circular Linked List** (chỉ giữ 1 con trỏ `tail`, Destructor cắt vòng an toàn và ứng dụng giải bài toán **Josephus Problem**).
+* `04_stack_and_applications.cpp`: **Stack (LIFO)** (`LinkedStack`, `MinStack` truy vấn Min trong $O(1)$, và **Monotonic Stack** giải bài toán Next Greater Element $O(N)$).
+* `05_queue_and_circular_queue.cpp`: **Queue (FIFO)** (`CircularQueue` / Ring Buffer mảng vòng $O(1)$ và **Monotonic Deque** giải bài toán Sliding Window Maximum $O(N)$).
+* `06_practice_exercises.cpp`: 5 bài tập kinh điển (Valid Parentheses, Postfix RPN Evaluator, Floyd's Cycle & Middle Node, Merge Sorted Lists với Dummy Node, Cài đặt Queue bằng 2 Stack Amortized $O(1)$).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
@@ -126,15 +127,18 @@ Nếu cài đặt Queue trên mảng 1D bằng cách chỉ tăng `front_idx++` k
 g++ -Wall -Wextra -std=c++17 01_singly_linked_list.cpp -o 01_singly_linked_list
 ./01_singly_linked_list
 
-g++ -Wall -Wextra -std=c++17 02_doubly_and_circular_list.cpp -o 02_doubly_and_circular_list
-./02_doubly_and_circular_list
+g++ -Wall -Wextra -std=c++17 02_doubly_linked_list.cpp -o 02_doubly_linked_list
+./02_doubly_linked_list
 
-g++ -Wall -Wextra -std=c++17 03_stack_and_applications.cpp -o 03_stack_and_applications
-./03_stack_and_applications
+g++ -Wall -Wextra -std=c++17 03_circular_linked_list.cpp -o 03_circular_linked_list
+./03_circular_linked_list
 
-g++ -Wall -Wextra -std=c++17 04_queue_and_circular_queue.cpp -o 04_queue_and_circular_queue
-./04_queue_and_circular_queue
+g++ -Wall -Wextra -std=c++17 04_stack_and_applications.cpp -o 04_stack_and_applications
+./04_stack_and_applications
 
-g++ -Wall -Wextra -std=c++17 05_practice_exercises.cpp -o 05_practice_exercises
-./05_practice_exercises
+g++ -Wall -Wextra -std=c++17 05_queue_and_circular_queue.cpp -o 05_queue_and_circular_queue
+./05_queue_and_circular_queue
+
+g++ -Wall -Wextra -std=c++17 06_practice_exercises.cpp -o 06_practice_exercises
+./06_practice_exercises
 ```

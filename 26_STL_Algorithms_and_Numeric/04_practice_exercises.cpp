@@ -1,3 +1,10 @@
+/**
+ * @file 04_practice_exercises.cpp
+ * @brief Bài 5.4: Bài tập thực hành STL Algorithms & Numeric (Bảng huy chương, Prefix Sum, TSP, Set Analytics, Median & Trimmed Mean).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 04_practice_exercises.cpp -o 04_practice_exercises
+ */
+
 #include <iostream>
 #include <vector>
 #include <string>

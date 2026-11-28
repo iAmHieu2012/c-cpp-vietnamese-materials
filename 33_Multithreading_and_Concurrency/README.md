@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa kiến trúc lập trình song song và đa luồn
 
 ---
 
-## 1. Kiến Trúc Bộ Nhớ Đa Luồng & Quản Lý `std::thread` (`01_threads_and_race_condition.cpp`)
+## 1. Kiến Trúc Bộ Nhớ Đa Luồng & Quản Lý `std::thread` (`01_thread_lifecycle_and_management.cpp`)
 
 ### 1.1. Các luồng (Threads) chia sẻ những gì và sở hữu riêng những gì?
 
@@ -33,7 +33,7 @@ Trong cùng một tiến trình (Process), khi bạn tạo thêm các luồng co
 
 ---
 
-## 2. Xung Đột Dữ Liệu (Race Condition), `<mutex>` & `<atomic>` (`01_threads_and_race_condition.cpp`)
+## 2. Xung Đột Dữ Liệu (Race Condition), `<mutex>` & `<atomic>` (`02_mutex_and_lock_guards.cpp`, `04_atomic_lock_free.cpp`)
 
 ### 2.1. Tại sao `++counter` bị sai khi chạy đa luồng? (Data Race)
 
@@ -51,9 +51,9 @@ Phép tăng `++counter` dưới phần cứng CPU không phải là 1 bước đ
 
 ---
 
-## 3. Phòng Chống Deadlock & `std::condition_variable` (`02_deadlock_and_condition_variable.cpp`)
+## 3. Phòng Chống Deadlock & `std::condition_variable` (`03_deadlock_and_scoped_lock.cpp`, `05_condition_variable_producer_consumer.cpp`)
 
-### 3.1. Hiện tượng Khóa chết (Deadlock) & Giải pháp `std::scoped_lock`
+### 3.1. Hiện tượng Khóa chết (Deadlock) & Giải pháp Lock Ordering / `std::scoped_lock`
 
 ```text
   Kịch bản Deadlock kinh điển (Chuyển tiền chéo giữa Tài khoản A và B):
@@ -62,6 +62,7 @@ Phép tăng `++counter` dưới phần cứng CPU không phải là 1 bước đ
   ===> Cả 2 luồng đứng chờ nhau vĩnh viễn (Treo cứng chương trình)!
 ```
 
+* **Giải pháp Lock Ordering:** Quy ước thứ tự khóa cố định trên toàn hệ thống (ví dụ luôn khóa tài khoản có `id` nhỏ hơn trước) để phá vỡ điều kiện **Chờ vòng tròn (Circular Wait)**.
 * **Giải pháp triệt để trong C++17:** Không bao giờ gọi 2 lệnh `lock_guard` rời rạc cho 2 mutex. Hãy dùng **`std::scoped_lock lock(accA.mtx, accB.mtx);`** — C++ tự động áp dụng thuật toán *Deadlock Avoidance* để khóa cả hai an toàn bất kể thứ tự truyền vào!
 
 ### 3.2. Đồng bộ hóa Luồng với `std::condition_variable` (Producer - Consumer)
@@ -76,7 +77,7 @@ cv.wait(lk, [&]() { return !data_queue.empty() || is_finished; });
 
 ---
 
-## 4. Lập Trình Bất Đồng Bộ Với `std::async`, `std::future` & `std::promise` (`03_async_future_and_promise.cpp`)
+## 4. Lập Trình Bất Đồng Bộ Với `std::async`, `std::future` & `std::promise` (`06_async_future_and_promise.cpp`)
 
 `std::thread` không có cơ chế trả về giá trị `return` trực tiếp từ hàm con. Thư viện `<future>` giải quyết gọn nhẹ bài toán này:
 
@@ -97,10 +98,11 @@ cv.wait(lk, [&]() { return !data_queue.empty() || is_finished; });
 
 * `01_thread_lifecycle_and_management.cpp`: Thư viện `<thread>` — Tạo luồng, `join()`, truyền tham chiếu với `std::ref`, `hardware_concurrency()` và lớp bọc RAII `ScopedThread`.
 * `02_mutex_and_lock_guards.cpp`: Tránh xung đột dữ liệu (Race Condition) với `<mutex>` — `std::mutex`, `std::lock_guard`, và mở khóa sớm bằng `std::unique_lock`.
-* `03_deadlock_and_atomic.cpp`: Phòng chống **Deadlock** khi khóa nhiều mutex bằng `std::scoped_lock` (C++17) và biến nguyên tử Lock-Free **`std::atomic`** (`fetch_add`, Compare-And-Swap).
-* `04_condition_variable_producer_consumer.cpp`: Đồng bộ hóa luồng với **`std::condition_variable`** (`wait` với Predicate chống Spurious Wakeup, `notify_one`, `notify_all`).
-* `05_async_future_and_promise.cpp`: Lập trình bất đồng bộ với **`std::async`**, **`std::future`** và **`std::promise`** (kèm chuyển tiếp Exception qua `future.get()`).
-* `06_practice_exercises.cpp`: Giải 5 bài tập thực chiến (Tính tổng mảng song song đa luồng, Thread-Safe Blocking Queue, Đồng bộ Chẵn-Lẻ luân phiên, Lock-Free Atomic Metrics, Thiết kế **Thread Pool**).
+* `03_deadlock_and_scoped_lock.cpp`: Phân tích **4 điều kiện gây Deadlock** (Coffman) và phòng chống bằng **Lock Ordering** cùng **`std::scoped_lock`** (C++17) trên kịch bản chuyển tiền chéo đa luồng.
+* `04_atomic_lock_free.cpp`: Lập trình không khóa (**Lock-Free**) với **`std::atomic`** — kiểm tra `is_lock_free()`, bộ đếm `fetch_add`, cập nhật giá trị lớn nhất bằng vòng lặp Compare-And-Swap (`compare_exchange_weak`) và cờ dừng `std::atomic<bool>`.
+* `05_condition_variable_producer_consumer.cpp`: Đồng bộ hóa luồng với **`std::condition_variable`** (`wait` với Predicate chống Spurious Wakeup, `notify_one`, `notify_all`).
+* `06_async_future_and_promise.cpp`: Lập trình bất đồng bộ với **`std::async`**, **`std::future`** và **`std::promise`** (kèm chuyển tiếp Exception qua `future.get()`).
+* `07_practice_exercises.cpp`: Giải 5 bài tập thực chiến (Tính tổng mảng song song đa luồng, Thread-Safe Blocking Queue, Đồng bộ Chẵn-Lẻ luân phiên, Lock-Free Atomic Metrics, Thiết kế **Thread Pool**).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
@@ -111,15 +113,18 @@ g++ -Wall -Wextra -std=c++17 -pthread 01_thread_lifecycle_and_management.cpp -o 
 g++ -Wall -Wextra -std=c++17 -pthread 02_mutex_and_lock_guards.cpp -o 02_mutex_and_lock_guards
 ./02_mutex_and_lock_guards
 
-g++ -Wall -Wextra -std=c++17 -pthread 03_deadlock_and_atomic.cpp -o 03_deadlock_and_atomic
-./03_deadlock_and_atomic
+g++ -Wall -Wextra -std=c++17 -pthread 03_deadlock_and_scoped_lock.cpp -o 03_deadlock_and_scoped_lock
+./03_deadlock_and_scoped_lock
 
-g++ -Wall -Wextra -std=c++17 -pthread 04_condition_variable_producer_consumer.cpp -o 04_condition_variable_producer_consumer
-./04_condition_variable_producer_consumer
+g++ -Wall -Wextra -std=c++17 -pthread 04_atomic_lock_free.cpp -o 04_atomic_lock_free
+./04_atomic_lock_free
 
-g++ -Wall -Wextra -std=c++17 -pthread 05_async_future_and_promise.cpp -o 05_async_future_and_promise
-./05_async_future_and_promise
+g++ -Wall -Wextra -std=c++17 -pthread 05_condition_variable_producer_consumer.cpp -o 05_condition_variable_producer_consumer
+./05_condition_variable_producer_consumer
 
-g++ -Wall -Wextra -std=c++17 -pthread 06_practice_exercises.cpp -o 06_practice_exercises
-./06_practice_exercises
+g++ -Wall -Wextra -std=c++17 -pthread 06_async_future_and_promise.cpp -o 06_async_future_and_promise
+./06_async_future_and_promise
+
+g++ -Wall -Wextra -std=c++17 -pthread 07_practice_exercises.cpp -o 07_practice_exercises
+./07_practice_exercises
 ```

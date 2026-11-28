@@ -1,3 +1,10 @@
+/**
+ * @file 03_binary_heap_priority_queue.cpp
+ * @brief Bài 4.4: Cài đặt Max-Heap (hàng đợi ưu tiên) tự quản lý mảng động với sift-up, sift-down và dựng Heap O(N).
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 03_binary_heap_priority_queue.cpp -o 03_binary_heap_priority_queue
+ */
+
 #include <iostream>
 #include <stdexcept>
 #include <utility>

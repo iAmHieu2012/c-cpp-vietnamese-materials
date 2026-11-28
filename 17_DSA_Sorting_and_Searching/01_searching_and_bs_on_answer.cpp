@@ -1,3 +1,10 @@
+/**
+ * @file 01_searching_and_bs_on_answer.cpp
+ * @brief Bài 4.2: Tìm kiếm tuyến tính, tìm kiếm nhị phân, lower/upper bound và Binary Search on Answer.
+ *
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 01_searching_and_bs_on_answer.cpp -o 01_searching_and_bs_on_answer
+ */
+
 #include <iostream>
 #include <algorithm>
 
