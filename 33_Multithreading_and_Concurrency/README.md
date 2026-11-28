@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa kiến trúc lập trình song song và đa luồn
 
 ---
 
-## 1. Kiến Trúc Bộ Nhớ Đa Luồng & Quản Lý `std::thread` (`01_thread_lifecycle_and_management.cpp`)
+## 1. Kiến Trúc Bộ Nhớ Đa Luồng & Quản Lý `std::thread`
 
 ### 1.1. Các luồng (Threads) chia sẻ những gì và sở hữu riêng những gì?
 
@@ -33,7 +33,7 @@ Trong cùng một tiến trình (Process), khi bạn tạo thêm các luồng co
 
 ---
 
-## 2. Xung Đột Dữ Liệu (Race Condition), `<mutex>` & `<atomic>` (`02_mutex_and_lock_guards.cpp`, `04_atomic_lock_free.cpp`)
+## 2. Xung Đột Dữ Liệu (Race Condition), `<mutex>` & `<atomic>`
 
 ### 2.1. Tại sao `++counter` bị sai khi chạy đa luồng? (Data Race)
 
@@ -51,7 +51,7 @@ Phép tăng `++counter` dưới phần cứng CPU không phải là 1 bước đ
 
 ---
 
-## 3. Phòng Chống Deadlock & `std::condition_variable` (`03_deadlock_and_scoped_lock.cpp`, `05_condition_variable_producer_consumer.cpp`)
+## 3. Phòng Chống Deadlock & `std::condition_variable`
 
 ### 3.1. Hiện tượng Khóa chết (Deadlock) & Giải pháp Lock Ordering / `std::scoped_lock`
 
@@ -77,7 +77,7 @@ cv.wait(lk, [&]() { return !data_queue.empty() || is_finished; });
 
 ---
 
-## 4. Lập Trình Bất Đồng Bộ Với `std::async`, `std::future` & `std::promise` (`06_async_future_and_promise.cpp`)
+## 4. Lập Trình Bất Đồng Bộ Với `std::async`, `std::future` & `std::promise`
 
 `std::thread` không có cơ chế trả về giá trị `return` trực tiếp từ hàm con. Thư viện `<future>` giải quyết gọn nhẹ bài toán này:
 

@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa cơ chế vận hành chi tiết của các thuậ
 
 ---
 
-## 1. Nhóm Thuật Toán Tìm Kiếm (`01_searching_and_bs_on_answer.cpp`)
+## 1. Nhóm Thuật Toán Tìm Kiếm
 
 ### 1.1. Linear Search (Tìm kiếm tuyến tính) — $O(N)$
 
@@ -47,7 +47,7 @@ Khi mảng có nhiều phần tử trùng nhau (ví dụ `a = [10, 20, 20, 20, 3
 
 ---
 
-## 2. Nhóm Sắp Xếp Cơ Bản $O(N^2)$ (`02_basic_sorts.cpp`)
+## 2. Nhóm Sắp Xếp Cơ Bản $O(N^2)$
 
 ### 2.1. Selection Sort (Sắp xếp chọn)
 
@@ -66,7 +66,7 @@ Khi mảng có nhiều phần tử trùng nhau (ví dụ `a = [10, 20, 20, 20, 3
 
 ---
 
-## 3. Nhóm Sắp Xếp Nâng Cao (`03_merge_sort.cpp`, `04_quick_sort.cpp`, `05_heap_sort.cpp`, `06_counting_and_radix_sort.cpp`)
+## 3. Nhóm Sắp Xếp Nâng Cao
 
 ### 3.1. Merge Sort (Sắp xếp trộn) — $O(N \log N)$ | $O(N)$ Space | Stable
 

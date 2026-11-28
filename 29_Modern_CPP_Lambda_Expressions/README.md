@@ -41,7 +41,7 @@ Khi bạn viết một biểu thức Lambda, trình biên dịch C++ **tự đ�
 
 ---
 
-## 2. Bảng Tra Cứu Các Chế Độ Bắt Biến (Capture Modes) (`01_lambda_syntax_and_captures.cpp`)
+## 2. Bảng Tra Cứu Các Chế Độ Bắt Biến (Capture Modes)
 
 | Cú pháp Capture | Cơ chế hoạt động dưới bộ nhớ | Sửa được biến gốc bên ngoài? | Khi nào nên sử dụng? |
 | :--- | :--- | :---: | :--- |
@@ -58,7 +58,7 @@ Khi bạn viết một biểu thức Lambda, trình biên dịch C++ **tự đ�
 
 ## 3. Generic Lambdas (`auto`), `std::function` & Cạm Bẫy Dangling Reference
 
-### 3.1. Generic Lambda (C++14) & `constexpr` Lambda (C++17) (`02_generic_and_higher_order_lambdas.cpp`)
+### 3.1. Generic Lambda (C++14) & `constexpr` Lambda (C++17)
 
 * **Generic Lambda:** Dùng từ khóa `auto` trong danh sách tham số `[](const auto &a, const auto &b) { return a < b; }`. Trình biên dịch tự động biến `operator()` của Lambda thành một **Function Template**, dùng chung được cho cả `int`, `double`, `std::string`, `std::pair`!
 * **`std::function<Return(Args...)>` (trong `<functional>`):**

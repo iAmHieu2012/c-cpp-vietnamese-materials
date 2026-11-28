@@ -29,7 +29,7 @@ Tài liệu hệ thống hóa kiến trúc bên dưới, độ phức tạp, cá
 
 ## 2. Ba "Cạm Bẫy" Thực Chiến Kinh Điển Với Associative & Unordered Containers
 
-### 2.1. Cạm bẫy tự động tạo Key rác của `map::operator[]` (`01_ordered_set_and_map.cpp`)
+### 2.1. Cạm bẫy tự động tạo Key rác của `map::operator[]`
 
 * Khi bạn viết `if (scores["Dung"] > 5)` để kiểm tra xem `"Dung"` có điểm lớn hơn 5 không: nếu `"Dung"` **chưa hề tồn tại**, toán tử `[]` sẽ **âm thầm chèn một cặp mới `{"Dung", 0}` vào map**, làm tăng `.size()` và làm bẩn dữ liệu! Ngoài ra `operator[]` không thể gọi trên một `const std::map`.
 * **Quy tắc chuẩn công nghiệp:**
@@ -57,7 +57,7 @@ Tài liệu hệ thống hóa kiến trúc bên dưới, độ phức tạp, cá
 
 ---
 
-## 3. Container Adapters (`std::stack`, `std::queue`, `std::priority_queue`) (`03_container_adapters.cpp`)
+## 3. Container Adapters (`std::stack`, `std::queue`, `std::priority_queue`)
 
 **Container Adapters** không phải là cấu trúc lưu trữ mới, mà là lớp vỏ bọc (**Wrapper**) khóa bớt giao diện của một Sequence Container nền bên dưới để ép tuân thủ nghiêm ngặt quy tắc LIFO, FIFO hoặc Heap. **(Tất cả Adapters đều KHÔNG có Iterator — không thể duyệt bằng vòng lặp `for`!)**.
 
@@ -78,7 +78,7 @@ Tài liệu hệ thống hóa kiến trúc bên dưới, độ phức tạp, cá
 
 ---
 
-## 4. Dùng Custom Struct Làm Key Cho `std::unordered_map` / `std::unordered_set` (`02_unordered_hash_containers.cpp`)
+## 4. Dùng Custom Struct Làm Key Cho `std::unordered_map` / `std::unordered_set`
 
 Để đưa một `struct Point { int x, y; }` vào bảng băm STL, bạn bắt buộc phải cung cấp đủ **2 thứ**: (1) Toán tử so sánh bằng `operator==` (để xử lý khi đụng độ mã băm) và (2) Một hàm băm tùy chỉnh:
 

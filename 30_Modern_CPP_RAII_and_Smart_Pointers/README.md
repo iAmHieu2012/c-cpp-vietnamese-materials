@@ -23,7 +23,7 @@ Tài liệu hệ thống hóa triết lý cốt lõi của C++ hiện đại —
 
 ---
 
-## 2. `std::unique_ptr` — Con Trỏ Độc Quyền Zero-Overhead (`01_raii_and_unique_ptr.cpp`)
+## 2. `std::unique_ptr` — Con Trỏ Độc Quyền Zero-Overhead
 
 ```cpp
 // 1. Luôn khởi tạo bằng std::make_unique (An toàn ngoại lệ & không phải gõ từ khóa 'new'):
@@ -43,7 +43,7 @@ auto p2 = std::move(p1);    // HỢP LỆ: p1 trở thành nullptr, p2 nắm quy
 
 ---
 
-## 3. `std::shared_ptr` & Kiến Trúc Control Block Dưới Thanh RAM (`02_shared_ptr_reference_counting.cpp`)
+## 3. `std::shared_ptr` & Kiến Trúc Control Block Dưới Thanh RAM
 
 ```text
   Trên STACK (2 biến shared_ptr cùng chia sẻ)        Trên HEAP (Khi tạo bằng std::make_shared<T>())
@@ -64,7 +64,7 @@ auto p2 = std::move(p1);    // HỢP LỆ: p1 trở thành nullptr, p2 nắm quy
 
 ---
 
-## 4. `std::weak_ptr` & Cách Phá Vỡ Vòng Lặp Tham Chiếu (Circular Reference) (`03_weak_ptr_circular_reference.cpp`)
+## 4. `std::weak_ptr` & Cách Phá Vỡ Vòng Lặp Tham Chiếu (Circular Reference)
 
 ### 4.1. Thảm họa rò rỉ bộ nhớ khi hai `shared_ptr` trỏ vòng tròn vào nhau
 

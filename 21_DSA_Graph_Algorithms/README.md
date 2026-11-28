@@ -16,7 +16,7 @@ Tài liệu hệ thống hóa 3 phương pháp biểu diễn đồ thị trong b
 
 ---
 
-## 2. Duyệt Đồ Thị: BFS vs DFS (`01_graph_representations_and_bfs.cpp`, `02_dfs_cycle_and_topological_sort.cpp`)
+## 2. Duyệt Đồ Thị: BFS vs DFS
 
 ```text
   BFS (Loang theo từng lớp sóng đồng tâm — Queue FIFO):       DFS (Đâm sâu tới tận cùng nhánh — Stack / Đệ quy):
@@ -46,7 +46,7 @@ Trên đồ thị có hướng, chỉ dùng mảng `visited[u] = true/false` là
 
 ## 3. Bài Toán Đường Đi Ngắn Nhất: Dijkstra, Bellman-Ford & Floyd-Warshall
 
-### 3.1. Thuật toán Dijkstra (`03_dijkstra_shortest_path.cpp`) — $O((V + E) \log V)$
+### 3.1. Thuật toán Dijkstra — $O((V + E) \log V)$
 
 * **Mục tiêu:** Tìm đường đi ngắn nhất từ 1 đỉnh nguồn `src` tới mọi đỉnh còn lại.
 * **Điều kiện sống còn:** Trọng số tất cả các cạnh phải **không âm ($w \ge 0$)**.
@@ -55,7 +55,7 @@ Trên đồ thị có hướng, chỉ dùng mảng `visited[u] = true/false` là
   2. Lấy `{d, u}` ở đỉnh Heap ra. **Kỹ thuật Lazy Deletion:** Kiểm tra `if (d > dist[u]) continue;` để vứt bỏ ngay các bản ghi cũ đã lỗi thời mà không cần hàm `decrease_key`.
   3. **Phép Thư giãn cạnh (Edge Relaxation):** Với mỗi cạnh `(u -> v, w)`, nếu `dist[u] + w < dist[v]` thì cập nhật `dist[v] = dist[u] + w`, lưu vết `parent[v] = u`, và đẩy `{dist[v], v}` vào Min-Heap.
 
-### 3.2. Khi nào dùng Bellman-Ford (`04_bellman_ford.cpp`) và Floyd-Warshall (`05_floyd_warshall.cpp`)?
+### 3.2. Khi nào dùng Bellman-Ford và Floyd-Warshall?
 
 | Thuật toán | Bài toán giải quyết | Độ phức tạp | Xử lý cạnh âm ($w < 0$)? | Cơ chế cốt lõi |
 | :--- | :--- | :---: | :---: | :--- |
@@ -65,7 +65,7 @@ Trên đồ thị có hướng, chỉ dùng mảng `visited[u] = true/false` là
 
 ---
 
-## 4. Cây Khung Nhỏ Nhất (Minimum Spanning Tree — MST): Kruskal & Prim (`06_dsu_and_kruskal_mst.cpp`, `07_prim_mst.cpp`)
+## 4. Cây Khung Nhỏ Nhất (Minimum Spanning Tree — MST): Kruskal & Prim
 
 Cho đồ thị vô hướng, liên thông, có trọng số. **Cây khung nhỏ nhất (MST)** là tập hợp gồm đúng **$V - 1$ cạnh** nối thông toàn bộ $V$ đỉnh sao cho không tạo chu trình và có **tổng trọng số nhỏ nhất**.
 
@@ -92,7 +92,7 @@ DSU quản lý các tập hợp rời nhau cực nhanh nhờ kết hợp 2 kỹ 
 
 ---
 
-## 5. Sắp Xếp Tô-Pô (Topological Sort trên Đồ Thị DAG — `02_dfs_cycle_and_topological_sort.cpp`)
+## 5. Sắp Xếp Tô-Pô (Topological Sort trên Đồ Thị DAG)
 
 * **Điều kiện bắt buộc:** Đồ thị phải là **DAG (Directed Acyclic Graph — Đồ thị có hướng không có chu trình)**. Ứng dụng: Lập lịch thứ tự học các môn tiên quyết, thứ tự biên dịch các thư viện (Makefile/CMake).
 * **Thuật toán Kahn (BFS + Bậc vào `in_degree`) — $O(V + E)$:**

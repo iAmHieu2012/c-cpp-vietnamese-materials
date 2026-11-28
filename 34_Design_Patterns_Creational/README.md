@@ -18,7 +18,7 @@ Tài liệu hệ thống hóa trọn bộ **5 Mẫu Thiết Kế Khởi Tạo (C
 
 ## 2. Chi Tiết Kiến Trúc Từng Mẫu Thiết Kế
 
-### 2.1. Abstract Factory vs Factory Method (`01_abstract_factory.cpp`, `03_factory_method.cpp`)
+### 2.1. Abstract Factory vs Factory Method
 
 ```text
   1. FACTORY METHOD (1 Phương thức ảo tạo ra 1 loại Sản phẩm):
@@ -32,17 +32,17 @@ Tài liệu hệ thống hóa trọn bộ **5 Mẫu Thiết Kế Khởi Tạo (C
         └── MacFactory ──► tạo MacButton  + MacCheckbox  (Đồng bộ giao diện macOS)
 ```
 
-### 2.2. Builder Pattern & Director (`02_builder.cpp`)
+### 2.2. Builder Pattern & Director
 
 * **`Builder`:** Cung cấp các phương thức thiết lập từng bộ phận (`set_cpu()`, `set_gpu()`, `set_ram()`) trả về tham chiếu `Builder&` để gọi nối chuỗi (**Fluent Interface**), kết thúc bằng `.build()`.
 * **`Director` (Tùy chọn):** Đóng gói các công thức lắp ráp tiêu chuẩn thường dùng (ví dụ: `build_gaming_pc(builder)` vs `build_office_pc(builder)`).
 
-### 2.3. Prototype Pattern & Prototype Registry (`04_prototype.cpp`)
+### 2.3. Prototype Pattern & Prototype Registry
 
 * Khi khởi tạo một đối tượng từ đầu quá tốn kém (phải đọc file cấu hình, nạp tài nguyên 3D), ta tạo sẵn một bộ đối tượng mẫu trong **`PrototypeRegistry` (`unordered_map<string, unique_ptr<Prototype>>`)**.
 * Mỗi khi cần đối tượng mới, chỉ cần gọi `registry["Boss"]->clone()` để nhân bản trong tích tắc qua Copy Constructor của lớp con.
 
-### 2.4. Singleton Pattern: Naïve vs Meyers' Thread-Safe Singleton (`05_singleton.cpp`)
+### 2.4. Singleton Pattern: Naïve vs Meyers' Thread-Safe Singleton
 
 ```text
   • Naïve Singleton (C++98 cũ — Bị Race Condition khi 2 luồng cùng gọi lần đầu & dễ quên delete):

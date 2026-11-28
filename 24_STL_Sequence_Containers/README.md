@@ -32,7 +32,7 @@ Tài liệu hệ thống hóa kiến trúc bộ nhớ dưới thanh RAM của 5 
 
 ## 2. Kỹ Thuật Tối Ưu Hóa Từng Container
 
-### 2.1. `std::array` vs `std::vector` (`01_vector_and_array.cpp`)
+### 2.1. `std::array` vs `std::vector`
 
 * **`std::array<T, N>`:** Là lớp vỏ bọc $0$-overhead quanh mảng tĩnh `T a[N]`. Khắc phục hoàn toàn nhược điểm **Array Decay** (không bị thoái hóa thành con trỏ khi truyền vào hàm), biết rõ `.size()`, hỗ trợ `.at(i)` có kiểm tra tràn mảng (ném `std::out_of_range`).
 * **3 Quy tắc tối ưu hiệu năng cho `std::vector<T>`:**
@@ -40,7 +40,7 @@ Tài liệu hệ thống hóa kiến trúc bộ nhớ dưới thanh RAM của 5 
   2. **`v.emplace_back(args...)` vs `v.push_back(obj)`:** `emplace_back` chuyển tiếp thẳng đối số xuống khởi tạo đối tượng **ngay tại ô nhớ cuối của vector** (0 Copy, 0 Move đối tượng tạm).
   3. **Thu hồi bộ nhớ thừa:** `v.clear()` chỉ đưa `size = 0` nhưng **`capacity` trên Heap vẫn giữ nguyên**. Muốn trả vùng nhớ thừa về cho Hệ điều hành, phải gọi thêm `v.shrink_to_fit();`.
 
-### 2.2. `std::deque`, `std::list` & `std::forward_list` (`02_deque_and_list.cpp`)
+### 2.2. `std::deque`, `std::list` & `std::forward_list`
 
 * **`std::deque<T>`:** Tuyệt vời khi cần vừa đẩy/rút ở cả 2 đầu (`push_front`, `push_back`) trong $O(1)$ vừa cần truy cập chỉ số `dq[i]` trong $O(1)$ (như thuật toán Sliding Window Maximum). Không có `.reserve()` hay `.capacity()` vì bộ nhớ chia theo từng chunk.
 * **`std::list<T>`:** Điểm mạnh độc quyền là phương thức **`lst1.splice(pos, lst2, it)`** — bứt trực tiếp 1 node (hoặc cả đoạn node) từ danh sách này gắn sang danh sách khác trong **$O(1)$** chỉ bằng cách nối lại con trỏ mà không copy dữ liệu (cực kỳ quan trọng khi cài đặt **LRU Cache $O(1)$**).
@@ -48,7 +48,7 @@ Tài liệu hệ thống hóa kiến trúc bộ nhớ dưới thanh RAM của 5 
 
 ---
 
-## 3. Phân Cấp Iterators & Quy Tắc Chống Iterator Invalidation (`03_iterators_and_invalidation.cpp`)
+## 3. Phân Cấp Iterators & Quy Tắc Chống Iterator Invalidation
 
 ### 3.1. Phân loại Iterators và các cặp hàm lấy Iterator
 

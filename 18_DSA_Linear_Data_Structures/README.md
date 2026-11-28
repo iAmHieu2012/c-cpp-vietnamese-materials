@@ -20,7 +20,7 @@ Tài liệu hệ thống hóa kiến trúc bộ nhớ và cơ chế cài đặt 
 
 ## 2. Giải Phẫu 3 Loại Danh Sách Liên Kết
 
-### 2.1. Singly Linked List (`01_singly_linked_list.cpp`) & Kỹ thuật Đảo ngược tại chỗ
+### 2.1. Singly Linked List & Kỹ thuật Đảo ngược tại chỗ
 
 ```text
   Cấu trúc Singly Linked List (có cả head và tail):
@@ -43,7 +43,7 @@ Tài liệu hệ thống hóa kiến trúc bộ nhớ và cơ chế cài đặt 
 * **Tại sao xóa cuối (`pop_back`) trong Singly List vẫn tốn $O(N)$ dù đã có con trỏ `tail`?**
   Vì để xóa `tail`, ta phải cập nhật con trỏ `next` của **Node đứng ngay trước `tail`** thành `nullptr`. Nhưng liên kết chỉ đi 1 chiều từ trái sang phải, không có con trỏ lùi, nên bắt buộc phải duyệt từ `head` để tìm Node áp chót!
 
-### 2.2. Doubly Linked List (`02_doubly_linked_list.cpp`) & Circular Linked List (`03_circular_linked_list.cpp`)
+### 2.2. Doubly Linked List & Circular Linked List
 
 ```text
   1. Doubly Linked List (Liên kết 2 chiều `prev` và `next` — Xóa đầu, cuối, giữa đều O(1)):
@@ -65,7 +65,7 @@ Tài liệu hệ thống hóa kiến trúc bộ nhớ và cơ chế cài đặt 
 
 ---
 
-## 3. Stack (LIFO), Circular Queue (FIFO) & Deque (`04_stack_and_applications.cpp`, `05_queue_and_circular_queue.cpp`)
+## 3. Stack (LIFO), Circular Queue (FIFO) & Deque
 
 ### 3.1. Stack (Ngăn xếp — Last In, First Out)
 

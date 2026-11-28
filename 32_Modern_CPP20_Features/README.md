@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa 4 trụ cột lớn nhất của chuẩn **C++20**
 
 ---
 
-## 1. Concepts (`<concepts>`) (`01_concepts.cpp`)
+## 1. Concepts (`<concepts>`)
 
 ### Tại sao cần Concepts? (Chấm dứt cơn ác mộng lỗi Template & SFINAE)
 
@@ -25,7 +25,7 @@ Numeric auto add_v3(Numeric auto a, Numeric auto b) { return a + b; }     // Cá
 
 ---
 
-## 2. Toán Tử Ba Chiều Spaceship (`<=>`) & Designated Initializers (`02_spaceship_operator.cpp`)
+## 2. Toán Tử Ba Chiều Spaceship (`<=>`) & Designated Initializers
 
 Thay vì phải viết thủ công cả 6 hàm nạp chồng toán tử (`==`, `!=`, `<`, `<=`, `>`, `>=`), trong C++20 bạn chỉ cần viết **đúng 1 dòng duy nhất** kết hợp cú pháp **Designated Initializers (`.field = val`)** khi khởi tạo `struct`:
 
@@ -43,7 +43,7 @@ AppVersion v1{.major = 2, .minor = 4, .patch = 1}; // Designated Initializers (C
 
 ---
 
-## 3. Thư Viện Ranges & Views (`<ranges>`) (`03_ranges_and_views.cpp`)
+## 3. Thư Viện Ranges & Views (`<ranges>`)
 
 ### Tư duy Đường ống (Pipeline `|`) & Tính toán lười (Lazy Evaluation)
 
@@ -65,13 +65,13 @@ AppVersion v1{.major = 2, .minor = 4, .patch = 1}; // Designated Initializers (C
 
 ---
 
-## 4. Cửa Sổ Mảng Liên Tiếp `std::span<T>` (`<span>`) (`04_span.cpp`)
+## 4. Cửa Sổ Mảng Liên Tiếp `std::span<T>` (`<span>`)
 
 Nếu `std::string_view` (C++17) là cửa sổ chỉ đọc cho chuỗi ký tự, thì **`std::span<T>` (C++20)** là cửa sổ nhìn chung (đọc và **sửa được**!) cho **mọi mảng liên tiếp** (Mảng C `int a[5]`, `std::array`, `std::vector`). Hàm nhận `std::span<int>` chỉ tốn 16 bytes (1 con trỏ + 1 biến `size`), chấp nhận tất cả các loại mảng trên mà không bị Array Decay, và hỗ trợ cắt lát Zero-Copy qua `.first()`, `.last()`, `.subspan()`.
 
 ---
 
-## 5. Coroutines (`<coroutine>`: `co_yield`, `co_return`, `co_await`) (`05_coroutines_generator.cpp`)
+## 5. Coroutines (`<coroutine>`: `co_yield`, `co_return`, `co_await`)
 
 ```text
   1. Hàm thường (Subroutine):  Gọi hàm ──► Chạy từ đầu đến cuối ──► return (Hủy sạch Stack Frame!)

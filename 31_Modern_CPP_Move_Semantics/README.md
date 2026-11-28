@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa một trong những bước ngoặt hiệu năng l
 
 ---
 
-## 1. Phân Biệt Lvalue và Rvalue Dưới Góc Nhìn Bộ Nhớ (`01_lvalue_vs_rvalue_references.cpp`)
+## 1. Phân Biệt Lvalue và Rvalue Dưới Góc Nhìn Bộ Nhớ
 
 ### 1.1. Hai tiêu chí nhận diện Lvalue vs Rvalue trong 1 giây
 
@@ -24,7 +24,7 @@ Tài liệu hệ thống hóa một trong những bước ngoặt hiệu năng l
 
 ---
 
-## 2. Sự Thật Về `std::move()` & Cơ Chế Move Constructor / Move Assignment (`02_move_constructor_and_assignment.cpp`)
+## 2. Sự Thật Về `std::move()` & Cơ Chế Move Constructor / Move Assignment
 
 ### 2.1. Câu hỏi phỏng vấn kinh điển: *`std::move(x)` thực sự làm gì?*
 
@@ -52,7 +52,7 @@ Tài liệu hệ thống hóa một trong những bước ngoặt hiệu năng l
 
 ---
 
-## 3. Universal Reference (`T&&`) & Perfect Forwarding (`std::forward<T>`) (`03_perfect_forwarding.cpp`)
+## 3. Universal Reference (`T&&`) & Perfect Forwarding (`std::forward<T>`)
 
 ### 3.1. Cạm bẫy lớn nhất của C++11: *"Một biến Rvalue Reference có tên lại là một Lvalue!"*
 

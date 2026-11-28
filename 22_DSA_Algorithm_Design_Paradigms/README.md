@@ -61,7 +61,7 @@ Cả hai đều chia bài toán lớn thành các bài toán con nhỏ hơn, nh�
 
 ---
 
-## 4. Quay Lui (Backtracking) & Tham Lam (Greedy) (`03_backtracking.cpp`, `04_greedy_algorithms.cpp`)
+## 4. Quay Lui (Backtracking) & Tham Lam (Greedy)
 
 ### 4.1. Quay lui (Backtracking: Choose $\rightarrow$ Explore $\rightarrow$ Unchoose)
 
@@ -75,7 +75,7 @@ Cả hai đều chia bài toán lớn thành các bài toán con nhỏ hơn, nh�
 
 ---
 
-## 5. Quy Hoạch Động (Dynamic Programming — DP) (`05_dp_1d_memo_vs_tabulation.cpp`, `06_dp_2d_knapsack_and_lcs.cpp`)
+## 5. Quy Hoạch Động (Dynamic Programming — DP)
 
 ### 5.1. Quy trình 4 bước giải mọi bài toán Quy hoạch động
 

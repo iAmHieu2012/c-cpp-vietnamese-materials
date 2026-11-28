@@ -20,14 +20,14 @@ Tài liệu hệ thống hóa trọn bộ **7 Mẫu Thiết Kế Cấu Trúc (St
 
 ## 2. Chi Tiết Kiến Trúc Từng Mẫu Thiết Kế
 
-### 2.1. Adapter & Bridge (`01_adapter.cpp`, `02_bridge.cpp`)
+### 2.1. Adapter & Bridge
 
 * **2 cách cài đặt Adapter trong C++:**
   1. **Object Adapter (Composition):** Chứa một thực thể/con trỏ của `Adaptee` bên trong lớp `Adapter`.
   2. **Class Adapter (Multiple Inheritance):** Kế thừa `public ITarget` (giao diện mới) và `private LegacyAdaptee` (cài đặt cũ).
 * **Bridge Pattern:** Thay vì tạo $M \times N$ lớp con kết hợp, ta tách nhánh **Abstraction** và nhánh **Implementation** nối với nhau qua con trỏ/tham chiếu $\implies$ giảm số lớp xuống còn $M + N$.
 
-### 2.2. Composite vs Decorator (`03_composite.cpp`, `04_decorator.cpp`)
+### 2.2. Composite vs Decorator
 
 ```text
   1. COMPOSITE (Cấu trúc Cây 1 - Nhiều):           2. DECORATOR (Vỏ bọc nối tiếp 1 - 1):
@@ -38,7 +38,7 @@ Tài liệu hệ thống hóa trọn bộ **7 Mẫu Thiết Kế Cấu Trúc (St
                     [File: main.cpp]                    [FileDataSource]
 ```
 
-### 2.3. Facade, Flyweight & Proxy (`05_facade.cpp`, `06_flyweight.cpp`, `07_proxy.cpp`)
+### 2.3. Facade, Flyweight & Proxy
 
 * **Facade:** Tạo giao diện tối giản ở tầng trên cho cả một cụm thư viện phức tạp.
 * **Flyweight:** Phân tách trạng thái của đối tượng thành **Intrinsic State** (bất biến, nặng, chia sẻ chung cho hàng vạn đối tượng) và **Extrinsic State** (tọa độ nhẹ riêng biệt của từng đối tượng).

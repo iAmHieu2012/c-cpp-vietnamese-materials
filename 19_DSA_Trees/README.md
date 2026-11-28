@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa kiến trúc, cơ chế vận hành và cài đặ
 
 ---
 
-## 1. Cây Nhị Phân (Binary Tree) & Cây Nhị Phân Tìm Kiếm (BST) (`01_binary_tree_and_bst.cpp`)
+## 1. Cây Nhị Phân (Binary Tree) & Cây Nhị Phân Tìm Kiếm (BST)
 
 ### 1.1. Bất biến của BST & 4 Phép Duyệt Cây Kinh Điển
 
@@ -35,7 +35,7 @@ Tài liệu hệ thống hóa kiến trúc, cơ chế vận hành và cài đặ
 
 ---
 
-## 2. Cây Nhị Phân Tự Cân Bằng: AVL Tree & Red-Black Tree (`03_avl_tree_and_trie.cpp`)
+## 2. Cây Nhị Phân Tự Cân Bằng: AVL Tree & Red-Black Tree
 
 Nếu chèn một dãy số đã tăng dần (`10, 20, 30, 40, 50`) vào BST thường, cây sẽ bị lệch hẳn sang một bên và **suy biến thành Singly Linked List** với chiều cao $H = N \implies$ mọi thao tác bị chậm xuống **$O(N)$**. Cây tự cân bằng giữ cho chiều cao luôn xấp xỉ **$H = O(\log_2 N)$**:
 
@@ -66,7 +66,7 @@ Nếu chèn một dãy số đã tăng dần (`10, 20, 30, 40, 50`) vào BST th�
 
 ---
 
-## 3. Đống Nhị Phân (Binary Heap / Priority Queue) (`02_binary_heap_priority_queue.cpp`)
+## 3. Đống Nhị Phân (Binary Heap / Priority Queue)
 
 ### 3.1. Ánh xạ Cây nhị phân hoàn chỉnh lên Mảng 1D (0 Con trỏ!)
 
@@ -86,7 +86,7 @@ Vì Binary Heap luôn được lấp đầy từ trên xuống dưới, từ tr�
 
 ---
 
-## 4. Cây Tiền Tố (Trie / Prefix Tree) (`03_avl_tree_and_trie.cpp`)
+## 4. Cây Tiền Tố (Trie / Prefix Tree)
 
 * **Bản chất:** Là cây $K$-phân (với bảng chữ cái tiếng Anh thường là $K = 26$ nhánh `'a'..'z'`), trong đó mỗi cạnh đại diện cho 1 ký tự và mỗi đường đi từ gốc xuống một node đánh dấu `is_end_of_word = true` tạo thành một từ.
 * **Ưu thế tuyệt đối trên bài toán chuỗi:**

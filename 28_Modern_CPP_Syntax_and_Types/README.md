@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa các tiện ích cú pháp và kiểu dữ liệu 
 
 ---
 
-## 1. Suy Luận Kiểu (`auto`, `decltype`) & Vòng Lặp Range-Based `for` (`01_auto_decltype_and_range_for.cpp`, `02_uniform_init_nullptr_constexpr.cpp`)
+## 1. Suy Luận Kiểu (`auto`, `decltype`) & Vòng Lặp Range-Based `for`
 
 ### 1.1. Quy tắc suy luận kiểu của `auto` (Compile-Time Type Deduction)
 
@@ -33,7 +33,7 @@ Tài liệu hệ thống hóa các tiện ích cú pháp và kiểu dữ liệu 
 
 ---
 
-## 2. Structured Bindings & `std::string_view` (C++17) (`03_structured_bindings.cpp`, `04_string_view.cpp`)
+## 2. Structured Bindings & `std::string_view` (C++17)
 
 ### 2.1. Structured Bindings (`auto [a, b, c] = ...`)
 
@@ -64,7 +64,7 @@ Khi truyền một chuỗi `"Hello World"` hoặc cắt chuỗi con `s.substr(po
 
 ---
 
-## 3. Bộ Ba Kiểu Dữ Liệu An Toàn C++17: `std::optional`, `std::variant` & `std::any` (`05_optional_variant_any.cpp`)
+## 3. Bộ Ba Kiểu Dữ Liệu An Toàn C++17: `std::optional`, `std::variant` & `std::any`
 
 | Kiểu C++17 | Thư viện | Vấn đề cũ nó thay thế | Bản chất & Cách sử dụng chuẩn |
 | :--- | :---: | :--- | :--- |

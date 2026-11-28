@@ -25,7 +25,7 @@ Khác với Đa hình Runtime (`virtual` tốn `vptr` 8 bytes và tra bảng `vt
 
 ---
 
-## 2. Function Templates & Class Templates (`01_function_and_class_templates.cpp`)
+## 2. Function Templates & Class Templates
 
 ### 2.1. Khuôn mẫu hàm (Function Templates) & Suy luận kiểu (`typename` vs `class`)
 
@@ -52,7 +52,7 @@ public:
 
 ---
 
-## 3. Chuyên Biệt Hóa Khuôn Mẫu (Template Specialization) (`02_template_specialization.cpp`)
+## 3. Chuyên Biệt Hóa Khuôn Mẫu (Template Specialization)
 
 Đôi khi khuôn mẫu tổng quát `T` hoạt động đúng với 99% kiểu dữ liệu nhưng lại **chạy sai bản chất** với một kiểu đặc thù (ví dụ: con trỏ chuỗi `const char*`).
 
@@ -84,7 +84,7 @@ bool is_equal<const char*>(const char* const &a, const char* const &b) {
 
 ---
 
-## 4. Variadic Templates, Fold Expressions & `if constexpr` (`03_variadic_templates_fold.cpp`)
+## 4. Variadic Templates, Fold Expressions & `if constexpr`
 
 ### 4.1. Variadic Templates (`typename... Args`) & C++17 Fold Expressions
 

@@ -4,7 +4,7 @@ Tài liệu hệ thống hóa hơn 30 thuật toán cốt lõi trong hai thư vi
 
 ---
 
-## 1. Nhóm Sắp Xếp, Phân Hoạch & Tìm Kiếm Nhị Phân (`01_sorting_and_searching_stl.cpp`)
+## 1. Nhóm Sắp Xếp, Phân Hoạch & Tìm Kiếm Nhị Phân
 
 ### 1.1. So sánh 4 thuật toán Sắp xếp & Chọn phần tử trong STL
 
@@ -35,7 +35,7 @@ Tài liệu hệ thống hóa hơn 30 thuật toán cốt lõi trong hai thư vi
 
 ---
 
-## 2. Nhóm Toán Học `<numeric>` & Biến Đổi Dữ Liệu (`02_transform_and_numeric.cpp`)
+## 2. Nhóm Toán Học `<numeric>` & Biến Đổi Dữ Liệu
 
 | Hàm `<numeric>` / `<algorithm>` | Độ phức tạp | Cú pháp mẫu & Chức năng thực chiến |
 | :--- | :---: | :--- |
@@ -51,7 +51,7 @@ Tài liệu hệ thống hóa hơn 30 thuật toán cốt lõi trong hai thư vi
 
 ---
 
-## 3. Hoán Vị, Xoay Mảng & Phép Toán Tập Hợp (`03_permutations_and_set_ops.cpp`)
+## 3. Hoán Vị, Xoay Mảng & Phép Toán Tập Hợp
 
 ### 3.1. Sinh hoán vị kế tiếp (`std::next_permutation`) & Xoay mảng (`std::rotate`)
 
