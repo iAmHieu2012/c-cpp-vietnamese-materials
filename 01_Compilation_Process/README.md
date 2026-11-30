@@ -40,7 +40,7 @@ Khi ta bấm nút **Run** trên IDE, thực chất trình biên dịch âm thầ
 
 ```text
 [Source Code]       (1. Preprocessor)       [Expanded Code]
-hello.c / .cpp  ------------------------->      hello.i
+hello.c / .cpp  ------------------------->   hello.i / .ii
                                                    |
                                                    | (2. Compiler)
                                                    v
@@ -69,12 +69,12 @@ hello.exe / a.out
   gcc -E hello.c -o hello.i
 
   # Đối với C++
-  g++ -E hello.cpp -o hello.i
+  g++ -E hello.cpp -o hello.ii
   ```
 
 ### Bước 2: Biên dịch sang Hợp ngữ (Compilation)
 
-* **Đầu vào:** File đã qua tiền xử lý (`hello.i`).
+* **Đầu vào:** File đã qua tiền xử lý (`hello.i` với C hoặc `hello.ii` với C++).
 * **Đầu ra:** File mã hợp ngữ Assembly (`hello.s`).
 * **Nhiệm vụ của Compiler:**
   1. Kiểm tra lỗi cú pháp (Syntax Error), lỗi kiểu dữ liệu (Type checking). Nếu code sai cú pháp, quá trình sẽ dừng lại ở bước này và báo lỗi.
@@ -83,7 +83,7 @@ hello.exe / a.out
 
   ```bash
   gcc -S hello.i -o hello.s
-  # hoặc với C++: g++ -S hello.i -o hello.s
+  # hoặc với C++: g++ -S hello.ii -o hello.s
   ```
 
 ### Bước 3: Dịch sang Mã máy (Assembly)
@@ -111,8 +111,12 @@ hello.exe / a.out
 * **Câu lệnh thực thi:**
 
   ```bash
+  # Linux / macOS (file thực thi không cần đuôi)
+  gcc hello.o -o hello
+  # hoặc với C++: g++ hello.o -o hello
+
+  # Windows (MinGW)
   gcc hello.o -o hello.exe
-  # hoặc với C++: g++ hello.o -o hello.exe
   ```
 
 ---
@@ -145,8 +149,8 @@ gcc -std=c11 -Wall -Wextra -Werror hello.c -o hello_c
 g++ -std=c++17 -Wall -Wextra -Werror hello.cpp -o hello_cpp
 ```
 
-* `-std=c++17`: Chỉ định sử dụng chuẩn C++17.
-* `-Wall` & `-Wextra`: Bật toàn bộ các cảnh báo (Warnings) về code xấu hoặc có nguy cơ gây lỗi.
+* `-std=c11` / `-std=c++17`: Chỉ định chuẩn ngôn ngữ (C11 cho C, C++17 cho C++).
+* `-Wall` & `-Wextra`: Bật phần lớn các cảnh báo (Warnings) phổ biến về code xấu hoặc có nguy cơ gây lỗi. *(Dù tên là "all", `-Wall` **không** bật toàn bộ cảnh báo, nên mới cần thêm `-Wextra`.)*
 * `-Werror`: Ép mọi cảnh báo (Warning) trở thành lỗi (Error) để buộc lập trình viên phải sửa sạch trước khi chạy.
 * `-g`: Giữ lại thông tin ký hiệu để phục vụ gỡ lỗi (Debug bằng GDB).
 * `-O2` hoặc `-O3`: Bật chế độ tối ưu hóa tốc độ chạy của chương trình.

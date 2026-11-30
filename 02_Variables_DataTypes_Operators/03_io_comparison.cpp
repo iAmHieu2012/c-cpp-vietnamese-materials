@@ -8,6 +8,7 @@
 #include <iostream>
 #include <iomanip> // Thư viện bắt buộc để định dạng nâng cao (setw, setprecision, setfill...)
 #include <string>  // Thư viện xử lý chuỗi chuẩn của C++
+#include <limits>  // std::numeric_limits (dùng để xóa sạch bộ đệm)
 
 int main() {
     // =========================================================================
@@ -24,8 +25,10 @@ int main() {
 
     // CẠM BẪY KINH ĐIỂN TRONG C++:
     // Khi bạn bấm Enter ở lệnh cin phía trên, ký tự '\n' vẫn nằm lại trong bộ đệm.
-    // Phải dùng cin.ignore() để xóa ký tự '\n' đó trước khi dùng getline()!
-    std::cin.ignore(); 
+    // Phải xóa phần còn lại của dòng (kể cả '\n') trước khi dùng getline()!
+    // Lưu ý: cin.ignore() không tham số chỉ bỏ ĐÚNG 1 ký tự, nếu người dùng lỡ gõ thêm
+    // dấu cách trước khi Enter thì vẫn bị trôi. Cách chắc chắn: bỏ qua tới hết dòng.
+    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
 
     std::cout << "Nhap ho va ten day du (co dau cach): ";
     std::getline(std::cin, full_name); // Đọc cả dòng bao gồm khoảng trắng

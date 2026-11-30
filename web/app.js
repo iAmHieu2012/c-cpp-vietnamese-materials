@@ -471,7 +471,7 @@ function selectFileTab(idx) {
     if (i === idx) tab.scrollIntoView({ block: "nearest", inline: "nearest" });
   });
 
-  const isCpp20 = currentModule.id === "32_Modern_CPP20_Features";
+  const isCpp20 = currentModule.id === "34_Modern_CPP20_Features";
   activeFileLangEl.textContent = fileObj.lang === "c" ? "C11" : isCpp20 ? "C++20" : "C++17";
   activeFileNameEl.textContent = fileObj.name;
   activeFileLinesEl.textContent = `${fileObj.lines} dòng`;

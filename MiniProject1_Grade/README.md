@@ -1,10 +1,10 @@
 # Mini-Project (Stage 1): Hệ Thống Quản Lý Điểm Sinh Viên
 
-Dự án tổng kết **Giai đoạn 1 (Cơ sở lập trình C/C++)**. Chương trình xây dựng hệ thống quản lý bảng điểm sinh viên chạy trên giao diện Console (CLI) với đầy đủ các nghiệp vụ **CRUD** (Create, Read, Update, Delete), thống kê dữ liệu và sắp xếp đa tiêu chí, sử dụng thuần túy kiến thức từ Bài 1.1 đến Bài 1.5.
+Dự án tổng kết **Giai đoạn 1 (Cơ sở lập trình C/C++)**. Chương trình xây dựng hệ thống quản lý bảng điểm sinh viên chạy trên giao diện Console (CLI) với đầy đủ các nghiệp vụ **CRUD** (Create, Read, Update, Delete), thống kê dữ liệu và sắp xếp đa tiêu chí, sử dụng thuần túy kiến thức từ Bài 1.1 đến Bài 1.6.
 
 ---
 
-## 1. Cấu Trúc Thư Mục & Lệnh Biên Dịch 1
+## 1. Cấu Trúc Thư Mục & Lệnh Biên Dịch
 
 ```text
 MiniProject1_Grade/
@@ -21,7 +21,7 @@ g++ -Wall -Wextra -std=c++17 student_grade_manager.cpp -o student_manager
 
 ---
 
-## 2. Các Tính Năng Chính Của Hệ Thống 1
+## 2. Các Tính Năng Chính Của Hệ Thống
 
 | Phím | Chức năng | Mô tả chi tiết nghiệp vụ & Ràng buộc dữ liệu |
 | :-: | :--- | :--- |
@@ -68,7 +68,7 @@ Vì ở Giai đoạn 1 chưa sử dụng `struct` hay `class`, dữ liệu của
    * Tách biệt hoàn toàn tầng giao diện nhập xuất ở `main()` và tầng xử lý nghiệp vụ ở các hàm con.
    * Sử dụng **Tham chiếu (`int &n`)** ở hàm `add_student()` và `delete_student_by_id()` để cập nhật trực tiếp sĩ số lớp sau khi thêm/xóa.
    * Sử dụng từ khóa **`const`** (`const int ids[]`) ở các hàm chỉ đọc (In bảng, Tìm kiếm, Thống kê) để bảo vệ dữ liệu gốc khỏi việc bị sửa nhầm.
-4. **Kỹ thuật xử lý Mảng 1 chiều (Bài 1.5):**
+4. **Kỹ thuật xử lý Mảng 1 chiều (Bài 1.6):**
    * Tìm kiếm tuyến tính (Linear Search) trả về chỉ số vị trí (hoặc `-1` nếu không tồn tại).
    * Kỹ thuật dịch mảng khi xóa phần tử và thuật toán **Selection Sort** có điều kiện phụ (Tie-breaking).
 

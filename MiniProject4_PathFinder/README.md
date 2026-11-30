@@ -9,7 +9,7 @@ Dự án tổng kết **Giai đoạn 4 (Cấu trúc dữ liệu & Giải thuật
 ```text
 MiniProject4_PathFinder/
 ├── README.md         <-- Tài liệu kiến trúc dữ liệu, sơ đồ bản đồ mẫu & phân tích Big-O
-└── path_finder.cpp   <-- Mã nguồn chính (C++17) tích hợp sẵn bản đồ mẫu 6 thành phố, 9 tuyến đường
+└── path_finder.cpp   <-- Mã nguồn chính (C++17) tích hợp sẵn bản đồ mẫu 7 thành phố, 9 tuyến đường
 ```
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
@@ -23,14 +23,14 @@ g++ -Wall -Wextra -std=c++17 path_finder.cpp -o path_finder
 
 ## 2. Sơ Đồ Bản Đồ Giao Thông Mẫu Tích Hợp Trong Hệ Thống
 
-Khi khởi động, hệ thống nạp sẵn mạng lưới giao thông khu vực Miền Nam & Nam Trung Bộ gồm **6 thành phố** và **9 tuyến đường hai chiều**:
+Khi khởi động, hệ thống nạp sẵn mạng lưới giao thông khu vực Miền Nam & Nam Trung Bộ gồm **7 thành phố** và **9 tuyến đường hai chiều**:
 
 ```text
                                      [DaLat]
                                     ╱   │   ╲
                           275 km  ╱     │     ╲ 135 km
                                 ╱       │       ╲
-         170 km               ╱  160 km │         ▼
+         170 km    30 km      ╱  160 km │         ▼
   [CanTho] ─── [HCM] ─── [BienHoa]      │     [NhaTrang]
                  ╲          │    ╲      │         ▲
             95 km  ╲  75 km │      ╲    │         │ 240 km
@@ -38,10 +38,10 @@ Khi khởi động, hệ thống nạp sẵn mạng lưới giao thông khu vự
                      [VungTau]       [PhanThiet] ─┘
 
   • Ví dụ so sánh Dijkstra vs BFS khi tìm đường từ [HCM] đi [NhaTrang]:
-    - BFS (Ít trạm dừng nhất - 2 chặng)  : HCM -> BienHoa -> PhanThiet -> NhaTrang (30 + 160 + 240 = 430 km)
+    - BFS (Ít trạm dừng nhất - 3 chặng)  : HCM -> BienHoa -> PhanThiet -> NhaTrang (30 + 160 + 240 = 430 km)
                                            hoặc HCM -> BienHoa -> DaLat -> NhaTrang (30 + 275 + 135 = 440 km)
     - Dijkstra (Tổng km ngắn nhất)       : HCM -> BienHoa -> PhanThiet -> NhaTrang (430 km)
-    - Kruskal MST (Quy hoạch 5 tuyến tối ưu nối thông cả 6 thành phố):
+    - Kruskal MST (Quy hoạch 6 tuyến tối ưu nối thông cả 7 thành phố):
       (HCM-BienHoa: 30) + (BienHoa-VungTau: 75) + (DaLat-NhaTrang: 135)
       + (BienHoa-PhanThiet: 160) + (PhanThiet-DaLat: 160) + (HCM-CanTho: 170) ===> Tổng: 730 km!
 ```

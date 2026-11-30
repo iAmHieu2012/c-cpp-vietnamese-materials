@@ -134,6 +134,8 @@ while (temp > 0) {
     long long gcd = a; // Kết quả: 6
     ```
 
+* **Dùng hàm có sẵn (C++17):** Khi đã hiểu thuật toán, trong thực tế hãy dùng `std::gcd(a, b)` và `std::lcm(a, b)` trong thư viện `<numeric>` (cần biên dịch với `-std=c++17` trở lên). *(Trước C++17, GCC có hàm không chuẩn `__gcd(a, b)` trong `<algorithm>`, chỉ nên dùng khi thi lập trình.)*
+
 ### Mẫu 4: Phân tích thừa số nguyên tố trong $O(\sqrt{N})$ (Kết hợp `for` và `while`)
 
 Ứng dụng: Biểu diễn $N = p_1^{e_1} \times p_2^{e_2} \dots$ (Ví dụ: $60 = 2^2 \times 3 \times 5$).

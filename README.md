@@ -25,7 +25,13 @@
    * Phạm vi biến: Biến cục bộ (Local), biến toàn cục (Global), biến tĩnh (`static`).
    * Nạp chồng hàm (Function Overloading - C++).
 
-5. **Mảng 1 chiều & Mảng 2 chiều (Arrays):**
+5. **Chương trình nhiều file, Namespace & Bộ tiền xử lý:**
+   * Tách chương trình thành file Header (`.h`) và Source (`.cpp`), biên dịch riêng từng file rồi liên kết, Header Guard / `#pragma once`.
+   * Liên kết ngoài / nội bộ: `extern`, `static`, namespace ẩn danh, Quy tắc Một Định Nghĩa (ODR) và 2 lỗi Linker kinh điển (`undefined reference`, `multiple definition`).
+   * Không gian tên `namespace`, `using`-declaration vs `using`-directive.
+   * Macro `#define` và cạm bẫy, biên dịch có điều kiện (`#ifdef DEBUG`), thay Macro bằng `constexpr` / hàm `inline`.
+
+6. **Mảng 1 chiều & Mảng 2 chiều (Arrays):**
    * Khai báo, khởi tạo, truy xuất phần tử thông qua chỉ số (index).
    * Các bài toán kinh điển trên mảng: Duyệt mảng, tìm Min/Max, tính tổng, đếm tần suất, chèn/xóa phần tử, đảo ngược mảng.
    * Mảng 2 chiều (Ma trận): Duyệt hàng, cột, đường chéo chính/phụ, nhân hai ma trận.
@@ -39,7 +45,7 @@
 *Mục tiêu: Làm chủ "linh hồn" của C/C++ — hiểu sâu về quản lý bộ nhớ cấp thấp và cách tối ưu hóa mã nguồn.*
 
 1. **Phân vùng bộ nhớ (Memory Layout):**
-   * Hiểu rõ 5 phân vùng khi chương trình chạy: **Text/Code Segment** (mã máy), **Data Segment** (biến toàn cục/static đã khởi tạo), **BSS** (chưa khởi tạo), **Stack** (biến cục bộ, lời gọi hàm - cấp phát tĩnh), **Heap** (cấp phát động).
+   * Hiểu rõ 5 phân vùng khi chương trình chạy: **Text/Code Segment** (mã máy), **Data Segment** (biến toàn cục/static đã khởi tạo), **BSS** (chưa khởi tạo), **Stack** (biến cục bộ, lời gọi hàm - cấp phát tự động), **Heap** (cấp phát động).
 
 2. **Con trỏ (Pointers) & Tham chiếu (References):**
    * Bản chất địa chỉ bộ nhớ (`&`) và toán tử giải tham chiếu (`*`).
@@ -94,6 +100,11 @@
 3. **Quản lý tài nguyên trong Class:**
    * Shallow Copy (Sao chép nông) vs Deep Copy (Sao chép sâu).
    * Nguyên lý **Rule of Three** (Destructor, Copy Constructor, Copy Assignment Operator) và **Rule of Five** (bổ sung Move Constructor, Move Assignment).
+
+4. **Xử lý ngoại lệ (Exception Handling):**
+   * Cú pháp `try` / `catch` / `throw`, cây ngoại lệ chuẩn `<stdexcept>`, bắt theo tham chiếu hằng và thứ tự các khối `catch`.
+   * Lớp ngoại lệ tự định nghĩa, cơ chế **Stack Unwinding** kết hợp RAII.
+   * 3 mức An toàn ngoại lệ (Basic / Strong / No-throw), từ khóa `noexcept`, và khi nào dùng Exception thay cho mã lỗi hay `std::optional`.
 
 > **Bài tập tổng kết Giai đoạn 3:** Thiết kế hệ thống tính lương nhân viên công ty (Nhân viên văn phòng, Kỹ sư, Quản lý) áp dụng Kế thừa, Đa hình, Abstract Class, hoặc tự viết lại lớp `MyString` / `MyVector` có nạp chồng toán tử đầy đủ.
 

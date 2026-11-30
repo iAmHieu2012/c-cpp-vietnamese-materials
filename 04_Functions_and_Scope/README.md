@@ -111,6 +111,7 @@ int& bad_function() {
 
 * Mỗi lần gọi hàm thông thường, CPU tốn chi phí tạo Stack Frame, nhảy địa chỉ thanh ghi và thu hồi bộ nhớ.
 * Từ khóa `inline` gợi ý cho trình biên dịch **chép thẳng mã lệnh của hàm vào ngay vị trí gọi** lúc biên dịch (giống Macro nhưng an toàn về kiểu dữ liệu), giúp tăng tốc cho các hàm cực ngắn (1–3 dòng) được gọi lặp đi lặp lại hàng triệu lần.
+* **Lưu ý thực tế:** `inline` chỉ là **lời gợi ý**. Trình biên dịch hiện đại (khi bật `-O2`) tự quyết định nên chèn hàm nào, kể cả hàm không có `inline`, và có thể bỏ qua gợi ý với hàm có `inline`. Trong C++ hiện đại, ý nghĩa chính của `inline` là cho phép **định nghĩa cùng một hàm trong nhiều file `.cpp`** (thường là hàm viết trong file header `.h`) mà Linker không báo lỗi `multiple definition`.
 
 ---
 

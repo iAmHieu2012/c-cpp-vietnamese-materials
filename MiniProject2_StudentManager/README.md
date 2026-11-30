@@ -4,7 +4,7 @@ Dự án tổng kết **Giai đoạn 2 (Kỹ thuật lập trình C/C++)**. Kế
 
 ---
 
-## 1. Cấu Trúc Thư Mục & Lệnh Biên Dịch 2
+## 1. Cấu Trúc Thư Mục & Lệnh Biên Dịch
 
 ```text
 MiniProject2_StudentManager/
@@ -22,7 +22,7 @@ g++ -Wall -Wextra -std=c++17 student_manager.cpp -o student_manager
 
 ---
 
-## 2. Các Tính Năng Chính Của Hệ Thống 2
+## 2. Các Tính Năng Chính Của Hệ Thống
 
 | Phím | Chức năng | Mô tả chi tiết nghiệp vụ & Ràng buộc dữ liệu |
 | :-: | :--- | :--- |

@@ -1,0 +1,10 @@
+# File sinh ra khi build bằng Makefile / CMake
+*.o
+*.d
+stats_app
+stats_test
+bug_zoo
+bug_zoo_asan
+find_bugs
+find_bugs_asan
+build*/
