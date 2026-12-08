@@ -123,6 +123,25 @@ STAGES_CONFIG = [
             "40_Build_Debug_Test",
         ],
     },
+    {
+        "stageId": "stage-8",
+        "stageCode": "08",
+        "stageTitle": "Ngân hàng Thuật toán (320 bài luyện tập DSA)",
+        "folders": [
+            "DSA01_Sorting",
+            "DSA02_Searching",
+            "DSA03_Array_Techniques",
+            "DSA04_Linked_List_Stack_Queue",
+            "DSA05_Strings",
+            "DSA06_Trees",
+            "DSA07_Advanced_Data_Structures",
+            "DSA08_Graphs",
+            "DSA09_Dynamic_Programming",
+            "DSA10_Greedy",
+            "DSA11_Recursion_Backtracking",
+            "DSA12_Math_Bits_Geometry",
+        ],
+    },
 ]
 
 

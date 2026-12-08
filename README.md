@@ -236,6 +236,27 @@
 
 ---
 
+## Giai đoạn 8: Ngân hàng Thuật toán (320 bài luyện tập DSA)
+
+*Mục tiêu: Luyện tay các thuật toán kinh điển sau khi đã nắm lý thuyết ở Giai đoạn 4. Mỗi bài là một file `.cpp` độc lập gồm đề bài, ý tưởng, độ phức tạp, code chuẩn và `main()` tự kiểm thử (đối chiếu với vét cạn trên dữ liệu ngẫu nhiên). Có thể học song song với Giai đoạn 4–7 và tra cứu khi luyện LeetCode/Codeforces.*
+
+| Nhóm | Thư mục | Số bài | Nội dung chính |
+|------|---------|--------|----------------|
+| 1 | `DSA01_Sorting` | 15 | 12 thuật toán sắp xếp, đếm nghịch thế, trộn K mảng |
+| 2 | `DSA02_Searching` | 15 | Binary Search và các biến thể, Binary Search on Answer, Quickselect |
+| 3 | `DSA03_Array_Techniques` | 30 | Prefix Sum, Two Pointers, Sliding Window, Monotonic Stack/Deque, Kadane |
+| 4 | `DSA04_Linked_List_Stack_Queue` | 25 | Danh sách liên kết, LRU Cache, Stack/Queue, tính biểu thức |
+| 5 | `DSA05_Strings` | 25 | KMP, Z, Rabin-Karp, Manacher, Trie, Suffix Array, Aho-Corasick |
+| 6 | `DSA06_Trees` | 35 | Duyệt cây, BST, AVL, Heap, LCA, Euler Tour |
+| 7 | `DSA07_Advanced_Data_Structures` | 20 | DSU, Fenwick, Segment Tree (Lazy), Sparse Table, Mo, Treap, Skip List |
+| 8 | `DSA08_Graphs` | 45 | BFS/DFS, Dijkstra, Bellman-Ford, Floyd, MST, SCC, cầu/khớp, Max Flow, ghép cặp |
+| 9 | `DSA09_Dynamic_Programming` | 50 | Knapsack, LIS, LCS, Edit Distance, DP khoảng, bitmask, chữ số, trên cây |
+| 10 | `DSA10_Greedy` | 15 | Activity Selection, Huffman, lập lịch, phủ đoạn |
+| 11 | `DSA11_Recursion_Backtracking` | 20 | Hoán vị, tổ hợp, N-Queens, Sudoku, quân Mã |
+| 12 | `DSA12_Math_Bits_Geometry` | 25 | Số nguyên tố, số học modulo, CRT, Miller-Rabin, thao tác bit, bao lồi |
+
+---
+
 ## Tài liệu & Nền tảng luyện tập khuyên dùng
 
 * **Sách gối đầu giường:**
