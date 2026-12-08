@@ -254,6 +254,13 @@
 | 10 | `DSA10_Greedy` | 15 | Activity Selection, Huffman, lập lịch, phủ đoạn |
 | 11 | `DSA11_Recursion_Backtracking` | 20 | Hoán vị, tổ hợp, N-Queens, Sudoku, quân Mã |
 | 12 | `DSA12_Math_Bits_Geometry` | 25 | Số nguyên tố, số học modulo, CRT, Miller-Rabin, thao tác bit, bao lồi |
+| 13 | `DSA13_Game_Theory` | 8 | Nim, Sprague-Grundy, Wythoff, minimax và Alpha-Beta |
+| 14 | `DSA14_DP_Optimization` | 6 | Convex Hull Trick, Li Chao Tree, chia để trị, Knuth, Aliens Trick |
+| 15 | `DSA15_Advanced_Tree_Techniques` | 6 | Heavy-Light, Centroid Decomposition, DSU on Tree, cây ảo |
+| 16 | `DSA16_Advanced_Strings` | 4 | Suffix Automaton, cây Palindrome, băm 2 chiều, Lyndon |
+| 17 | `DSA17_Polynomials_Number_Theory` | 7 | FFT, NTT, bao hàm – loại trừ, Möbius, Burnside, logarit rời rạc |
+| 18 | `DSA18_Randomized_Algorithms` | 5 | Fisher-Yates, Reservoir Sampling, Monte Carlo, Karger, Alias |
+| 19 | `DSA19_Advanced_Graphs` | 6 | Hungary, Johnson, Push-Relabel, Karp, cây chi phối, Stoer-Wagner |
 
 ---
 

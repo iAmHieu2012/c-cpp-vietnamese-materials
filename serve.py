@@ -140,6 +140,13 @@ STAGES_CONFIG = [
             "DSA10_Greedy",
             "DSA11_Recursion_Backtracking",
             "DSA12_Math_Bits_Geometry",
+            "DSA13_Game_Theory",
+            "DSA14_DP_Optimization",
+            "DSA15_Advanced_Tree_Techniques",
+            "DSA16_Advanced_Strings",
+            "DSA17_Polynomials_Number_Theory",
+            "DSA18_Randomized_Algorithms",
+            "DSA19_Advanced_Graphs",
         ],
     },
 ]
