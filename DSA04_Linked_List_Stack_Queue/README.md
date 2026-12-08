@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 4: Danh sách liên kết, Stack & Queue
+# Linked List, Stack & Queue
 
 Nhóm này luyện thao tác con trỏ trên danh sách liên kết (thứ dễ gây crash nhất khi phỏng vấn), cùng với hai cấu trúc tuyến tính Stack (LIFO) và Queue (FIFO). Lý thuyết nền: **Bài 4.3 (`20_DSA_Linear_Data_Structures`)** và **Bài 2.2–2.3 (con trỏ, cấp phát động)**.
 

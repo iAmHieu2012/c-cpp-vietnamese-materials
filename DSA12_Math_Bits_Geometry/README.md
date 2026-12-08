@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 12: Toán học, Thao tác Bit & Hình học
+# Math, Bit Manipulation & Geometry
 
 Nhóm cuối gom các "viên gạch" toán học hay gặp trong lập trình:
 * **Số học**: ước, bội, số nguyên tố, số học modulo, tổ hợp.

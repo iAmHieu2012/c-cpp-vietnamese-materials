@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 10: Tham lam (Greedy)
+# Greedy
 
 Thuật toán tham lam đưa ra quyết định **tốt nhất tại thời điểm hiện tại** và không bao giờ quay lại sửa. Code thường rất ngắn và nhanh, nhưng **chỉ đúng khi chứng minh được**. Một chiến lược tham lam "nghe có vẻ hợp lý" rất hay sai. Lý thuyết nền: **Bài 4.7 (`24_DSA_Algorithm_Design_Paradigms`)**.
 

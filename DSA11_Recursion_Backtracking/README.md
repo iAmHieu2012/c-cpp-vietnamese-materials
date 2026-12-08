@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 11: Đệ quy & Quay lui (Recursion & Backtracking)
+# Recursion & Backtracking
 
 **Quay lui** là cách vét cạn có hệ thống: xây lời giải từng bước, mỗi bước thử mọi lựa chọn, đi sâu vào lựa chọn đó, và **hủy** lựa chọn khi quay ra để thử cái khác. Sức mạnh thật sự nằm ở **cắt nhánh (pruning)**: phát hiện sớm một hướng chắc chắn không dẫn tới lời giải. Lý thuyết nền: **Bài 2.6 (`12_Recursion_and_Backtracking`)**.
 

@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 1: Sắp xếp (Sorting)
+# Sorting
 
 Nhóm này cài đặt lại đầy đủ các thuật toán sắp xếp kinh điển, mỗi thuật toán là một file độc lập có `main()` tự kiểm thử bằng `assert` (so khớp với `std::sort` trên hàng trăm mảng ngẫu nhiên). Lý thuyết nền nằm ở **Bài 4.2 (`19_DSA_Sorting_and_Searching`)**; ở đây tập trung vào code chuẩn, các biến thể và bẫy thường gặp.
 

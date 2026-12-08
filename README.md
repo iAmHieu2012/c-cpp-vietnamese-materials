@@ -236,7 +236,7 @@
 
 ---
 
-## Giai đoạn 8: Ngân hàng Thuật toán (320 bài luyện tập DSA)
+## Giai đoạn 8: Luyện tập Thuật toán
 
 *Mục tiêu: Luyện tay các thuật toán kinh điển sau khi đã nắm lý thuyết ở Giai đoạn 4. Mỗi bài là một file `.cpp` độc lập gồm đề bài, ý tưởng, độ phức tạp, code chuẩn và `main()` tự kiểm thử (đối chiếu với vét cạn trên dữ liệu ngẫu nhiên). Có thể học song song với Giai đoạn 4–7 và tra cứu khi luyện LeetCode/Codeforces.*
 

@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 7: Cấu trúc dữ liệu nâng cao
+# Advanced Data Structures
 
 Khi dữ liệu **vừa thay đổi vừa bị truy vấn liên tục**, mảng cộng dồn hay vét cạn không còn đủ nhanh. Nhóm này gồm các cấu trúc chuyên trả lời truy vấn đoạn, truy vấn trên cây và truy vấn tập hợp trong O(log N) hoặc tốt hơn: DSU, Fenwick, Segment Tree, Sparse Table, Binary Lifting, Treap, Skip List... Lý thuyết nền: **Bài 4.4–4.6 (`21_DSA_Trees`, `22_DSA_Hash_Table`, `23_DSA_Graph_Algorithms`)**.
 

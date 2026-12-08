@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 6: Cây (Trees), BST & Heap
+# Trees, BST & Heap
 
 Cây là cấu trúc mà đệ quy thể hiện rõ sức mạnh nhất: gần như mọi bài toán đều theo khuôn mẫu **"giải cho hai cây con, rồi kết hợp tại nút hiện tại"**. Nhóm này gồm duyệt cây, các bài toán trên cây nhị phân, cây nhị phân tìm kiếm (BST), cây tự cân bằng AVL và Heap. Lý thuyết nền: **Bài 4.4 (`21_DSA_Trees`)** và **Bài 2.6 (`12_Recursion_and_Backtracking`)**.
 

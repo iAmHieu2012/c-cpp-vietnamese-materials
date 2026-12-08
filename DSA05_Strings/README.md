@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 5: Xử lý Chuỗi (Strings)
+# Strings
 
 Nhóm này đi từ các bài chuỗi cơ bản (đảo từ, palindrome, anagram) tới các thuật toán so khớp mẫu kinh điển (KMP, Z, Rabin-Karp, Aho-Corasick) và cấu trúc dữ liệu chuỗi nâng cao (Trie, Suffix Array, LCP, Manacher). Lý thuyết nền: **Bài 2.4 (`10_Strings_C_and_CPP`)**.
 

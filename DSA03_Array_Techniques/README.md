@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 3: Kỹ thuật trên Mảng (Array Techniques)
+# Array Techniques
 
 Phần lớn bài toán mảng trong phỏng vấn đều giải được bằng một số ít khuôn mẫu: **Prefix Sum, Two Pointers, Sliding Window, Monotonic Stack/Deque, Hash Map**. Nắm vững các khuôn mẫu này giúp hạ độ phức tạp từ O(N²) hoặc O(N³) xuống O(N). Lý thuyết nền: **Bài 1.6 (`06_Arrays_1D_2D`)** và **Bài 4.1 (`18_DSA_Algorithm_Complexity`)**.
 

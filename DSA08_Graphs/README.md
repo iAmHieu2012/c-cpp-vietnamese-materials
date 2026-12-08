@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 8: Đồ thị (Graphs)
+# Graphs
 
 Đồ thị mô hình hóa mọi thứ có "quan hệ": bản đồ đường, mạng xã hội, phụ thuộc giữa các gói phần mềm, lịch học, luồng hàng hóa... Nhóm này đi từ duyệt đồ thị (BFS/DFS) tới đường đi ngắn nhất, cây khung, thành phần liên thông mạnh, cầu/khớp, luồng cực đại và ghép cặp. Lý thuyết nền: **Bài 4.6 (`23_DSA_Graph_Algorithms`)** và **MiniProject 4 (`MiniProject4_PathFinder`)**.
 

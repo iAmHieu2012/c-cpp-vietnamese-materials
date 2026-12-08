@@ -126,7 +126,7 @@ STAGES_CONFIG = [
     {
         "stageId": "stage-8",
         "stageCode": "08",
-        "stageTitle": "Ngân hàng Thuật toán (320 bài luyện tập DSA)",
+        "stageTitle": "Luyện tập Thuật toán",
         "folders": [
             "DSA01_Sorting",
             "DSA02_Searching",

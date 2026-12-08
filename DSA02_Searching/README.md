@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 2: Tìm kiếm (Searching)
+# Searching
 
 Nhóm này tập trung vào **Binary Search** và các biến thể. Binary Search là kỹ thuật được dùng nhiều nhất trong phỏng vấn và lập trình thi đấu, nhưng cũng dễ viết sai nhất (vòng lặp vô hạn, lệch 1 đơn vị, tràn số). Lý thuyết nền: **Bài 4.2 (`19_DSA_Sorting_and_Searching`)**.
 

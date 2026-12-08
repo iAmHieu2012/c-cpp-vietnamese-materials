@@ -1,4 +1,4 @@
-# Ngân hàng Thuật toán 9: Quy hoạch động (Dynamic Programming)
+# Dynamic Programming
 
 Quy hoạch động (DP) = **đệ quy + ghi nhớ** các bài toán con đã giải. Dùng được khi bài toán có hai tính chất:
 1. **Bài toán con gối nhau**: cùng một bài toán con được hỏi lại nhiều lần.
