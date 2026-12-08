@@ -449,15 +449,90 @@ function updateLineGutter(codeStr) {
   lineGutterEl.textContent = s;
 }
 
+// File picker: a button showing the current file + a vertical, filterable list
 function renderFileTabs(selectIdx = 0) {
   fileTabsBarEl.innerHTML = "";
-  currentModule.files.forEach((f, idx) => {
-    const tab = document.createElement("button");
-    tab.className = "file-tab";
-    tab.textContent = f.name;
-    tab.addEventListener("click", () => selectFileTab(idx));
-    fileTabsBarEl.appendChild(tab);
+  const files = currentModule.files;
+
+  const stepBtn = (cls, label, title, delta) => {
+    const b = document.createElement("button");
+    b.className = `file-step ${cls}`;
+    b.title = title;
+    b.setAttribute("aria-label", title);
+    b.innerHTML = label;
+    b.addEventListener("click", () => selectFileTab(activeFileIndex + delta));
+    return b;
+  };
+  const chevronLeft = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>`;
+  const chevronRight = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>`;
+
+  const picker = document.createElement("div");
+  picker.className = "file-picker";
+  picker.innerHTML = `
+    <button class="file-picker-btn" aria-haspopup="listbox" aria-expanded="false">
+      <span class="file-picker-name"></span>
+      <span class="file-picker-count"></span>
+      <svg class="file-picker-caret" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <div class="file-picker-panel" hidden>
+      <input class="file-picker-filter" type="text" placeholder="Lọc theo tên file..." spellcheck="false" />
+      <ul class="file-picker-list" role="listbox"></ul>
+    </div>`;
+  const btn = picker.querySelector(".file-picker-btn");
+  const panel = picker.querySelector(".file-picker-panel");
+  const filter = picker.querySelector(".file-picker-filter");
+  const list = picker.querySelector(".file-picker-list");
+
+  files.forEach((f, idx) => {
+    const li = document.createElement("li");
+    li.className = "file-picker-item";
+    li.setAttribute("role", "option");
+    li.dataset.idx = String(idx);
+    li.innerHTML = `<span class="fp-index">${idx + 1}</span><span class="fp-name"></span><span class="fp-lines">${f.lines}</span>`;
+    li.querySelector(".fp-name").textContent = f.name;
+    li.addEventListener("click", () => { selectFileTab(idx); closePanel(); });
+    list.appendChild(li);
   });
+
+  let highlighted = -1;
+  const visibleItems = () => [...list.children].filter((li) => !li.hidden);
+  const setHighlight = (li) => {
+    list.querySelectorAll(".highlighted").forEach((x) => x.classList.remove("highlighted"));
+    highlighted = li ? Number(li.dataset.idx) : -1;
+    if (li) { li.classList.add("highlighted"); li.scrollIntoView({ block: "nearest" }); }
+  };
+  const onOutside = (e) => { if (!picker.contains(e.target)) closePanel(); };
+  function openPanel() {
+    panel.hidden = false;
+    btn.setAttribute("aria-expanded", "true");
+    filter.value = "";
+    [...list.children].forEach((li) => (li.hidden = false));
+    setHighlight(list.children[activeFileIndex]);
+    filter.focus();
+    document.addEventListener("mousedown", onOutside);
+  }
+  function closePanel() {
+    panel.hidden = true;
+    btn.setAttribute("aria-expanded", "false");
+    document.removeEventListener("mousedown", onOutside);
+  }
+
+  btn.addEventListener("click", () => (panel.hidden ? openPanel() : closePanel()));
+  filter.addEventListener("input", () => {
+    const q = filter.value.trim().toLowerCase();
+    [...list.children].forEach((li) => (li.hidden = q !== "" && !files[li.dataset.idx].name.toLowerCase().includes(q)));
+    setHighlight(visibleItems()[0]);
+  });
+  filter.addEventListener("keydown", (e) => {
+    const items = visibleItems();
+    const pos = items.findIndex((li) => Number(li.dataset.idx) === highlighted);
+    if (e.key === "ArrowDown") { e.preventDefault(); setHighlight(items[Math.min(items.length - 1, pos + 1)]); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); setHighlight(items[Math.max(0, pos - 1)]); }
+    else if (e.key === "Enter" && highlighted >= 0) { selectFileTab(highlighted); closePanel(); btn.focus(); }
+    else if (e.key === "Escape") { closePanel(); btn.focus(); }
+  });
+
+  fileTabsBarEl.append(stepBtn("prev", chevronLeft, "File trước", -1), picker, stepBtn("next", chevronRight, "File sau", +1));
   selectFileTab(selectIdx);
 }
 
@@ -466,10 +541,14 @@ function selectFileTab(idx) {
   activeFileIndex = idx;
   const fileObj = currentModule.files[idx];
 
-  fileTabsBarEl.querySelectorAll(".file-tab").forEach((tab, i) => {
-    tab.classList.toggle("active", i === idx);
-    if (i === idx) tab.scrollIntoView({ block: "nearest", inline: "nearest" });
+  fileTabsBarEl.querySelector(".file-picker-name").textContent = fileObj.name;
+  fileTabsBarEl.querySelector(".file-picker-count").textContent = `${idx + 1}/${currentModule.files.length}`;
+  fileTabsBarEl.querySelectorAll(".file-picker-item").forEach((li, i) => {
+    li.classList.toggle("active", i === idx);
+    li.setAttribute("aria-selected", String(i === idx));
   });
+  fileTabsBarEl.querySelector(".file-step.prev").disabled = idx === 0;
+  fileTabsBarEl.querySelector(".file-step.next").disabled = idx === currentModule.files.length - 1;
 
   const isCpp20 = currentModule.id === "34_Modern_CPP20_Features";
   activeFileLangEl.textContent = fileObj.lang === "c" ? "C11" : isCpp20 ? "C++20" : "C++17";

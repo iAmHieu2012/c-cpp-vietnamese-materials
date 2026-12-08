@@ -892,11 +892,178 @@ code, pre, kbd, .line-gutter {
 /* ==================== CODE SANDBOX PANE ==================== */
 .tabs-strip {
   display: flex;
-  overflow-x: auto;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
   background-color: var(--bg-surface);
   border-bottom: 1px solid var(--border-default);
   height: 36px;
   min-height: 36px;
+}
+
+.file-picker {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.file-picker-btn {
+  width: 100%;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px 0 10px;
+  background-color: var(--bg-code);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.12s;
+}
+
+.file-picker-btn:hover,
+.file-picker-btn[aria-expanded="true"] {
+  border-color: var(--accent-brand-line);
+}
+
+.file-picker-name {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-picker-count {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.file-picker-caret {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  transition: transform 0.15s;
+}
+
+.file-picker-btn[aria-expanded="true"] .file-picker-caret {
+  transform: rotate(180deg);
+}
+
+.file-picker-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  max-height: min(60vh, 460px);
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+  box-shadow: var(--shadow-pop);
+  overflow: hidden;
+}
+
+.file-picker-panel[hidden] {
+  display: none;
+}
+
+.file-picker-filter {
+  margin: 8px;
+  height: 30px;
+  padding: 0 10px;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  font-size: 12.5px;
+  outline: none;
+}
+
+.file-picker-filter:focus {
+  border-color: var(--accent-brand-line);
+}
+
+.file-picker-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 6px 6px;
+  overflow-y: auto;
+}
+
+.file-picker-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: 5px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.file-picker-item.highlighted,
+.file-picker-item:hover {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.file-picker-item.active {
+  background-color: var(--accent-brand-dim);
+  color: var(--accent-brand-text);
+  font-weight: 500;
+}
+
+.fp-index {
+  width: 20px;
+  flex-shrink: 0;
+  text-align: right;
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.fp-name {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fp-lines {
+  flex-shrink: 0;
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.file-step {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.file-step:hover:not(:disabled) {
+  color: var(--text-primary);
+  background-color: var(--bg-hover);
+}
+
+.file-step:disabled {
+  opacity: 0.35;
+  cursor: default;
 }
 
 .file-tab {
@@ -1303,11 +1470,7 @@ button {
   }
 
   .doc-quick-files {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    margin: 0 -20px;
-    padding: 0 20px 2px;
+    flex-wrap: wrap; /* Xuống dòng, không cuộn ngang */
   }
 
   .doc-quick-files::-webkit-scrollbar {
