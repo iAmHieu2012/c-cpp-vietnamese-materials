@@ -63,6 +63,22 @@ Nếu chèn một dãy số đã tăng dần (`10, 20, 30, 40, 50`) vào BST th�
 * **So sánh thực chiến AVL vs Red-Black Tree:**
   * **AVL Tree:** Cân bằng chặt hơn nên **tra cứu (`search`) nhanh hơn** (phù hợp hệ thống đọc nhiều, ít ghi).
   * **Red-Black Tree:** Cân bằng lỏng hơn nhưng khi Chèn/Xóa chỉ tốn **tối đa 2–3 phép quay**, nên **chèn/xóa nhanh hơn AVL** $\rightarrow$ được C++ STL chọn làm cấu trúc lõi cho `std::set`, `std::map`, `std::multiset`, `std::multimap`.
+* **5 tính chất bắt buộc** (cùng với thứ tự BST):
+  1. Mỗi node là Đỏ hoặc Đen.
+  2. Gốc là Đen.
+  3. Mọi lá `NIL` (node rỗng) là Đen.
+  4. Node Đỏ không có con Đỏ (không có hai node Đỏ liền nhau).
+  5. Mọi đường đi từ một node xuống các lá `NIL` có **cùng số node Đen** (black-height).
+* **Chèn** (`05_red_black_tree.cpp`): chèn như BST, tô node mới màu **Đỏ** (không làm hỏng tính chất 5). Nếu cha cũng Đỏ thì sửa theo màu của **chú** (anh/em của cha):
+  1. **Chú Đỏ:** tô cha và chú thành Đen, ông thành Đỏ, rồi tiếp tục kiểm tra từ ông (không cần xoay).
+  2. **Chú Đen, node mới là con "trong"** (cha, con tạo hình tam giác): xoay ở cha để đưa về trường hợp 3.
+  3. **Chú Đen, node mới thẳng hàng với cha và ông:** đổi màu cha/ông, rồi xoay ở ông. Kết thúc.
+* **Xóa:** gỡ node như BST. Nếu node bị gỡ có màu **Đen**, một nhánh bị hụt một node Đen. Node lên thay mang thêm "một lớp Đen", được xử lý theo màu của **anh/em** `w` và hai cháu:
+  1. **`w` Đỏ:** xoay ở cha để `w` mới là Đen, chuyển sang các trường hợp sau.
+  2. **`w` Đen, hai cháu Đen:** tô `w` Đỏ, đẩy lớp Đen hụt lên cha.
+  3. **`w` Đen, cháu xa Đen, cháu gần Đỏ:** xoay ở `w` để cháu xa thành Đỏ.
+  4. **`w` Đen, cháu xa Đỏ:** xoay ở cha, đổi màu. Kết thúc.
+* Cài đặt dùng **một node lính canh `NIL_` màu Đen** thay cho mọi `nullptr` (theo sách CLRS), nhờ đó các phép xoay và sửa màu không phải kiểm tra `nullptr` liên tục.
 
 ---
 
@@ -112,8 +128,9 @@ Vì Binary Heap luôn được lấp đầy từ trên xuống dưới, từ tr�
 * `02_binary_search_tree_bst.cpp`: **Cây nhị phân tìm kiếm (BST)** — `insert`, `search`, `remove` đủ 3 trường hợp với In-order Successor, Validate BST và tìm LCA.
 * `03_binary_heap_priority_queue.cpp`: **Đống nhị phân (`MaxHeap`)** trên mảng động 1D (`sift_up`, `sift_down`, `push`, `pop`, `top`, Floyd's Build Heap $O(N)$).
 * `04_avl_self_balancing_tree.cpp`: **Cây tự cân bằng (`AVLTree`)** — Đủ 4 phép xoay LL, RR, LR, RL cho cả `insert` lẫn `remove` trong $O(\log N)$.
-* `05_trie_prefix_tree.cpp`: **Cây tiền tố (`Trie`)** — `insert`, `search`, `startsWith`, gợi ý từ khóa `autocomplete` và xóa từ `removeWord` trong $O(L)$.
-* `06_practice_exercises.cpp`: 5 bài tập kinh điển về Cây (Max Depth & Invert Binary Tree, Validate BST, Lowest Common Ancestor trong BST, Kth Largest bằng Min-Heap, Hệ thống Autocomplete gợi ý từ khóa bằng Trie).
+* `05_red_black_tree.cpp`: **Cây Đỏ - Đen (`RedBlackTree`)** — `insert` (3 trường hợp sửa màu) và `erase` (4 trường hợp) trong $O(\log N)$, hàm `valid()` kiểm tra đủ 5 tính chất, chèn 1 triệu khóa tăng dần vẫn chỉ cao 37 tầng, đối chiếu 50 000 thao tác với `std::set`.
+* `06_trie_prefix_tree.cpp`: **Cây tiền tố (`Trie`)** — `insert`, `search`, `startsWith`, gợi ý từ khóa `autocomplete` và xóa từ `removeWord` trong $O(L)$.
+* `07_practice_exercises.cpp`: 5 bài tập kinh điển về Cây (Max Depth & Invert Binary Tree, Validate BST, Lowest Common Ancestor trong BST, Kth Largest bằng Min-Heap, Hệ thống Autocomplete gợi ý từ khóa bằng Trie).
 
 **Lệnh biên dịch và khởi chạy trên Terminal:**
 
@@ -130,9 +147,12 @@ g++ -Wall -Wextra -std=c++17 03_binary_heap_priority_queue.cpp -o 03_binary_heap
 g++ -Wall -Wextra -std=c++17 04_avl_self_balancing_tree.cpp -o 04_avl_self_balancing_tree
 ./04_avl_self_balancing_tree
 
-g++ -Wall -Wextra -std=c++17 05_trie_prefix_tree.cpp -o 05_trie_prefix_tree
-./05_trie_prefix_tree
+g++ -Wall -Wextra -std=c++17 05_red_black_tree.cpp -o 05_red_black_tree
+./05_red_black_tree
 
-g++ -Wall -Wextra -std=c++17 06_practice_exercises.cpp -o 06_practice_exercises
-./06_practice_exercises
+g++ -Wall -Wextra -std=c++17 06_trie_prefix_tree.cpp -o 06_trie_prefix_tree
+./06_trie_prefix_tree
+
+g++ -Wall -Wextra -std=c++17 07_practice_exercises.cpp -o 07_practice_exercises
+./07_practice_exercises
 ```

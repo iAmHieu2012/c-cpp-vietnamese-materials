@@ -1,8 +1,8 @@
 /**
- * @file 05_trie_prefix_tree.cpp
+ * @file 06_trie_prefix_tree.cpp
  * @brief Bài 4.4: Cài đặt cây tiền tố (Trie / Prefix Tree) hỗ trợ chèn, tìm kiếm, kiểm tra tiền tố, gợi ý tự động và xóa từ.
  *
- * Biên dịch: g++ -Wall -Wextra -std=c++17 05_trie_prefix_tree.cpp -o 05_trie_prefix_tree
+ * Biên dịch: g++ -Wall -Wextra -std=c++17 06_trie_prefix_tree.cpp -o 06_trie_prefix_tree
  */
 
 #include <iostream>

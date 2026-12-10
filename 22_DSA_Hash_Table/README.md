@@ -70,6 +70,8 @@ Khi ô gốc `h = hash(key) % M` đã bị chiếm, Open Addressing dò tìm ô 
    * *Ưu điểm:* Phá vỡ hiện tượng dính chùm sơ cấp của Linear Probing! *(Lưu ý: Để đảm bảo luôn tìm được ô trống khi $\alpha < 0.5$, kích thước bảng $M$ nên là **số nguyên tố**).*
 3. **Băm kép (Double Hashing — $f(i) = i \times \text{hash}_2(\text{key})$):**
    * Bước nhảy phụ thuộc vào hàm băm thứ hai $\text{hash}_2(\text{key}) \ne 0$, triệt tiêu cả dính chùm sơ cấp lẫn thứ cấp.
+   * *Dính chùm thứ cấp (Secondary Clustering)* là nhược điểm còn lại của Quadratic Probing: mọi khóa cùng ô gốc đi **cùng một dãy ô**. Với Double Hashing, mỗi khóa có bước nhảy **riêng**, nên các khóa cùng ô gốc tỏa ra các hướng khác nhau.
+   * Cài đặt trong `03_open_addressing_probing.cpp`: $\text{hash}_2(\text{key}) = R - (\text{key} \bmod R)$ với $R$ là số nguyên tố nhỏ hơn $M$. Giá trị luôn nằm trong $[1, R]$ nên **không bao giờ bằng 0** (bước nhảy 0 sẽ dò mãi một ô). Khi $M$ là số nguyên tố, mọi bước nhảy đều đi qua đủ $M$ ô trước khi lặp lại.
 
 ### Tại sao khi Xóa trong Open Addressing BẮT BUỘC phải dùng Tombstone (`DELETED`)?
 
@@ -96,7 +98,7 @@ Khi ô gốc `h = hash(key) % M` đã bị chiếm, Open Addressing dò tìm ô 
 
 * `01_hash_functions.cpp`: So sánh 4 hàm băm (**Simple Sum**, **`djb2`**, **`FNV-1a` 64-bit**, **Polynomial Rolling Hash**) và thực nghiệm đo tỷ lệ đụng độ (Collision Benchmark) + hiệu ứng tuyết lở.
 * `02_separate_chaining_hash_table.cpp`: Cài đặt thủ công `ChainingHashTable` theo phương pháp Dây chuyền (Separate Chaining) kèm **Dynamic Rehashing** khi Load Factor $\alpha > 0.75$.
-* `03_open_addressing_probing.cpp`: Cài đặt `OpenAddressingHashTable` hỗ trợ **Linear Probing** vs **Quadratic Probing** kèm cơ chế xóa **Tombstone (`DELETED`)**.
+* `03_open_addressing_probing.cpp`: Cài đặt `OpenAddressingHashTable` hỗ trợ đủ 3 chiến lược thăm dò **Linear Probing**, **Quadratic Probing** và **Double Hashing**, kèm cơ chế xóa **Tombstone (`DELETED`)**.
 * `04_hash_table_applications.cpp`: 3 ứng dụng thực chiến (Đếm tần suất từ, Phát hiện trùng lặp trong cửa sổ trượt $K$, và Memoization Cache tăng tốc đệ quy).
 * `05_practice_exercises.cpp`: Giải 5 bài tập phỏng vấn kinh điển về Hash Table (Two Sum $O(N)$, First Unique Character, Subarray Sum Equals K, Longest Consecutive Sequence $O(N)$, Isomorphic Strings).
 
