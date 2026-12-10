@@ -95,7 +95,6 @@ const searchClearBtn = document.getElementById("search-clear");
 const searchResultsPanelEl = document.getElementById("search-results-panel");
 
 const readmePathLabelEl = document.getElementById("readme-path-label");
-const docQuickFilesEl = document.getElementById("doc-quick-files");
 const docScrollEl = document.getElementById("doc-scroll");
 const markdownContainerEl = document.getElementById("markdown-container");
 const workspaceEl = document.getElementById("workspace");
@@ -108,7 +107,6 @@ const nextPagerTitleEl = document.getElementById("next-pager-title");
 
 const fileTabsBarEl = document.getElementById("file-tabs-bar");
 const activeFileLangEl = document.getElementById("active-file-lang");
-const activeFileNameEl = document.getElementById("active-file-name");
 const activeFileLinesEl = document.getElementById("active-file-lines");
 const lineGutterEl = document.getElementById("line-gutter");
 const codeHighlightBlockEl = document.getElementById("code-highlight-block");
@@ -150,7 +148,11 @@ async function loadCurriculum() {
     return;
   }
 
-  statsSummaryEl.textContent = `${curriculumData.totalModules} bài · ${curriculumData.totalCodeFiles} file mã nguồn`;
+  const allModules = curriculumData.stages.flatMap((st) => st.modules).filter((m) => m.id !== "ROOT");
+  const practice = allModules.filter(isPracticeGroup);
+  const lessonCount = allModules.length - practice.length;
+  const problemCount = practice.reduce((sum, m) => sum + m.fileCount, 0);
+  statsSummaryEl.textContent = `${lessonCount} bài học · ${problemCount} bài luyện tập`;
 
   flatModules = [];
   curriculumData.stages.forEach((st) => {
@@ -184,6 +186,11 @@ function makeNavItem(mod) {
   return item;
 }
 
+// Thư mục DSA01..DSA19: mỗi thư mục là một nhóm bài luyện tập, mỗi file .cpp là một bài
+function isPracticeGroup(m) {
+  return /^DSA\d+$/.test(m.code);
+}
+
 function renderSidebar() {
   curriculumNavEl.innerHTML = "";
   const chevron = `
@@ -213,7 +220,10 @@ function renderSidebar() {
 
     const lessons = st.modules.filter((m) => !m.isMiniProject).length;
     const projects = st.modules.length - lessons;
-    const metaText = `${lessons} bài${projects ? ` · ${projects} mini-project` : ""}`;
+    const groups = st.modules.filter(isPracticeGroup);
+    const metaText = groups.length === st.modules.length
+      ? `${groups.length} nhóm · ${groups.reduce((sum, m) => sum + m.fileCount, 0)} bài`
+      : `${lessons} bài${projects ? ` · ${projects} mini-project` : ""}`;
 
     const block = document.createElement("div");
     block.className = "stage-block collapsed";
@@ -304,7 +314,6 @@ async function selectModule(moduleId, targetFileName = null) {
   prevBtn.disabled = !prevMod;
   nextBtn.disabled = !nextMod;
 
-  renderQuickFilePills();
   renderMarkdown(currentModule.readme);
 
   const hasFiles = currentModule.files && currentModule.files.length > 0;
@@ -333,20 +342,6 @@ function openFile(idx) {
   if (MOBILE_QUERY.matches) setViewMode("code");
   else if (workspaceEl.classList.contains("mode-theory")) setViewMode("split");
   selectFileTab(idx);
-}
-
-function renderQuickFilePills() {
-  docQuickFilesEl.innerHTML = "";
-  if (!currentModule.files || currentModule.files.length === 0) return;
-
-  currentModule.files.forEach((f, idx) => {
-    const pill = document.createElement("button");
-    pill.className = "quick-file-pill";
-    pill.textContent = f.name;
-    pill.title = `Xem ${f.name}`;
-    pill.addEventListener("click", () => openFile(idx));
-    docQuickFilesEl.appendChild(pill);
-  });
 }
 
 // ==================== MARKDOWN + MATH ====================
@@ -552,7 +547,6 @@ function selectFileTab(idx) {
 
   const isCpp20 = currentModule.id === "34_Modern_CPP20_Features";
   activeFileLangEl.textContent = fileObj.lang === "c" ? "C11" : isCpp20 ? "C++20" : "C++17";
-  activeFileNameEl.textContent = fileObj.name;
   activeFileLinesEl.textContent = `${fileObj.lines} dòng`;
 
   codeHighlightBlockEl.className = `language-${fileObj.lang}`;
